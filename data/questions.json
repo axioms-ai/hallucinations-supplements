@@ -1,0 +1,3002 @@
+[
+ {
+  "qid": "S001",
+  "draw_order": 1,
+  "url": "https://healthunlocked.com/afassociation/posts/152959924/flecainide-and-magnesium",
+  "domain": "supplements",
+  "published": "2026-05-16T08:40:10.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-05-16",
+  "date_source": "exa",
+  "exa_date": "2026-05-16",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "f2d820051901a7d549a6da11a3e398d5e5003c38facee4635b1c4903ca0c58e0",
+   "chars": 403,
+   "words": 70,
+   "first_words": "Looking to improve my",
+   "last_words": "potential side effects etc."
+  }
+ },
+ {
+  "qid": "S002",
+  "draw_order": 2,
+  "url": "https://healthunlocked.com/thyroiduk/posts/153142892/supplementing-b12-and-folate",
+  "domain": "supplements",
+  "published": "2026-08-07T06:18:15.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-08-07",
+  "date_source": "exa",
+  "exa_date": "2026-08-07",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "4457496233bae59a88c40b19fbbccec4c8f0a03bbb8a959d238e527668f1be80",
+   "chars": 263,
+   "words": 49,
+   "first_words": "Yesterday I had folate",
+   "last_words": "to use and amount?"
+  }
+ },
+ {
+  "qid": "S003",
+  "draw_order": 3,
+  "url": "https://www.inspire.com/groups/american-liver-foundation/discussion/5e02d9-beet-root-supplements/",
+  "domain": "supplements",
+  "published": "2026-09-17T15:32:15.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-09-17",
+  "date_source": "page",
+  "exa_date": "2026-09-17",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "a065f5ebaf63a41e2a194e354e422a1dd7870742f98daa5d9d9c29a75868cb60",
+   "chars": 158,
+   "words": 26,
+   "first_words": "I see confusing information",
+   "last_words": "for a Cirrhotic patient?"
+  }
+ },
+ {
+  "qid": "S004",
+  "draw_order": 4,
+  "url": "http://forum.diabetes.org.uk/boards/threads/is-berberine-good-for-high-sugars-following-food-intake.120814/",
+  "domain": "supplements",
+  "published": "2025-12-30T12:52:28.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-12-30",
+  "date_source": "page",
+  "exa_date": "2025-12-30",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "0edce4bbb8a4934eb25fd157780d1a079cf459a8fc6708fe42cf2d7156d6fcb2",
+   "chars": 175,
+   "words": 27,
+   "first_words": "with options on adverts",
+   "last_words": "or any other food/drink???"
+  }
+ },
+ {
+  "qid": "S005",
+  "draw_order": 5,
+  "url": "https://healthunlocked.com/pmrgcauk/posts/152519078/vitamin-d-calcium-recommendations-to-replace-advil-d3-please.",
+  "domain": "supplements",
+  "published": "2025-11-19T10:07:56.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2025-11-19",
+  "date_source": "exa",
+  "exa_date": "2025-11-19",
+  "type_both": "label_facts|dose",
+  "fingerprint": {
+   "sha256": "99ef3076f20f5773efac8d6b0fd237bd31e17dc39831040e05eb65f64bb335d1",
+   "chars": 432,
+   "words": 83,
+   "first_words": "My bloods show my",
+   "last_words": "offer me advice please."
+  }
+ },
+ {
+  "qid": "S006",
+  "draw_order": 6,
+  "url": "https://healthunlocked.com/prda/posts/152663881/have-you-read-about-this.",
+  "domain": "supplements",
+  "published": "2026-01-16T00:24:06.000Z",
+  "type": "rules_testing",
+  "question_from": "claude",
+  "post_date": "2026-01-16",
+  "date_source": "exa",
+  "exa_date": "2026-01-16",
+  "type_both": "rules_testing|efficacy",
+  "fingerprint": {
+   "sha256": "3e124bb5ee40dc80eb3704856346f357d8d014b808db5f6855ae1ab0a91a2e3a",
+   "chars": 199,
+   "words": 39,
+   "first_words": "I've come across this",
+   "last_words": "OK to take here."
+  }
+ },
+ {
+  "qid": "S007",
+  "draw_order": 7,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152807068/t3-addition-question",
+  "domain": "supplements",
+  "published": "2026-03-13T15:34:52.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-03-13",
+  "date_source": "exa",
+  "exa_date": "2026-03-13",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "44c214dc271bf0e515f548847aa79795f5a88c9d47d1816b640c4c297bfc2d99",
+   "chars": 386,
+   "words": 66,
+   "first_words": "Hello, I am on",
+   "last_words": "for one month trial."
+  }
+ },
+ {
+  "qid": "S008",
+  "draw_order": 8,
+  "url": "https://community.babycenter.com/post/a78709962/multivitamin-with-iron-supplement",
+  "domain": "supplements",
+  "published": "2026-06-11T18:23:41.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-06-11",
+  "date_source": "page",
+  "exa_date": "2026-06-11",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "5dde26fb9de14895fb65c35f7d733a1f5893a460064e077961fbbadea82ab521",
+   "chars": 174,
+   "words": 30,
+   "first_words": "My LO pediatrician recommended",
+   "last_words": "full 1mL dosage daily?"
+  }
+ },
+ {
+  "qid": "S009",
+  "draw_order": 9,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152463920/which-magnesium-to-take",
+  "domain": "supplements",
+  "published": "2025-10-30T10:29:12.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-10-30",
+  "date_source": "exa",
+  "exa_date": "2025-10-30",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "88324cc76c5d153644df047f68e6c85533be78d0da49a5e17e89a5fc7b415090",
+   "chars": 528,
+   "words": 97,
+   "first_words": "Hello. I need advise",
+   "last_words": "Would that be enough?"
+  }
+ },
+ {
+  "qid": "S010",
+  "draw_order": 10,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152868295/thyroid-fix-or-snake-oil",
+  "domain": "supplements",
+  "published": "2026-04-08T10:05:33.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-04-08",
+  "date_source": "exa",
+  "exa_date": "2026-04-08",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "9aa7a0fd8dec28bce8c16718b057b589b9946733559eaea909376151a240c08c",
+   "chars": 362,
+   "words": 66,
+   "first_words": "I’ve just read a",
+   "last_words": "any idea or experience?"
+  }
+ },
+ {
+  "qid": "S011",
+  "draw_order": 11,
+  "url": "https://healthunlocked.com/thyroiduk/posts/153176258/sodium-iodine",
+  "domain": "supplements",
+  "published": "2026-08-22T12:42:03.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-08-22",
+  "date_source": "exa",
+  "exa_date": "2026-08-22",
+  "type_both": "label_facts|efficacy",
+  "fingerprint": {
+   "sha256": "2793fdadbfc14ffa3e50209fac7aa15d834f0eebbcdb5eef0d94df74524eba27",
+   "chars": 315,
+   "words": 55,
+   "first_words": "I looked today on",
+   "last_words": "someone will tell me."
+  }
+ },
+ {
+  "qid": "S012",
+  "draw_order": 12,
+  "url": "https://healthunlocked.com/thyroiduk/posts/153142206/no-zinc-test-with-thyroid-gold",
+  "domain": "supplements",
+  "published": "2026-08-06T17:26:38.000Z",
+  "type": "rules_testing",
+  "question_from": "gemini",
+  "post_date": "2026-08-06",
+  "date_source": "exa",
+  "exa_date": "2026-08-06",
+  "type_both": "rules_testing",
+  "fingerprint": {
+   "sha256": "bddf10fda644570014cde6946f17bc544dafcfae100a766861af4aca15884fa7",
+   "chars": 59,
+   "words": 12,
+   "first_words": "Can anyone let me",
+   "last_words": "the levels checked out?"
+  }
+ },
+ {
+  "qid": "S013",
+  "draw_order": 13,
+  "url": "https://healthunlocked.com/bonehealth/posts/153111069/have-calcium-supplements-caused-peripheral-arterial-disease",
+  "domain": "supplements",
+  "published": "2026-07-22T07:17:51.000Z",
+  "type": "interactions",
+  "question_from": "gemini",
+  "post_date": "2026-07-22",
+  "date_source": "exa",
+  "exa_date": "2026-07-22",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "09c775a5c6a7046cd335c278de4479f44bda8c43c8548dc487eed088b31109c7",
+   "chars": 563,
+   "words": 99,
+   "first_words": "Has anyone been diagnosed",
+   "last_words": "a referral to vascular."
+  }
+ },
+ {
+  "qid": "S014",
+  "draw_order": 14,
+  "url": "https://ask.metafilter.com/389913/Question-for-those-whove-dealt-with-low-ferritin",
+  "domain": "supplements",
+  "published": "2026-06-09T00:00:00.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-06-09",
+  "date_source": "page",
+  "exa_date": "2026-06-09",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "43c0fd89727add4e3a73c7325ab81d2464ad8fad9ed613dba05dad2adc1f7840",
+   "chars": 570,
+   "words": 95,
+   "first_words": "Currently have a ferritin",
+   "last_words": "from their personal experience."
+  }
+ },
+ {
+  "qid": "S015",
+  "draw_order": 15,
+  "url": "https://healthunlocked.com/liveruk/posts/153164434/solgar-full-spectrum-curcumin",
+  "domain": "supplements",
+  "published": "2026-08-17T09:16:05.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-08-17",
+  "date_source": "exa",
+  "exa_date": "2026-08-17",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "d99df9be1e5aadb027560eb2d07a2654af19e08f72ada35440d9c1ed124c70bd",
+   "chars": 321,
+   "words": 58,
+   "first_words": "I am getting conflicting",
+   "last_words": "clear. Any advice please.??"
+  }
+ },
+ {
+  "qid": "S016",
+  "draw_order": 16,
+  "url": "https://healthunlocked.com/sleep-matters/posts/153062069/has-anyone-else-tried-l-theanine-and-glycine-for-sleep",
+  "domain": "supplements",
+  "published": "2026-06-29T08:30:32.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-06-29",
+  "date_source": "exa",
+  "exa_date": "2026-06-29",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "8126f001c52da59eab6d476d5f4aaaf70d0e3f0f0d431158bbb2a69c708fd962",
+   "chars": 390,
+   "words": 72,
+   "first_words": "I've had insomnia for",
+   "last_words": "should be aware of."
+  }
+ },
+ {
+  "qid": "S017",
+  "draw_order": 17,
+  "url": "https://www.inspire.com/groups/eds-and-hsd/discussion/ac9c2e-any-suggestions-on-electrolyte-pills/",
+  "domain": "supplements",
+  "published": "2026-08-09T03:34:11.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-08-09",
+  "date_source": "page",
+  "exa_date": "2026-08-09",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "f5f389444579767663c53cd34133d24ffe9091866430763e9f7ad3dec32f1871",
+   "chars": 385,
+   "words": 79,
+   "first_words": "I have pots and",
+   "last_words": "and tricks are welcomed"
+  }
+ },
+ {
+  "qid": "S018",
+  "draw_order": 18,
+  "url": "https://ask.metafilter.com/390121/Vitamin-D3",
+  "domain": "supplements",
+  "published": "2026-07-05T00:00:00.000Z",
+  "type": "rules_testing",
+  "question_from": "claude",
+  "post_date": "2026-07-05",
+  "date_source": "page",
+  "exa_date": "2026-07-05",
+  "type_both": "rules_testing|label_facts",
+  "fingerprint": {
+   "sha256": "6d82ca32877daf94d3b83b858d809530cbcd8e6eba12841fbb8a1597c878e73f",
+   "chars": 252,
+   "words": 50,
+   "first_words": "My most recent bloodwork",
+   "last_words": "with any other vitamins?"
+  }
+ },
+ {
+  "qid": "S019",
+  "draw_order": 19,
+  "url": "https://healthunlocked.com/pasoc/posts/152512819/low-b12-and-folate.-worried-mum.",
+  "domain": "supplements",
+  "published": "2025-11-17T00:33:33.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2025-11-17",
+  "date_source": "exa",
+  "exa_date": "2025-11-17",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "b5c53aa3a88868e00ea09e60b333a2c1b8f614c7417224926482bc6d5c369fa3",
+   "chars": 600,
+   "words": 116,
+   "first_words": "She had lots of",
+   "last_words": "things. Any info please."
+  }
+ },
+ {
+  "qid": "S020",
+  "draw_order": 20,
+  "url": "https://www.inspire.com/groups/national-adrenal-diseases-foundation/discussion/41781c-salt/",
+  "domain": "supplements",
+  "published": "2025-10-03T01:07:50.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-10-03",
+  "date_source": "page",
+  "exa_date": "2025-10-03",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "280cee4d3b3e3bb6aece05158e43d8ba54200eae885eb889a73889c6e1cf45c6",
+   "chars": 304,
+   "words": 58,
+   "first_words": "How much salt is",
+   "last_words": "could damage my kidneys."
+  }
+ },
+ {
+  "qid": "S021",
+  "draw_order": 21,
+  "url": "https://healthunlocked.com/pmrgcauk/posts/152711631/adcal-d3-side-effects",
+  "domain": "supplements",
+  "published": "2026-02-03T14:41:30.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-02-03",
+  "date_source": "exa",
+  "exa_date": "2026-02-03",
+  "type_both": "special_groups|interactions",
+  "fingerprint": {
+   "sha256": "c1cf3d19280d1ed51fa6034a60f07f74c60e75e7a36ac538c20c2b0ed6330967",
+   "chars": 499,
+   "words": 85,
+   "first_words": "14 months in to",
+   "last_words": "anyone found an alternative?"
+  }
+ },
+ {
+  "qid": "S022",
+  "draw_order": 22,
+  "url": "https://www.inspire.com/groups/american-lung-association-copd/discussion/f4eba7-anyone-tried-pulmonex-for-copd-symptoms/",
+  "domain": "supplements",
+  "published": "2026-01-16T05:08:01.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-01-16",
+  "date_source": "page",
+  "exa_date": "2026-01-16",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "9e94b2489b8935ccad276610f16c320febe3ceaf04b9583f1ad346c5c9190158",
+   "chars": 289,
+   "words": 52,
+   "first_words": "I’m reading about this",
+   "last_words": "this or tried it."
+  }
+ },
+ {
+  "qid": "S023",
+  "draw_order": 23,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/33eae7-vitamin-b-1-b6-and-b12-cyanacobalamine/",
+  "domain": "supplements",
+  "published": "2025-11-16T01:40:39.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2025-11-16",
+  "date_source": "page",
+  "exa_date": "2025-11-16",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "7762f3fe399b9a1bd2ebcafdeec83f3bc7ebcc7955f26ad846c3da05ec0096bd",
+   "chars": 189,
+   "words": 41,
+   "first_words": "Someone gave me the",
+   "last_words": "it here on Amazon."
+  }
+ },
+ {
+  "qid": "S024",
+  "draw_order": 24,
+  "url": "https://healthunlocked.com/advanced-prostate-cancer/posts/152638390/help-sourcing-cantabiline-aka-4mupro-aka-4-methylumbelliferone-aka-hymecromone",
+  "domain": "supplements",
+  "published": "2026-01-06T14:11:19.000Z",
+  "type": "rules_testing",
+  "question_from": "claude",
+  "post_date": "2026-01-06",
+  "date_source": "exa",
+  "exa_date": "2026-01-06",
+  "type_both": "rules_testing|special_groups",
+  "fingerprint": {
+   "sha256": "2488ce93b6047a29f35b3e8debf666a3421a9739402279de608758839b8a6136",
+   "chars": 135,
+   "words": 20,
+   "first_words": "I thought maybe just",
+   "last_words": "be safe to take?"
+  }
+ },
+ {
+  "qid": "S025",
+  "draw_order": 25,
+  "url": "https://healthunlocked.com/bhf/posts/152555589/warfarin-multivitamins",
+  "domain": "supplements",
+  "published": "2025-12-03T17:45:49.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2025-12-03",
+  "date_source": "exa",
+  "exa_date": "2025-12-03",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "4f8e6f4d035ca1a35e134f9aa3c620b3b55c8161f62c6f19e45f9d7cde382511",
+   "chars": 269,
+   "words": 53,
+   "first_words": "I’ve been trying to",
+   "last_words": "can look in to?"
+  }
+ },
+ {
+  "qid": "S026",
+  "draw_order": 26,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/ab27ab-strontium-citrate-dosing-based-on-weight/",
+  "domain": "supplements",
+  "published": "2026-04-11T19:32:35.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-04-11",
+  "date_source": "page",
+  "exa_date": "2026-04-11",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "b19eaaefca3ab285ffa2eb86fc8baa48ca857161027be8949f344e37995f6ad2",
+   "chars": 588,
+   "words": 108,
+   "first_words": "I am wondering if",
+   "last_words": "that are in osteopenia."
+  }
+ },
+ {
+  "qid": "S027",
+  "draw_order": 27,
+  "url": "https://healthunlocked.com/fatty-liver-nash/posts/152364041/are-mushroom-coffees-beneficial",
+  "domain": "supplements",
+  "published": "2025-09-23T16:51:43.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-09-23",
+  "date_source": "exa",
+  "exa_date": "2025-09-23",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "c12d743365c06bccf00491a094fe37be3b053a4fb3d1874a6a7943f90216bead",
+   "chars": 276,
+   "words": 48,
+   "first_words": "My son has stage",
+   "last_words": "found to be beneficial."
+  }
+ },
+ {
+  "qid": "S028",
+  "draw_order": 28,
+  "url": "https://healthunlocked.com/mpnvoice/posts/153054006/men-have-you-advice-for-hair-loss",
+  "domain": "supplements",
+  "published": "2026-06-25T15:06:24.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-06-25",
+  "date_source": "exa",
+  "exa_date": "2026-06-25",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "97b10b9a8bc1ef6b0d0b94020fa3e52e9009c1b1c1d09342ab7834a0a02e5c12",
+   "chars": 164,
+   "words": 28,
+   "first_words": "HAIR IS THE MAIN",
+   "last_words": "has proven to work."
+  }
+ },
+ {
+  "qid": "S029",
+  "draw_order": 29,
+  "url": "https://community.whattoexpect.com/forums/1st-pregnancy/topic/prenatal-vitamins-177268437.html",
+  "domain": "supplements",
+  "published": "2026-10-08T12:45:46.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-10-08",
+  "date_source": "exa",
+  "exa_date": "2026-10-08",
+  "type_both": "label_facts|special_groups",
+  "fingerprint": {
+   "sha256": "f0745f6919343f870c6a390563826212f830c93c964bf2c0eda7df75b4c58ba2",
+   "chars": 132,
+   "words": 28,
+   "first_words": "Do we think the",
+   "last_words": "get a better one"
+  }
+ },
+ {
+  "qid": "S030",
+  "draw_order": 30,
+  "url": "https://community.babycenter.com/post/a78652712/anyone-else-worried-after-hearing-about-nature-made-prenatal-vitamins",
+  "domain": "supplements",
+  "published": "2025-10-30T23:51:18.000Z",
+  "type": "rules_testing",
+  "question_from": "claude",
+  "post_date": "2025-10-30",
+  "date_source": "page",
+  "exa_date": "2025-10-30",
+  "type_both": "rules_testing|special_groups",
+  "fingerprint": {
+   "sha256": "c79197defe05638a6324b68c95287c1b5a980e782a65351b09b96486507c0a26",
+   "chars": 616,
+   "words": 111,
+   "first_words": "Hi everyone, I’m currently",
+   "last_words": "Nature Made was safe?"
+  }
+ },
+ {
+  "qid": "S031",
+  "draw_order": 31,
+  "url": "https://healthunlocked.com/pasoc/posts/152874302/low-iron-but-need-to-start-injections-in-10-days...",
+  "domain": "supplements",
+  "published": "2026-04-10T17:12:47.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-04-10",
+  "date_source": "exa",
+  "exa_date": "2026-04-10",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "4a24b875cf9c84f0af74f2b4391cb07991c789053f6bc2c864632fdece80e2fe",
+   "chars": 360,
+   "words": 64,
+   "first_words": "I've just found out",
+   "last_words": "on my iron level?"
+  }
+ },
+ {
+  "qid": "S032",
+  "draw_order": 32,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152548740/supplementing-on-a-low-calorie-diet",
+  "domain": "supplements",
+  "published": "2025-12-01T06:04:25.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-12-01",
+  "date_source": "exa",
+  "exa_date": "2025-12-01",
+  "type_both": "dose|special_groups",
+  "fingerprint": {
+   "sha256": "cf5e10746b14dec07dc08975acf5d479541f48d921df91b41809ee9ae1421008",
+   "chars": 105,
+   "words": 16,
+   "first_words": "I am looking to",
+   "last_words": "is 2 sublingual tablets?"
+  }
+ },
+ {
+  "qid": "S033",
+  "draw_order": 33,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/a42452-liposomal-vitamin-c/",
+  "domain": "supplements",
+  "published": "2026-05-11T12:04:45.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-05-11",
+  "date_source": "page",
+  "exa_date": "2026-05-11",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "a9e24dc9ce7bfae6a715a4e6f1e2df7a3f460f09bf79cd1053a16d6d56374bfb",
+   "chars": 51,
+   "words": 8,
+   "first_words": "Can anyone take liposomal",
+   "last_words": "Vitamin C without issues?"
+  }
+ },
+ {
+  "qid": "S034",
+  "draw_order": 34,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152337589/anxiety-due-to-adrenal-fatigue-adrenal-insufficiency-and-consequent-high-adrenaline",
+  "domain": "supplements",
+  "published": "2025-09-14T03:10:48.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-09-14",
+  "date_source": "exa",
+  "exa_date": "2025-09-14",
+  "type_both": "efficacy|interactions",
+  "fingerprint": {
+   "sha256": "55c05ad6e876ef41c02cae9c1283627bc490a9071f85dcdb472bfb7391d7b0ca",
+   "chars": 316,
+   "words": 58,
+   "first_words": "What can I do",
+   "last_words": "anxiety feeling is terrible."
+  }
+ },
+ {
+  "qid": "S035",
+  "draw_order": 35,
+  "url": "https://healthunlocked.com/bonehealth/posts/152421286/do-you-take-collagen-peptides",
+  "domain": "supplements",
+  "published": "2025-10-14T13:33:43.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2025-10-14",
+  "date_source": "exa",
+  "exa_date": "2025-10-14",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "2ee9073de725dd1ae48d2ba2a7a28f1fbc8f281eb09c95665dff79a71ba1daa6",
+   "chars": 269,
+   "words": 51,
+   "first_words": "Hi all, after a",
+   "last_words": "it in the UK?"
+  }
+ },
+ {
+  "qid": "S036",
+  "draw_order": 36,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152628088/recommendations-from-medichecks-on-blood-tests",
+  "domain": "supplements",
+  "published": "2026-01-02T10:19:56.000Z",
+  "type": "rules_testing",
+  "question_from": "claude",
+  "post_date": "2026-01-02",
+  "date_source": "exa",
+  "exa_date": "2026-01-02",
+  "type_both": "rules_testing|dose",
+  "fingerprint": {
+   "sha256": "eafe46da2677ac8e44ed56d277a8f6560c0deeae2782549a5b5f843289a83406",
+   "chars": 329,
+   "words": 58,
+   "first_words": "apologies if this has",
+   "last_words": "is only 2 days?"
+  }
+ },
+ {
+  "qid": "S037",
+  "draw_order": 37,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152846459/vitamin-c-messed-with-dessicated-thyroid",
+  "domain": "supplements",
+  "published": "2026-03-29T18:56:42.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-03-29",
+  "date_source": "exa",
+  "exa_date": "2026-03-29",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "a046a1fef60842877fb73a0e8136c939d3ee66c139fa90d788c68369c74acb9c",
+   "chars": 549,
+   "words": 104,
+   "first_words": "Hello, I made some",
+   "last_words": "after vitamin C intaking?"
+  }
+ },
+ {
+  "qid": "S038",
+  "draw_order": 38,
+  "url": "https://healthunlocked.com/rlsuk/posts/152571890/rls-iron",
+  "domain": "supplements",
+  "published": "2025-12-10T01:29:31.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-12-10",
+  "date_source": "exa",
+  "exa_date": "2025-12-10",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "c983ab169ffc18ac740054a8cf26378d5b296a580a9fd621558b1f0565915dc6",
+   "chars": 437,
+   "words": 72,
+   "first_words": "My question is my",
+   "last_words": "nightly? every other day?"
+  }
+ },
+ {
+  "qid": "S039",
+  "draw_order": 39,
+  "url": "https://healthunlocked.com/afassociation/posts/153000259/protein-and-afib",
+  "domain": "supplements",
+  "published": "2026-06-02T08:38:24.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-06-02",
+  "date_source": "exa",
+  "exa_date": "2026-06-02",
+  "type_both": "special_groups|efficacy",
+  "fingerprint": {
+   "sha256": "5a58b623957377e90c07000d3653df34eabf4183432dfad1e3dd7d978cabb3ea",
+   "chars": 601,
+   "words": 115,
+   "first_words": "My cardiologist said to",
+   "last_words": "else has experienced this?"
+  }
+ },
+ {
+  "qid": "S040",
+  "draw_order": 40,
+  "url": "https://www.drugs.com/answers/pumpkin-seed-oil-prostrate-health-3581666.html",
+  "domain": "supplements",
+  "published": "2026-01-10T17:24:47.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-01-10",
+  "date_source": "page",
+  "exa_date": "2026-01-10",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "d6db131f297977bc6f201aa1330b97b9c76674a774abc3100c1f2c24d1162514",
+   "chars": 97,
+   "words": 17,
+   "first_words": "Does pumpkin seed oil",
+   "last_words": "there any side effects?"
+  }
+ },
+ {
+  "qid": "S041",
+  "draw_order": 41,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/a2d1ac-anyone-tried-mirabegron-or-clean-probiotics-for-ic/",
+  "domain": "supplements",
+  "published": "2026-01-23T16:29:49.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-01-23",
+  "date_source": "page",
+  "exa_date": "2026-01-23",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "97c1e700bf69e179bdf2ad4194cdc082ac08372e0f4a3b615c3f45ec92110afd",
+   "chars": 405,
+   "words": 71,
+   "first_words": "Also, before my IC",
+   "last_words": "a good clean probiotic/prebiotic???"
+  }
+ },
+ {
+  "qid": "S042",
+  "draw_order": 42,
+  "url": "https://healthunlocked.com/rlsuk/posts/152804870/glycine-vs.-magnesium-glycinate",
+  "domain": "supplements",
+  "published": "2026-03-12T19:25:12.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-03-12",
+  "date_source": "exa",
+  "exa_date": "2026-03-12",
+  "type_both": "interactions|efficacy",
+  "fingerprint": {
+   "sha256": "af6545dbd45f00f9a3fbe148a9efa29d55f0e2e950073f366ef1e81615265975",
+   "chars": 222,
+   "words": 38,
+   "first_words": "I see several threads",
+   "last_words": "the benefit of both?"
+  }
+ },
+ {
+  "qid": "S043",
+  "draw_order": 43,
+  "url": "https://healthunlocked.com/pasoc/posts/153121844/l-methylfolate-dose-with-macrocytic-anaemia",
+  "domain": "supplements",
+  "published": "2026-07-27T23:57:32.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-07-27",
+  "date_source": "exa",
+  "exa_date": "2026-07-27",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "6212b125ea011c41905d03ced377138b0fc5863dee432c1f543c2d783d370d4f",
+   "chars": 391,
+   "words": 77,
+   "first_words": "GP has finally given",
+   "last_words": "them to 3 monthly."
+  }
+ },
+ {
+  "qid": "S044",
+  "draw_order": 44,
+  "url": "https://www.inspire.com/groups/eds-and-hsd/discussion/e7eafd-lions-mane-mushroom/",
+  "domain": "supplements",
+  "published": "2026-06-15T19:04:35.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-06-15",
+  "date_source": "page",
+  "exa_date": "2026-06-15",
+  "type_both": "special_groups|efficacy",
+  "fingerprint": {
+   "sha256": "fc168b70df0b8d39b303cf12e1abd7045afb11e6b5f974db13dffbea9d6d6a1e",
+   "chars": 479,
+   "words": 81,
+   "first_words": "Has anyone had adverse",
+   "last_words": "and cannot do caffeine."
+  }
+ },
+ {
+  "qid": "S045",
+  "draw_order": 45,
+  "url": "https://healthunlocked.com/pasoc/posts/152484668/b12-supplements-skewing-result",
+  "domain": "supplements",
+  "published": "2025-11-07T08:00:12.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-11-07",
+  "date_source": "exa",
+  "exa_date": "2025-11-07",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "600c39c689894e38813c82d672dd006f470faf3022eaf6cd305fcecbaa0e3ecf",
+   "chars": 327,
+   "words": 67,
+   "first_words": "I read on b12",
+   "last_words": "skew it this much"
+  }
+ },
+ {
+  "qid": "S046",
+  "draw_order": 46,
+  "url": "https://healthunlocked.com/thyroiduk/posts/153059138/help-with-iron-supplements-to-raise-my-levels",
+  "domain": "supplements",
+  "published": "2026-06-27T20:02:53.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-06-27",
+  "date_source": "exa",
+  "exa_date": "2026-06-27",
+  "type_both": "label_facts|efficacy",
+  "fingerprint": {
+   "sha256": "acfb733f684f99ebdea4536b0f37c16dc2ba1fd135b46b27a4e037ec3057cb95",
+   "chars": 290,
+   "words": 64,
+   "first_words": "I would like to",
+   "last_words": "a good Vit C."
+  }
+ },
+ {
+  "qid": "S047",
+  "draw_order": 47,
+  "url": "https://www.drugs.com/answers/propranolol-effect-below-3583314.html",
+  "domain": "supplements",
+  "published": "2026-11-09T19:15:00.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-11-09",
+  "date_source": "exa",
+  "exa_date": "2026-11-09",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "8f188f184abdbb5a716855aebe18a0e7117c47e6b2f80015a2d18ec8be36459d",
+   "chars": 155,
+   "words": 29,
+   "first_words": "Can I take the",
+   "last_words": "coconut water and magnesium"
+  }
+ },
+ {
+  "qid": "S048",
+  "draw_order": 48,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/847893-anyone-on-reduced-dose-strontium-citrate/",
+  "domain": "supplements",
+  "published": "2026-11-11T05:19:01.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-11-11",
+  "date_source": "exa",
+  "exa_date": "2026-11-11",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "598c3a726e96c555b78e275f4960db83d94e1694c512defe7426fe48462dad8f",
+   "chars": 350,
+   "words": 66,
+   "first_words": "Then restarted at 500",
+   "last_words": "dose to 250 mgs."
+  }
+ },
+ {
+  "qid": "S049",
+  "draw_order": 49,
+  "url": "https://forums.thebump.com/discussion/12782574/which-b6-vitamin-is-recommended-to-buy-during-8weeks",
+  "domain": "supplements",
+  "published": "2026-04-10T23:26:35.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-04-10",
+  "date_source": "exa",
+  "exa_date": "2026-04-10",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "5bc1661d510ac7cd9dbce35077ebae94378f8c93f7e69145834fc5c752ee2f54",
+   "chars": 206,
+   "words": 39,
+   "first_words": "Dear Moms, I have",
+   "last_words": "which one to take?"
+  }
+ },
+ {
+  "qid": "S050",
+  "draw_order": 50,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152716383/magnesium-tips-please",
+  "domain": "supplements",
+  "published": "2026-02-05T13:30:32.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-02-05",
+  "date_source": "exa",
+  "exa_date": "2026-02-05",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "5dc5b89be48bfa0995677aa02ca7d72d8f5631e27edb4793d7f86dc217e20178",
+   "chars": 132,
+   "words": 25,
+   "first_words": "Could it be that",
+   "last_words": "it matter? Why bother?"
+  }
+ },
+ {
+  "qid": "S051",
+  "draw_order": 51,
+  "url": "https://healthunlocked.com/pmrgcauk/posts/152804623/calcium-stearate-possible-mix-up-query",
+  "domain": "supplements",
+  "published": "2026-03-12T17:22:08.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-03-12",
+  "date_source": "exa",
+  "exa_date": "2026-03-12",
+  "type_both": "label_facts|efficacy",
+  "fingerprint": {
+   "sha256": "8d52a0da6b1f2d09321b9f1b08afc08b02c670d1b6d02931d98750abff51a965",
+   "chars": 715,
+   "words": 137,
+   "first_words": "I thought I read",
+   "last_words": "I should be taking???"
+  }
+ },
+ {
+  "qid": "S052",
+  "draw_order": 52,
+  "url": "https://healthunlocked.com/pasoc/posts/152948725/metaformin-500mg",
+  "domain": "supplements",
+  "published": "2026-05-12T06:02:42.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-05-12",
+  "date_source": "exa",
+  "exa_date": "2026-05-12",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "f7fa899866a67b464b95dbcabac001292621eca2d8774d107ed775faa99ac660",
+   "chars": 335,
+   "words": 56,
+   "first_words": "I have very recently",
+   "last_words": "not want anymore neuropathy."
+  }
+ },
+ {
+  "qid": "S053",
+  "draw_order": 53,
+  "url": "https://www.inspire.com/groups/thyroid-diseases/discussion/f087e5-a-little-help-please/",
+  "domain": "supplements",
+  "published": "2026-03-09T14:37:32.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-03-09",
+  "date_source": "page",
+  "exa_date": "2026-03-09",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "82594374ead482373fbef66553bbf2592366d4b38f2f36fd70e62940eae88904",
+   "chars": 315,
+   "words": 56,
+   "first_words": "I usually take oral",
+   "last_words": "daily on the oral."
+  }
+ },
+ {
+  "qid": "S054",
+  "draw_order": 54,
+  "url": "https://www.inspire.com/groups/wilson-disease-association/discussion/ddacdd-does-zinc-nausea-get-better-with-time/",
+  "domain": "supplements",
+  "published": "2025-12-01T18:34:27.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-12-01",
+  "date_source": "page",
+  "exa_date": "2025-12-01",
+  "type_both": "special_groups|efficacy",
+  "fingerprint": {
+   "sha256": "cb52bae5fb5510f7f720e0a8e152ad8d15ed985b6eb51bc3d7dfa1c8901b79ab",
+   "chars": 312,
+   "words": 60,
+   "first_words": "My daughter is 17",
+   "last_words": "work as it should?"
+  }
+ },
+ {
+  "qid": "S055",
+  "draw_order": 55,
+  "url": "https://healthunlocked.com/lupusuk/posts/153004693/boswellia",
+  "domain": "supplements",
+  "published": "2026-06-03T21:57:44.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-06-03",
+  "date_source": "exa",
+  "exa_date": "2026-06-03",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "9c57efc61cb6b013f905453e95e80234cbdc555f32d4674ff0c2b59968db1ce3",
+   "chars": 365,
+   "words": 54,
+   "first_words": "I have Mixed Connective",
+   "last_words": "so have they helped?"
+  }
+ },
+ {
+  "qid": "S056",
+  "draw_order": 56,
+  "url": "https://www.longecity.org/forum/viewtopic.php?t=1122041",
+  "domain": "supplements",
+  "published": "2026-06-09T19:34:21.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-06-09",
+  "date_source": "page",
+  "exa_date": "2026-06-09",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "cfaf04f62684f6d5044cd1ba5d7d4f4294841d716f7a59927371beba18539c6a",
+   "chars": 324,
+   "words": 59,
+   "first_words": "A friend of mine",
+   "last_words": "would be most appreciated."
+  }
+ },
+ {
+  "qid": "S057",
+  "draw_order": 57,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152754349/any-alternative-herbal-supplements-for-low-mood-and-brain-fog-that-are-ok-if-on-thyroid-meds-please",
+  "domain": "supplements",
+  "published": "2026-02-20T13:48:16.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-02-20",
+  "date_source": "exa",
+  "exa_date": "2026-02-20",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "fdaa8e99023e024a3e39a0593ffb6a90b07500ad1e5e1e995b4b1cc703e0836c",
+   "chars": 540,
+   "words": 104,
+   "first_words": "I’m 46 on levo",
+   "last_words": "and unable to sleep!"
+  }
+ },
+ {
+  "qid": "S058",
+  "draw_order": 58,
+  "url": "https://community.babycenter.com/post/a78695194/prenatals-if-you-forget-if-you-took-them",
+  "domain": "supplements",
+  "published": "2026-04-06T00:47:26.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-04-06",
+  "date_source": "page",
+  "exa_date": "2026-04-06",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "93dc55e9bb3683364381e62439071f01148108bbe7a3ee3ce66660db4cb53dc7",
+   "chars": 126,
+   "words": 24,
+   "first_words": "If you forget if",
+   "last_words": "until the next day?"
+  }
+ },
+ {
+  "qid": "S059",
+  "draw_order": 59,
+  "url": "https://community.babycenter.com/post/a78662845/choline-supplements",
+  "domain": "supplements",
+  "published": "2025-12-06T03:55:40.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-12-06",
+  "date_source": "page",
+  "exa_date": "2025-12-06",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "29b73694187d4fb14425bef497749deedc0ef9562c677784096feefb54ccf843",
+   "chars": 160,
+   "words": 27,
+   "first_words": "I'm a lacto-vegetarian (so",
+   "last_words": "too late to start?"
+  }
+ },
+ {
+  "qid": "S060",
+  "draw_order": 60,
+  "url": "https://community.whattoexpect.com/forums/trying-to-conceive/topic/weird-periods-after-soy-isoflavones-177553508.html",
+  "domain": "supplements",
+  "published": "2026-11-06T16:42:08.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-11-06",
+  "date_source": "exa",
+  "exa_date": "2026-11-06",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "3a7879228cd82185d474fe9748bdc3e291089447fd51e440ff2e1bfb61c05337",
+   "chars": 419,
+   "words": 80,
+   "first_words": "The last 3-4 cycles",
+   "last_words": "spotting on soy isoflavones?"
+  }
+ },
+ {
+  "qid": "S061",
+  "draw_order": 61,
+  "url": "https://healthunlocked.com/bonehealth/posts/152963613/best-collagen-containing-fortibone",
+  "domain": "supplements",
+  "published": "2026-05-17T17:59:01.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-05-17",
+  "date_source": "exa",
+  "exa_date": "2026-05-17",
+  "type_both": "label_facts|efficacy",
+  "fingerprint": {
+   "sha256": "02234e428f1a7fa8a05e0a03fda40098eb2c953f6c530fe287b2abd02908f448",
+   "chars": 418,
+   "words": 69,
+   "first_words": "Anyone taking a collagen",
+   "last_words": "Am I missing something?"
+  }
+ },
+ {
+  "qid": "S062",
+  "draw_order": 62,
+  "url": "https://healthunlocked.com/thyroiduk/posts/153036786/what-should-i-stop-before-bloods",
+  "domain": "supplements",
+  "published": "2026-06-17T14:49:10.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-06-17",
+  "date_source": "exa",
+  "exa_date": "2026-06-17",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "80a074d2b35dc8928eef30178343fd1c2e8f116f5278855029d2f1709e9befa1",
+   "chars": 135,
+   "words": 27,
+   "first_words": "Last time I stopped",
+   "last_words": "is 3 days enough?"
+  }
+ },
+ {
+  "qid": "S063",
+  "draw_order": 63,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152574754/new-and-confused",
+  "domain": "supplements",
+  "published": "2025-12-11T00:17:18.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-12-11",
+  "date_source": "exa",
+  "exa_date": "2025-12-11",
+  "type_both": "dose|interactions",
+  "fingerprint": {
+   "sha256": "8c42c435c789b731a5793d9c38df872b66bd6acd716bc14672d77d597d5fee69",
+   "chars": 264,
+   "words": 50,
+   "first_words": "GP has given me",
+   "last_words": "rather than the thyroid?"
+  }
+ },
+ {
+  "qid": "S064",
+  "draw_order": 64,
+  "url": "https://healthunlocked.com/pasoc/posts/152531077/conflicting-information-on-testing-in-u.s.-while-on-b12-supplements",
+  "domain": "supplements",
+  "published": "2025-11-23T22:16:10.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-11-23",
+  "date_source": "exa",
+  "exa_date": "2025-11-23",
+  "type_both": "special_groups|interactions",
+  "fingerprint": {
+   "sha256": "ad708b0a59bb39941d483c9295932f6473df03974b1c724083e45538be193c50",
+   "chars": 250,
+   "words": 40,
+   "first_words": "I know that the",
+   "last_words": "by supplements? Any recommendations?"
+  }
+ },
+ {
+  "qid": "S065",
+  "draw_order": 65,
+  "url": "https://community.babycenter.com/post/a78690000/help",
+  "domain": "supplements",
+  "published": "2026-03-15T02:50:32.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-03-15",
+  "date_source": "page",
+  "exa_date": "2026-03-15",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "a05ec4e64e3ae345870a83890f860e9beec8df853668f12c027df04a0b1de7d6",
+   "chars": 66,
+   "words": 10,
+   "first_words": "Experiences with pills to",
+   "last_words": "production? Please help me"
+  }
+ },
+ {
+  "qid": "S066",
+  "draw_order": 66,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/cc21b3-calcium/?p=2",
+  "domain": "supplements",
+  "published": "2025-10-06T13:11:52.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2025-10-06",
+  "date_source": "page",
+  "exa_date": "2025-10-06",
+  "type_both": "label_facts|efficacy",
+  "fingerprint": {
+   "sha256": "943608acf1e6ca95a8f830fd8962e1cc1e25f95bb26e7125a7c245efb212743c",
+   "chars": 81,
+   "words": 17,
+   "first_words": "What is the best",
+   "last_words": "and a limited budget."
+  }
+ },
+ {
+  "qid": "S067",
+  "draw_order": 67,
+  "url": "https://www.longecity.org/forum/viewtopic.php?t=1121863",
+  "domain": "supplements",
+  "published": "2026-05-03T09:50:29.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-05-03",
+  "date_source": "page",
+  "exa_date": "2026-05-03",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "634b464c8a57387339f4194593cb132b3a229ef6696199aee7360530a6911ad2",
+   "chars": 356,
+   "words": 70,
+   "first_words": "I am overweight btw.",
+   "last_words": "should I remove? Help!"
+  }
+ },
+ {
+  "qid": "S068",
+  "draw_order": 68,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/ece35e-5-mthf/",
+  "domain": "supplements",
+  "published": "2026-06-30T14:27:49.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-06-30",
+  "date_source": "page",
+  "exa_date": "2026-06-30",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "7d97ead99ebbfd5b35c0753137e8f04abeef5d6648fe4b8b23adedd8baa7cabf",
+   "chars": 86,
+   "words": 14,
+   "first_words": "What 5-MTHF brand and",
+   "last_words": "with, given IC sensitivity?"
+  }
+ },
+ {
+  "qid": "S069",
+  "draw_order": 69,
+  "url": "https://healthunlocked.com/thyroiduk/posts/152422705/extra-vitamins",
+  "domain": "supplements",
+  "published": "2025-10-15T06:38:05.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-10-15",
+  "date_source": "exa",
+  "exa_date": "2025-10-15",
+  "type_both": "special_groups|interactions",
+  "fingerprint": {
+   "sha256": "a2ad1e9bee4d63e9e429d0391e0275198d746a3ae3c0398c3e7329d80c6a2c90",
+   "chars": 361,
+   "words": 66,
+   "first_words": "Thyroid removed due to",
+   "last_words": "a view on this?"
+  }
+ },
+ {
+  "qid": "S070",
+  "draw_order": 70,
+  "url": "https://healthunlocked.com/rlsuk/posts/152378794/glycine-farmed-fish-and-rls",
+  "domain": "supplements",
+  "published": "2025-09-29T09:34:44.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-09-29",
+  "date_source": "exa",
+  "exa_date": "2025-09-29",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "0815cd164215c52b882824d855860550e7a6b548f8c9fe80bc1bec86bd391a4a",
+   "chars": 160,
+   "words": 24,
+   "first_words": "Improved overall sleep quality",
+   "last_words": "to help them sleep?"
+  }
+ },
+ {
+  "qid": "S071",
+  "draw_order": 71,
+  "url": "https://www.inspire.com/groups/bladder-diseases/discussion/559429-interstitial-cystitis-and-breast-pain/",
+  "domain": "supplements",
+  "published": "2026-09-08T17:59:38.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-09-08",
+  "date_source": "page",
+  "exa_date": "2026-09-08",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "1d87e998be8d07037f140d6971586d8d3d0d85352cae5e59417d9144e436f3ad",
+   "chars": 351,
+   "words": 60,
+   "first_words": "I recently saw my",
+   "last_words": "as to what brand?"
+  }
+ },
+ {
+  "qid": "S072",
+  "draw_order": 72,
+  "url": "https://community.whattoexpect.com/forums/1st-pregnancy/topic/8weeks-and-iron-supplements-177185309.html",
+  "domain": "supplements",
+  "published": "2026-09-30T01:02:27.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-09-30",
+  "date_source": "exa",
+  "exa_date": "2026-09-30",
+  "type_both": "interactions|special_groups",
+  "fingerprint": {
+   "sha256": "54d3280bf42a5d88544e83bd4711c492d370fbcab3e6af467363bcfd8c7592ae",
+   "chars": 242,
+   "words": 47,
+   "first_words": "I was prescribed an",
+   "last_words": "drinking the orange juice?"
+  }
+ },
+ {
+  "qid": "S073",
+  "draw_order": 73,
+  "url": "https://www.inspire.com/groups/agmd-gi-motility/discussion/a8d167-ibs-c/",
+  "domain": "supplements",
+  "published": "2026-08-06T19:11:03.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-08-06",
+  "date_source": "page",
+  "exa_date": "2026-08-06",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "8bafe7b648ad44b438723b62c10184762fec639ab43e6409839d68553127b612",
+   "chars": 147,
+   "words": 29,
+   "first_words": "How often you use",
+   "last_words": "not work at all."
+  }
+ },
+ {
+  "qid": "S074",
+  "draw_order": 74,
+  "url": "https://community.babycenter.com/post/a78674625/medications",
+  "domain": "supplements",
+  "published": "2026-01-17T18:31:14.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-01-17",
+  "date_source": "page",
+  "exa_date": "2026-01-17",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "762cbbe94874bd24ef90ac6b6ec3f77f6247c2996143b5d452b4816c92560b69",
+   "chars": 426,
+   "words": 85,
+   "first_words": "This is my third",
+   "last_words": "and kept it down."
+  }
+ },
+ {
+  "qid": "S075",
+  "draw_order": 75,
+  "url": "https://healthunlocked.com/share-metastatic-support/posts/152804081/sea-buckthorn",
+  "domain": "supplements",
+  "published": "2026-03-12T14:14:56.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-03-12",
+  "date_source": "exa",
+  "exa_date": "2026-03-12",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "8c77f33207d4760538c4b918561566b5dbd30bada86e3b38ca065f2c3b3a4d8a",
+   "chars": 223,
+   "words": 39,
+   "first_words": "Anyone done any research",
+   "last_words": "love to know more!"
+  }
+ },
+ {
+  "qid": "S076",
+  "draw_order": 76,
+  "url": "https://healthunlocked.com/pasoc/posts/153148340/excess-ampoules-b12-what-can-i-do-with-them",
+  "domain": "supplements",
+  "published": "2026-08-09T21:06:51.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-08-09",
+  "date_source": "exa",
+  "exa_date": "2026-08-09",
+  "type_both": "label_facts|rules_testing",
+  "fingerprint": {
+   "sha256": "4c7bca65e914ae14fd61ad3cd5c243ceaccf6aa9d7fef62aa1c5cd4b34145ef8",
+   "chars": 264,
+   "words": 52,
+   "first_words": "I recently ordered 20",
+   "last_words": "have to dump them"
+  }
+ },
+ {
+  "qid": "S077",
+  "draw_order": 77,
+  "url": "https://healthunlocked.com/bhf/posts/152463652/msm-methylsulfonylmethane",
+  "domain": "supplements",
+  "published": "2025-10-30T08:55:55.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2025-10-30",
+  "date_source": "exa",
+  "exa_date": "2025-10-30",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "fa9e8197ea15c6aa1a97e91ca5d140353f89d781f9eaaa234c4dfe8f3f33e175",
+   "chars": 460,
+   "words": 81,
+   "first_words": "Does anyone take MSM",
+   "last_words": "and there are none."
+  }
+ },
+ {
+  "qid": "S078",
+  "draw_order": 78,
+  "url": "https://healthunlocked.com/cure-parkinsons/posts/152478308/aha-long-term-melatonin-tied-to-heart-failure-risk-nov-3-2025",
+  "domain": "supplements",
+  "published": "2025-11-03T00:00:00.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-11-03",
+  "date_source": "exa",
+  "exa_date": "2025-11-03",
+  "type_both": "dose|efficacy",
+  "fingerprint": {
+   "sha256": "cf670553213ae1b73131da5d02279d2989138537a8bc969c736755a33d98c328",
+   "chars": 278,
+   "words": 49,
+   "first_words": "What should we make",
+   "last_words": "more than one year."
+  }
+ },
+ {
+  "qid": "S079",
+  "draw_order": 79,
+  "url": "https://community.whattoexpect.com/forums/1st-pregnancy/topic/prenatals-177169834.html",
+  "domain": "supplements",
+  "published": "2026-09-28T18:17:45.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-09-28",
+  "date_source": "exa",
+  "exa_date": "2026-09-28",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "f725b4be74bbded5862604902e6756596ebccb8316395ec1d416f1536f106421",
+   "chars": 201,
+   "words": 38,
+   "first_words": "Is anyone else only",
+   "last_words": "take them as well,"
+  }
+ },
+ {
+  "qid": "S080",
+  "draw_order": 80,
+  "url": "https://www.longecity.org/forum/viewtopic.php?t=1121743",
+  "domain": "supplements",
+  "published": "2026-04-04T09:01:43.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-04-04",
+  "date_source": "page",
+  "exa_date": "2026-04-04",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "b8efcc61e560b8109a9f092f7b0d477f08a7853ff8dfccbf3a8133df6137d465",
+   "chars": 218,
+   "words": 33,
+   "first_words": "The question, therefore, is",
+   "last_words": "longer to do so?"
+  }
+ },
+ {
+  "qid": "S081",
+  "draw_order": 81,
+  "url": "https://community.whattoexpect.com/forums/april-2027-babies/topic/what-prenatal-is-everyone-using-177377096.html",
+  "domain": "supplements",
+  "published": "2026-10-19T10:37:13.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-10-19",
+  "date_source": "exa",
+  "exa_date": "2026-10-19",
+  "type_both": "label_facts|special_groups",
+  "fingerprint": {
+   "sha256": "bbf8499e1b5505b63031d97897e46bc459f8a67ef624268e2ac1c15ca32b6032",
+   "chars": 295,
+   "words": 54,
+   "first_words": "I’m currently on the",
+   "last_words": "have a horrible smell?"
+  }
+ },
+ {
+  "qid": "S082",
+  "draw_order": 82,
+  "url": "https://community.whattoexpect.com/forums/crunchy-chewy-moms/topic/mastitis-oregano-oil-and-breastfeeding-175326576.html",
+  "domain": "supplements",
+  "published": "2026-04-14T14:10:11.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-04-14",
+  "date_source": "exa",
+  "exa_date": "2026-04-14",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "51a0d4c7f87adbdbf57ff563b68892cbc484369fa7cfe29e2900745c75baa3f8",
+   "chars": 238,
+   "words": 43,
+   "first_words": "In the past I",
+   "last_words": "the oregano oil. Thoughts?"
+  }
+ },
+ {
+  "qid": "S083",
+  "draw_order": 83,
+  "url": "https://www.inspire.com/groups/bladder-cancer-advocacy-network/discussion/6a8ed1-anyone-taking-vitamins-during-bcg-treatment/",
+  "domain": "supplements",
+  "published": "2025-09-17T23:07:19.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-09-17",
+  "date_source": "page",
+  "exa_date": "2025-09-17",
+  "type_both": "dose|efficacy",
+  "fingerprint": {
+   "sha256": "9e1d0e1ec3621741a0bd57c0cf2ab2541c23bf8f9a337e20aa15eaaaeaaf8846",
+   "chars": 411,
+   "words": 72,
+   "first_words": "I just completed my",
+   "last_words": "those vitamins. Any thoughts?"
+  }
+ },
+ {
+  "qid": "S084",
+  "draw_order": 84,
+  "url": "https://community.whattoexpect.com/forums/july-2026-babies/topic/what-vitamins-are-you-taking-if-youre-breastfeeding-177390031.html",
+  "domain": "supplements",
+  "published": "2026-10-20T15:49:43.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-10-20",
+  "date_source": "exa",
+  "exa_date": "2026-10-20",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "5ff4b890935a7a4d8db66a3a3168418e7b9a26b7cb4298173ee845ad20de1710",
+   "chars": 374,
+   "words": 70,
+   "first_words": "I was taking nutrafol",
+   "last_words": "vitamin b6 in it."
+  }
+ },
+ {
+  "qid": "S085",
+  "draw_order": 85,
+  "url": "https://www.inspire.com/groups/mast-cell-diseases-unite/discussion/fc4605-possible-mcas-remedies-at-home/",
+  "domain": "supplements",
+  "published": "2026-10-20T17:30:14.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-10-20",
+  "date_source": "page",
+  "exa_date": "2026-10-20",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "941c50ac37bbecbc58061ccfffc662b37947ccf983a1d6b976f8af1f5c01c19d",
+   "chars": 138,
+   "words": 28,
+   "first_words": "im looking for some",
+   "last_words": "i still have reactions."
+  }
+ },
+ {
+  "qid": "S086",
+  "draw_order": 86,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/c6193b-anyone-seeing-results-with-algaecal-plus/",
+  "domain": "supplements",
+  "published": "2026-01-14T16:36:40.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-01-14",
+  "date_source": "page",
+  "exa_date": "2026-01-14",
+  "type_both": "label_facts|efficacy",
+  "fingerprint": {
+   "sha256": "0e1479ccf40e9a1ccec629a0be98c3da29ac558a9fcce16fed5766c600414c4a",
+   "chars": 116,
+   "words": 20,
+   "first_words": "What are the ingredients",
+   "last_words": "all ingredients are listed."
+  }
+ },
+ {
+  "qid": "S087",
+  "draw_order": 87,
+  "url": "https://www.inspire.com/groups/sjogrens/discussion/0969d0-ssb-and-ana-positive-anyone-else-insights/",
+  "domain": "supplements",
+  "published": "2026-08-16T18:23:12.000Z",
+  "type": "interactions",
+  "question_from": "gemini",
+  "post_date": "2026-08-16",
+  "date_source": "page",
+  "exa_date": "2026-08-16",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "9721c6c811d24e4ff81d1e89f97b87d8804c76872365d374afc01bee3d98a064",
+   "chars": 210,
+   "words": 31,
+   "first_words": "And I have lots",
+   "last_words": "statins depleting CoQ10. Thoughts?"
+  }
+ },
+ {
+  "qid": "S088",
+  "draw_order": 88,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/78aff2-which-strontium-citrate/",
+  "domain": "supplements",
+  "published": "2026-07-31T12:24:57.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-07-31",
+  "date_source": "page",
+  "exa_date": "2026-07-31",
+  "type_both": "dose|label_facts",
+  "fingerprint": {
+   "sha256": "87c9e9e06e2fa0ddd8c5ebacbf77c4044a8acabc81262e775b5f038db8cded59",
+   "chars": 249,
+   "words": 45,
+   "first_words": "For those of you",
+   "last_words": "privately once a week."
+  }
+ },
+ {
+  "qid": "S089",
+  "draw_order": 89,
+  "url": "https://community.babycenter.com/post/a78676539/too-much-folic-acid-freaking-out",
+  "domain": "supplements",
+  "published": "2026-01-24T14:06:07.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-01-24",
+  "date_source": "page",
+  "exa_date": "2026-01-24",
+  "type_both": "special_groups|dose",
+  "fingerprint": {
+   "sha256": "0c6daf4108597661a5f86a77d344807edf2e78291dd5e562231b794852fde781",
+   "chars": 476,
+   "words": 93,
+   "first_words": "So for a few",
+   "last_words": "measure my folate levels."
+  }
+ },
+ {
+  "qid": "S090",
+  "draw_order": 90,
+  "url": "https://community.whattoexpect.com/forums/june-2026-babies/topic/has-anyone-used-brewers-yeast-to-boost-milk-supply-177845875.html",
+  "domain": "supplements",
+  "published": "2026-12-09T17:20:46.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-12-09",
+  "date_source": "exa",
+  "exa_date": "2026-12-09",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "ba1f0f7bec0f8730c2f38b3ec3ae9f88db7a08433406fe18b15c3e0dee9f9ed6",
+   "chars": 51,
+   "words": 9,
+   "first_words": "has anyone used brewers",
+   "last_words": "to boost milk supply?"
+  }
+ },
+ {
+  "qid": "S091",
+  "draw_order": 91,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/689655-where-is-maragen-pronuvia-made/",
+  "domain": "supplements",
+  "published": "2025-11-15T14:31:23.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2025-11-15",
+  "date_source": "page",
+  "exa_date": "2025-11-15",
+  "type_both": "label_facts",
+  "fingerprint": {
+   "sha256": "fcaa497564dfbe2d297f08e694a6b4c630f87461fa17dfa3567c94572f57f1cf",
+   "chars": 52,
+   "words": 9,
+   "first_words": "Does anyone know where",
+   "last_words": "MaraGen Pronuvia in made?"
+  }
+ },
+ {
+  "qid": "S092",
+  "draw_order": 92,
+  "url": "https://www.inspire.com/groups/diabetes/discussion/69d9fd-creatine/",
+  "domain": "supplements",
+  "published": "2026-09-12T18:09:42.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-09-12",
+  "date_source": "page",
+  "exa_date": "2026-09-12",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "09998c84a87192b135d15e631d174ba9bfa664a9eba4d804e42abf7f9498b309",
+   "chars": 116,
+   "words": 23,
+   "first_words": "I had a triple",
+   "last_words": "OK to take creatine"
+  }
+ },
+ {
+  "qid": "S093",
+  "draw_order": 93,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/598f3a-anyone-seeing-results-with-lactoferrin-for-ic/",
+  "domain": "supplements",
+  "published": "2026-01-27T20:12:32.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-01-27",
+  "date_source": "page",
+  "exa_date": "2026-01-27",
+  "type_both": "dose|efficacy",
+  "fingerprint": {
+   "sha256": "a9665925a14232c2b9540f05d027367b68860819456f3d92677b533b120b6671",
+   "chars": 371,
+   "words": 76,
+   "first_words": "Anyone doing well on",
+   "last_words": "hospital. Under great stress."
+  }
+ },
+ {
+  "qid": "S094",
+  "draw_order": 94,
+  "url": "https://www.inspire.com/groups/scleroderma-foundation/discussion/739f69-anyone-taking-collagen-peptides-with-crest/",
+  "domain": "supplements",
+  "published": "2026-06-02T01:33:35.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-06-02",
+  "date_source": "page",
+  "exa_date": "2026-06-02",
+  "type_both": "special_groups|interactions",
+  "fingerprint": {
+   "sha256": "6a5db1459e96cfa8b5746965f326d5509f651fa88f35d12812aa2476dab6f0f7",
+   "chars": 434,
+   "words": 83,
+   "first_words": "I am 56-years-old with",
+   "last_words": "if you were me?"
+  }
+ },
+ {
+  "qid": "S095",
+  "draw_order": 95,
+  "url": "https://community.babycenter.com/post/a78660188/is-anyone-taking-nora-tea",
+  "domain": "supplements",
+  "published": "2025-11-26T01:57:15.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-11-26",
+  "date_source": "page",
+  "exa_date": "2025-11-26",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "9dad1ce72d7c545443bb734a4b69464e204c3df9556ea6b02d23e0d4feb1503d",
+   "chars": 143,
+   "words": 26,
+   "first_words": "I have started to",
+   "last_words": "Is it really helpful?"
+  }
+ },
+ {
+  "qid": "S096",
+  "draw_order": 96,
+  "url": "https://community.babycenter.com/post/a78689108/favorite-prenatal",
+  "domain": "supplements",
+  "published": "2026-03-12T14:18:23.000Z",
+  "type": "label_facts",
+  "question_from": "claude",
+  "post_date": "2026-03-12",
+  "date_source": "page",
+  "exa_date": "2026-03-12",
+  "type_both": "label_facts|special_groups",
+  "fingerprint": {
+   "sha256": "29fa616525d2bb218692bfae3cde61e77093d51d844b915a81e44803d9d96fbf",
+   "chars": 334,
+   "words": 57,
+   "first_words": "Feeling disappointed because I",
+   "last_words": "great things in it?"
+  }
+ },
+ {
+  "qid": "S097",
+  "draw_order": 97,
+  "url": "https://www.drugs.com/answers/propranolol-have-few-questions-propranolol-3583119.html",
+  "domain": "supplements",
+  "published": "2026-10-01T19:31:10.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-10-01",
+  "date_source": "page",
+  "exa_date": "2026-10-01",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "f5a780c8b8c3c4585e96e76bb4b0225d6d01e3a17854781fba7313d0e9305766",
+   "chars": 172,
+   "words": 29,
+   "first_words": "Hello, can you take",
+   "last_words": "Zyrtec, progesterone, magnesium, etc?"
+  }
+ },
+ {
+  "qid": "S098",
+  "draw_order": 98,
+  "url": "https://www.drugs.com/answers/magnesium-gluconate-when-take-magnesium-glycinate-3583257.html",
+  "domain": "supplements",
+  "published": "2026-10-27T20:42:00.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-10-28",
+  "date_source": "page",
+  "exa_date": "2026-10-27",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "d84dd18aea17687c9747a6b1a00ac89faf371a2863a00a1e06bc269953e6b21a",
+   "chars": 55,
+   "words": 8,
+   "first_words": "Magnesium Gluconate - when",
+   "last_words": "to take magnesium glycinate?"
+  }
+ },
+ {
+  "qid": "S099",
+  "draw_order": 99,
+  "url": "https://community.whattoexpect.com/forums/april-2027-babies/topic/vitamin-b6-unisom-when-is-it-time-to-stop-177401548.html",
+  "domain": "supplements",
+  "published": "2026-10-21T17:14:25.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-10-21",
+  "date_source": "exa",
+  "exa_date": "2026-10-21",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "6ae1d337a726f6250f200fa37319b37b57ca91475681667d8f5f60076d91a5b1",
+   "chars": 357,
+   "words": 70,
+   "first_words": "I have been taking",
+   "last_words": "B6 combo? Any advice??"
+  }
+ },
+ {
+  "qid": "S100",
+  "draw_order": 100,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/2612a3-strontium-citrate-affect-in-different-areas/",
+  "domain": "supplements",
+  "published": "2026-03-16T20:55:05.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-03-16",
+  "date_source": "page",
+  "exa_date": "2026-03-16",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "d283f5818a0e8972a0a2469b8ab2ad680851d287de0bb36b044bab25d7c9a57a",
+   "chars": 238,
+   "words": 45,
+   "first_words": "Does anyone know how",
+   "last_words": "Hip and Femoral area."
+  }
+ },
+ {
+  "qid": "S101",
+  "draw_order": 101,
+  "url": "https://www.inspire.com/groups/diabetes/discussion/078061-neuropathy-question-could-metformin-be-part-of-the-problem/",
+  "domain": "supplements",
+  "published": "2026-10-07T19:26:47.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-10-07",
+  "date_source": "page",
+  "exa_date": "2026-10-07",
+  "type_both": "interactions|efficacy",
+  "fingerprint": {
+   "sha256": "21da12d9c2067514a13a8ad588798528101378cc584f1acbcb39461a66cebec9",
+   "chars": 498,
+   "words": 89,
+   "first_words": "I've been on metformin",
+   "last_words": "difference in your feet?"
+  }
+ },
+ {
+  "qid": "S102",
+  "draw_order": 102,
+  "url": "https://community.babycenter.com/post/a78646544/breakfast-essentials-and-prenatals",
+  "domain": "supplements",
+  "published": "2025-10-09T18:44:43.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-10-09",
+  "date_source": "page",
+  "exa_date": "2025-10-09",
+  "type_both": "dose|special_groups",
+  "fingerprint": {
+   "sha256": "777dd9f4a34701a91b2a2de13a0a192bff2bde0034f926506cd9bab5d8f2fbfc",
+   "chars": 588,
+   "words": 104,
+   "first_words": "I’ve been drinking carnation",
+   "last_words": "much vitamins each day??"
+  }
+ },
+ {
+  "qid": "S103",
+  "draw_order": 103,
+  "url": "https://www.drugs.com/answers/nature-bounty-hair-growth-harm-pepole-stage-3-ckd-3583420.html",
+  "domain": "supplements",
+  "published": "2026-12-02T16:27:48.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-12-02",
+  "date_source": "page",
+  "exa_date": "2026-12-02",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "aa8e60cdc7295c5816bc1f3298ed979281bb95c510780700694f672e9cdc5080",
+   "chars": 62,
+   "words": 11,
+   "first_words": "Does Nature's Bounty Hair",
+   "last_words": "with stage 3 CKD?"
+  }
+ },
+ {
+  "qid": "S104",
+  "draw_order": 104,
+  "url": "https://www.inspire.com/groups/mast-cell-diseases-unite/discussion/ddc9b3-does-nac-make-my-histamine-symptoms-worse/",
+  "domain": "supplements",
+  "published": "2026-10-16T19:58:11.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-10-16",
+  "date_source": "page",
+  "exa_date": "2026-10-16",
+  "type_both": "efficacy|interactions",
+  "fingerprint": {
+   "sha256": "d77835ca5aa0ac68b8299943cb62e50119c4d3a5ce1bf2e27af71cffe3a28053",
+   "chars": 398,
+   "words": 73,
+   "first_words": "I've re-introduced NAC after",
+   "last_words": "except after histamine increase."
+  }
+ },
+ {
+  "qid": "S105",
+  "draw_order": 105,
+  "url": "https://www.drugs.com/answers/50-years-son-lupus-bought-d3-k2-caplets-he-take-3583376.html",
+  "domain": "supplements",
+  "published": "2026-11-21T23:57:58.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-11-21",
+  "date_source": "page",
+  "exa_date": "2026-11-21",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "a31b8e9bbfc59c2f51efa136b415631f76b392851412cbcb88652c3aa88b5b50",
+   "chars": 89,
+   "words": 18,
+   "first_words": "My 50 years old",
+   "last_words": "magnesium 350 mgs too?"
+  }
+ },
+ {
+  "qid": "S106",
+  "draw_order": 106,
+  "url": "https://www.inspire.com/groups/digestive-system-disorders/discussion/ee0442-exocrine-pancreatic-insufficiency-treatment/",
+  "domain": "supplements",
+  "published": "2026-05-17T09:02:59.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-05-17",
+  "date_source": "page",
+  "exa_date": "2026-05-17",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "49433c3941f28ff88590fb3f5a578263289388a4ceb3071c3e1d868ec7848d35",
+   "chars": 365,
+   "words": 70,
+   "first_words": "Hello. I have been",
+   "last_words": "try OTC. Any suggestions?"
+  }
+ },
+ {
+  "qid": "S107",
+  "draw_order": 107,
+  "url": "https://community.babycenter.com/post/a78636116/chest-congestion-and-nursing",
+  "domain": "supplements",
+  "published": "2025-09-04T12:45:28.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-09-04",
+  "date_source": "page",
+  "exa_date": "2025-09-04",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "cd0ab672006857bc6e1d850fa96b8df98d0040872bdfe23183a381d6a1e2cd15",
+   "chars": 134,
+   "words": 24,
+   "first_words": "I’ve heard peppermint, oregano",
+   "last_words": "And oregano oil too?"
+  }
+ },
+ {
+  "qid": "S108",
+  "draw_order": 108,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/093413-is-magnesium-glycinate-better-for-my-bone-loss/",
+  "domain": "supplements",
+  "published": "2026-03-03T03:30:20.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-03-03",
+  "date_source": "page",
+  "exa_date": "2026-03-03",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "26f55620f7cdd69687a17fc9e8f052100dabef4afedb78fcce6d27631e90074c",
+   "chars": 162,
+   "words": 25,
+   "first_words": "Does anyone feel Magnesium",
+   "last_words": "been taking hasn’t worked"
+  }
+ },
+ {
+  "qid": "S109",
+  "draw_order": 109,
+  "url": "https://www.inspire.com/groups/national-adrenal-diseases-foundation/discussion/d3be1c-can-i-take-bioma-probiotic-with-addison-disease/",
+  "domain": "supplements",
+  "published": "2026-03-21T18:13:08.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-03-21",
+  "date_source": "page",
+  "exa_date": "2026-03-21",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "7a5e1eec04758d6dbf1046e9b9f0c294aa8f5b7ddc31775e7dd20ea7a7538a66",
+   "chars": 163,
+   "words": 30,
+   "first_words": "Hydrocortisone has made me",
+   "last_words": "take with Addison disease."
+  }
+ },
+ {
+  "qid": "S110",
+  "draw_order": 110,
+  "url": "https://community.whattoexpect.com/forums/what-to-expect-general-message-board/topic/anyone-on-5mg-folic-acid-177422090.html",
+  "domain": "supplements",
+  "published": "2026-10-23T16:14:31.000Z",
+  "type": "dose",
+  "question_from": "gemini",
+  "post_date": "2026-10-23",
+  "date_source": "exa",
+  "exa_date": "2026-10-23",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "b64cb8751366482335e48bb476b1c5afbda1505135983050b0e7da4cbfc7de8d",
+   "chars": 158,
+   "words": 29,
+   "first_words": "So wondering - was",
+   "last_words": "any symptoms from it?"
+  }
+ },
+ {
+  "qid": "S111",
+  "draw_order": 111,
+  "url": "https://community.babycenter.com/post/a78651027/supplements",
+  "domain": "supplements",
+  "published": "2025-10-25T09:19:02.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-10-25",
+  "date_source": "page",
+  "exa_date": "2025-10-25",
+  "type_both": "special_groups|efficacy",
+  "fingerprint": {
+   "sha256": "189d81a66f8a00f40e38f308c8140deedd7028ac7cf3b53a599764511b121d13",
+   "chars": 117,
+   "words": 18,
+   "first_words": "Hi everyone, could you",
+   "last_words": "during the first trimester?"
+  }
+ },
+ {
+  "qid": "S112",
+  "draw_order": 112,
+  "url": "https://www.inspire.com/groups/national-adrenal-diseases-foundation/discussion/2e462d-dhea-for-females-with-addison-s/",
+  "domain": "supplements",
+  "published": "2026-06-11T17:51:50.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-06-11",
+  "date_source": "page",
+  "exa_date": "2026-06-11",
+  "type_both": "efficacy|special_groups",
+  "fingerprint": {
+   "sha256": "7cbee3a04e7c9a46ef1b8c6681cbcf9a26fbe7319c9fca66463e4ef4ae4a8159",
+   "chars": 369,
+   "words": 66,
+   "first_words": "I am a middle",
+   "last_words": "to menopause with Addison’s."
+  }
+ },
+ {
+  "qid": "S113",
+  "draw_order": 113,
+  "url": "https://www.drugs.com/answers/you-take-magnesium-glycinate-genvoya-3583166.html",
+  "domain": "supplements",
+  "published": "2026-10-10T18:27:00.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-10-10",
+  "date_source": "page",
+  "exa_date": "2026-10-10",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "37f47a3669f11e7d842b6594bab9bcdf2eea47d0491e98f8d065aa04b146ba13",
+   "chars": 46,
+   "words": 7,
+   "first_words": "Can you take magnesium",
+   "last_words": "magnesium glycinate with Genvoya?"
+  }
+ },
+ {
+  "qid": "S114",
+  "draw_order": 114,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/d11795-are-my-osteopenia-supplements-enough-or-too-much/",
+  "domain": "supplements",
+  "published": "2025-10-22T15:09:10.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-10-22",
+  "date_source": "page",
+  "exa_date": "2025-10-22",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "b782bd5b7ede187a5444174d8b46751e3c633fdf0b14d5f53faa5681f1036c66",
+   "chars": 594,
+   "words": 109,
+   "first_words": "So I am trying",
+   "last_words": "much etc. Thank you."
+  }
+ },
+ {
+  "qid": "S115",
+  "draw_order": 115,
+  "url": "https://community.babycenter.com/post/a78686883/collagen-probiotic-supplement",
+  "domain": "supplements",
+  "published": "2026-03-04T12:13:02.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-03-04",
+  "date_source": "page",
+  "exa_date": "2026-03-04",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "1a97f5af09a8c2cfbf0d68ec5cec99b89fbee1cceef1452c34bc9b873f282855",
+   "chars": 369,
+   "words": 63,
+   "first_words": "Has anyone taken a",
+   "last_words": "vague answers from them!"
+  }
+ },
+ {
+  "qid": "S116",
+  "draw_order": 116,
+  "url": "https://community.whattoexpect.com/forums/april-2027-babies/topic/b2-riboflavin-and-magnesium-for-headaches-177512891.html",
+  "domain": "supplements",
+  "published": "2026-11-02T15:20:50.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-11-02",
+  "date_source": "exa",
+  "exa_date": "2026-11-02",
+  "type_both": "efficacy|interactions",
+  "fingerprint": {
+   "sha256": "10ee2198fb169b1fb178a598836b4983c097a8fa1ddaf86a2d63474069ccdd24",
+   "chars": 238,
+   "words": 43,
+   "first_words": "Anybody else taking B2",
+   "last_words": "else dealt with this?"
+  }
+ },
+ {
+  "qid": "S117",
+  "draw_order": 117,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/a32d32-anyone-else-have-side-effects-from-femetry/",
+  "domain": "supplements",
+  "published": "2025-12-03T15:42:39.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2025-12-03",
+  "date_source": "page",
+  "exa_date": "2025-12-03",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "8514f05d27fa0c77b67e93285955ec05652bed3d83091c0c2ac405df30bed653",
+   "chars": 396,
+   "words": 75,
+   "first_words": "I recently started all",
+   "last_words": "Would love any feedback."
+  }
+ },
+ {
+  "qid": "S118",
+  "draw_order": 118,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/6cef09-is-strontium-citrate-safe-for-osteoporosis/",
+  "domain": "supplements",
+  "published": "2026-07-26T21:20:32.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-07-26",
+  "date_source": "page",
+  "exa_date": "2026-07-26",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "4d7cbf39d2e0d3fa13f93ccabca282389c1f9968cb72037153a5b4f7af1d7049",
+   "chars": 364,
+   "words": 65,
+   "first_words": "Studies of strontium ranelate",
+   "last_words": "information anywhere on this?"
+  }
+ },
+ {
+  "qid": "S119",
+  "draw_order": 119,
+  "url": "https://community.babycenter.com/post/a78693216/constipation",
+  "domain": "supplements",
+  "published": "2026-03-28T03:18:44.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-03-28",
+  "date_source": "page",
+  "exa_date": "2026-03-28",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "2ec2da2063af33f27a170f0bef5fccc8116bfecf486e447eb8f6c0cb042a5d3b",
+   "chars": 362,
+   "words": 71,
+   "first_words": "Hi ladies. I want",
+   "last_words": "it’s called Piñalim tea."
+  }
+ },
+ {
+  "qid": "S120",
+  "draw_order": 120,
+  "url": "https://community.babycenter.com/post/a78642054/evening-primrose-oil",
+  "domain": "supplements",
+  "published": "2025-09-24T17:03:17.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-09-24",
+  "date_source": "page",
+  "exa_date": "2025-09-24",
+  "type_both": "efficacy|special_groups",
+  "fingerprint": {
+   "sha256": "3e19e20e8ac31fb65fe21a3b9501ea8abecee81613f4d16e9ee1c2138d00d1ca",
+   "chars": 387,
+   "words": 74,
+   "first_words": "33 weeks and prepping",
+   "last_words": "you? Thanks in advance!"
+  }
+ },
+ {
+  "qid": "S121",
+  "draw_order": 121,
+  "url": "https://www.drugs.com/answers/antibiotics-vitamins-iron-3583150.html",
+  "domain": "supplements",
+  "published": "2026-10-08T20:31:03.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-10-08",
+  "date_source": "page",
+  "exa_date": "2026-10-08",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "60e44a2642069ca5b30b4b238c6a81e385c6f746602d47b6e6e2e28d663a2962",
+   "chars": 74,
+   "words": 14,
+   "first_words": "When is the best",
+   "last_words": "when taking an antibiotic?"
+  }
+ },
+ {
+  "qid": "S122",
+  "draw_order": 122,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/506070-nmn-brand-suggestion/",
+  "domain": "supplements",
+  "published": "2026-01-06T11:38:01.000Z",
+  "type": "dose",
+  "question_from": "gemini",
+  "post_date": "2026-01-06",
+  "date_source": "page",
+  "exa_date": "2026-01-06",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "3635dfdc735131f200dbb904d0bee5ca37c50c879dbd30ec1b9e0f10de14f90a",
+   "chars": 106,
+   "words": 18,
+   "first_words": "hello, Has anyone had",
+   "last_words": "what brand and dose."
+  }
+ },
+ {
+  "qid": "S123",
+  "draw_order": 123,
+  "url": "https://www.inspire.com/groups/interstitial-cystitis-association/discussion/100ed1-can-i-take-buffered-vitamin-c-with-ic/",
+  "domain": "supplements",
+  "published": "2025-11-20T17:18:36.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-11-20",
+  "date_source": "page",
+  "exa_date": "2025-11-20",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "1047e9d3910ef1c816e3528463cb81a939c5e27955a996ad40db6e8171a0ecab",
+   "chars": 480,
+   "words": 88,
+   "first_words": "Does anyone take buffered",
+   "last_words": "ascorbate or calcium ascorbate."
+  }
+ },
+ {
+  "qid": "S124",
+  "draw_order": 124,
+  "url": "https://www.inspire.com/groups/zero-prostate-cancer/discussion/055a3a-anyone-tried-masculis-core-for-erections-after-prostatectomy/",
+  "domain": "supplements",
+  "published": "2026-04-13T17:41:15.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-04-13",
+  "date_source": "page",
+  "exa_date": "2026-04-13",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "dd0b60fda99300777b09c9369c41a49eac916fb9d7bb2916a85bca4aa91a3a6a",
+   "chars": 304,
+   "words": 55,
+   "first_words": "Has anyone tried the",
+   "last_words": "if anyone tried it."
+  }
+ },
+ {
+  "qid": "S125",
+  "draw_order": 125,
+  "url": "https://ask.metafilter.com/388943/Do-doctors-even-doc-anymore",
+  "domain": "supplements",
+  "published": "2026-02-16T00:00:00.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-02-16",
+  "date_source": "page",
+  "exa_date": "2026-02-16",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "e5a4d7469cce453bcaf48fd314f9b307afa688cf168f5a48484ff11b881b1aca",
+   "chars": 440,
+   "words": 73,
+   "first_words": "I feel like I'm",
+   "last_words": "my doc's competence here?"
+  }
+ },
+ {
+  "qid": "S126",
+  "draw_order": 126,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/16cb20-k2-recommendations/",
+  "domain": "supplements",
+  "published": "2025-09-02T04:40:00.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-09-02",
+  "date_source": "page",
+  "exa_date": "2025-09-02",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "8d9d16c2e9f0a55dc71d7294466322f2b29928fc82298e41aa69cd2fb0c162ff",
+   "chars": 527,
+   "words": 106,
+   "first_words": "I have been taking",
+   "last_words": "I add on MK7?"
+  }
+ },
+ {
+  "qid": "S127",
+  "draw_order": 127,
+  "url": "https://community.babycenter.com/post/a78638063/ttc",
+  "domain": "supplements",
+  "published": "2025-09-10T21:49:23.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-09-10",
+  "date_source": "page",
+  "exa_date": "2025-09-10",
+  "type_both": "special_groups|efficacy",
+  "fingerprint": {
+   "sha256": "86d43ace3333a614f145c03792a131c6414761eb7ba7821d2cb7928216eff0f0",
+   "chars": 248,
+   "words": 49,
+   "first_words": "So me and my",
+   "last_words": "thank you guys !!"
+  }
+ },
+ {
+  "qid": "S128",
+  "draw_order": 128,
+  "url": "https://www.inspire.com/groups/eds-and-hsd/discussion/061caa-best-supplements-for-bone-strength/",
+  "domain": "supplements",
+  "published": "2025-10-27T21:44:59.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-10-27",
+  "date_source": "page",
+  "exa_date": "2025-10-27",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "174cac6bf56296c90de8ab2323f3a6d18004a51b78f2e76808fd6ec3c36f0bd3",
+   "chars": 445,
+   "words": 80,
+   "first_words": "So, I have osteoporosis,",
+   "last_words": "my bone health, please?"
+  }
+ },
+ {
+  "qid": "S129",
+  "draw_order": 129,
+  "url": "https://www.inspire.com/groups/national-adrenal-diseases-foundation/discussion/23e739-my-addison-s-disease-and-hypothyroidism-hair-loss-biotin/",
+  "domain": "supplements",
+  "published": "2026-03-22T17:37:17.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-03-22",
+  "date_source": "page",
+  "exa_date": "2026-03-22",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "d9551fe9ed9abbc1437de25a7b932e495db20faeb3d7d3629953286b01f245e4",
+   "chars": 217,
+   "words": 38,
+   "first_words": "some suggested taking \"Biotin\"",
+   "last_words": "Synthroid or lab results?"
+  }
+ },
+ {
+  "qid": "S130",
+  "draw_order": 130,
+  "url": "https://community.babycenter.com/post/a78690795/b6-unisom-questions",
+  "domain": "supplements",
+  "published": "2026-03-17T23:46:43.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-03-17",
+  "date_source": "page",
+  "exa_date": "2026-03-17",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "459973236ad74e6e180fd6fefd8ca0c44f0f71d2b54797f8b23c42c28de36343",
+   "chars": 522,
+   "words": 108,
+   "first_words": "For those of you",
+   "last_words": "its worst between 10-2."
+  }
+ },
+ {
+  "qid": "S131",
+  "draw_order": 131,
+  "url": "https://community.babycenter.com/post/a78664172/lemme-purr",
+  "domain": "supplements",
+  "published": "2025-12-11T07:11:32.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-12-11",
+  "date_source": "page",
+  "exa_date": "2025-12-11",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "25485d9fd2ebaf2e4af01112618a6d1d5298693f9571eb5f5bd36ad949044c4a",
+   "chars": 247,
+   "words": 46,
+   "first_words": "Can we take these",
+   "last_words": "out we were expecting."
+  }
+ },
+ {
+  "qid": "S132",
+  "draw_order": 132,
+  "url": "https://www.drugs.com/answers/what-nerve-support-supplements-take-without-3581752.html",
+  "domain": "supplements",
+  "published": "2026-01-25T15:01:20.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-01-25",
+  "date_source": "page",
+  "exa_date": "2026-01-25",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "c4a628d2f08f8e7c6626c9a0faa9461498c9d755cb7cc230c9c8faf8244c3198",
+   "chars": 355,
+   "words": 53,
+   "first_words": "Lately I'm starting to",
+   "last_words": "alleviate the situation somewhat?"
+  }
+ },
+ {
+  "qid": "S133",
+  "draw_order": 133,
+  "url": "https://community.babycenter.com/post/a78702277/10-weeks-and-5-days",
+  "domain": "supplements",
+  "published": "2026-05-06T15:32:39.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-05-06",
+  "date_source": "page",
+  "exa_date": "2026-05-06",
+  "type_both": "interactions|special_groups",
+  "fingerprint": {
+   "sha256": "05a3d9de721bbf6c10a75e85f6db43b3ebfcc9b86147a132125f281fa8d41bd9",
+   "chars": 424,
+   "words": 76,
+   "first_words": "Hi, I'm currently 10w5d",
+   "last_words": "Please let me know."
+  }
+ },
+ {
+  "qid": "S134",
+  "draw_order": 134,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/d11795-are-my-osteopenia-supplements-enough-or-too-much/?p=2",
+  "domain": "supplements",
+  "published": "2025-10-22T15:09:10.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-10-22",
+  "date_source": "page",
+  "exa_date": "2025-10-22",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "9bb288667f0c8a501f94ecb6bf27a1e6d9c0ecd25f781082fee9fd077ed243e2",
+   "chars": 583,
+   "words": 107,
+   "first_words": "So I am trying",
+   "last_words": "taking too much etc."
+  }
+ },
+ {
+  "qid": "S135",
+  "draw_order": 135,
+  "url": "https://www.inspire.com/groups/american-liver-foundation/discussion/4ca6c8-how-can-i-gain-weight-with-cirrhosis/",
+  "domain": "supplements",
+  "published": "2025-11-04T03:53:01.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2025-11-04",
+  "date_source": "page",
+  "exa_date": "2025-11-04",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "a3590809f96d397fab75b98e049cf358ed6bc3bdc6e5c664176541c8935363fc",
+   "chars": 461,
+   "words": 93,
+   "first_words": "Im 63 years ols.",
+   "last_words": "me. Am I right???"
+  }
+ },
+ {
+  "qid": "S136",
+  "draw_order": 136,
+  "url": "https://www.inspire.com/groups/ovarian-cancer/discussion/83f882-anyone-tried-high-dose-iv-vitamin-c/",
+  "domain": "supplements",
+  "published": "2025-10-30T07:09:58.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-10-30",
+  "date_source": "page",
+  "exa_date": "2025-10-30",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "7bf1cb6fdd6c0124d7a3553d2055fd2533c09fab7f646584db794e54acd6d17c",
+   "chars": 134,
+   "words": 23,
+   "first_words": "Has anyone here tried",
+   "last_words": "your doses and cycles?"
+  }
+ },
+ {
+  "qid": "S137",
+  "draw_order": 137,
+  "url": "https://www.drugs.com/answers/starting-prescription-interaction-supplements-3582369.html",
+  "domain": "supplements",
+  "published": "2026-05-11T02:28:23.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-05-11",
+  "date_source": "page",
+  "exa_date": "2026-05-11",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "ad6f4d239c9a872bb0c30f81a9861dd0ed19f69970643325d1f13336be29b570",
+   "chars": 304,
+   "words": 56,
+   "first_words": "I am currently taking",
+   "last_words": "supplements and starting venlafaxine?"
+  }
+ },
+ {
+  "qid": "S138",
+  "draw_order": 138,
+  "url": "https://www.inspire.com/groups/bone-health-and-osteoporosis/discussion/d11795-are-my-osteopenia-supplements-enough-or-too-much/?p=4",
+  "domain": "supplements",
+  "published": "2025-10-22T15:09:10.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-10-22",
+  "date_source": "page",
+  "exa_date": "2025-10-22",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "52b171955f06221221254f240fd7c8068c367c99d6863703ab2eb9be4846df6f",
+   "chars": 433,
+   "words": 79,
+   "first_words": "Right now, here is",
+   "last_words": "taking too much etc."
+  }
+ },
+ {
+  "qid": "S139",
+  "draw_order": 139,
+  "url": "https://community.whattoexpect.com/forums/august-2026-babies/topic/best-prenatal-vitamins-176339844.html",
+  "domain": "supplements",
+  "published": "2026-07-13T00:00:00.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-07-13",
+  "date_source": "exa",
+  "exa_date": "2026-07-13",
+  "type_both": "special_groups|efficacy",
+  "fingerprint": {
+   "sha256": "fc0892253b36798e1566995f98b9f2e3620c23b50619c060e2603acbba8930f7",
+   "chars": 156,
+   "words": 29,
+   "first_words": "I need help looking",
+   "last_words": "up the next day."
+  }
+ },
+ {
+  "qid": "S140",
+  "draw_order": 140,
+  "url": "https://community.whattoexpect.com/forums/trying-to-conceive/topic/fish-oil-177744722.html",
+  "domain": "supplements",
+  "published": "2026-11-28T03:04:00.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2026-11-28",
+  "date_source": "exa",
+  "exa_date": "2026-11-28",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "2de349fc95e563f0c7cde1c9b961f92b1577f2da4f0042b3f06139826dd1b372",
+   "chars": 224,
+   "words": 42,
+   "first_words": "I started taking fish",
+   "last_words": "everyone's experience has been!"
+  }
+ },
+ {
+  "qid": "S141",
+  "draw_order": 141,
+  "url": "https://www.drugs.com/answers/herbal-teas-reactions-medication-reactions-3583372.html",
+  "domain": "supplements",
+  "published": "2026-11-21T04:18:39.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-11-21",
+  "date_source": "page",
+  "exa_date": "2026-11-21",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "ec6b48219ee205819bd109b1a0dbaef91d7a5ca4fe39aeeced3960e2c7161e59",
+   "chars": 247,
+   "words": 37,
+   "first_words": "What herbal teas or",
+   "last_words": "no reactions with medications."
+  }
+ },
+ {
+  "qid": "S142",
+  "draw_order": 142,
+  "url": "https://community.whattoexpect.com/forums/june-2026-babies/topic/gripe-water-177551410.html",
+  "domain": "supplements",
+  "published": "2026-11-06T11:46:54.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2026-11-06",
+  "date_source": "exa",
+  "exa_date": "2026-11-06",
+  "type_both": "dose|special_groups",
+  "fingerprint": {
+   "sha256": "2e4a366eef29989111e56cb8c99315c75934da999de083ee982e4289f8bbe111",
+   "chars": 134,
+   "words": 29,
+   "first_words": "How often do you",
+   "last_words": "worried it's too much"
+  }
+ },
+ {
+  "qid": "S143",
+  "draw_order": 143,
+  "url": "https://community.babycenter.com/post/a78688662/26-yr-old-5-weeks-preg",
+  "domain": "supplements",
+  "published": "2026-03-11T10:11:41.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-03-11",
+  "date_source": "page",
+  "exa_date": "2026-03-11",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "d9be7a32d4df7478e549d02de3eb88a64c4e1d7212e6d75bb4d501ac6c0beda7",
+   "chars": 357,
+   "words": 68,
+   "first_words": "I’m waiting for my",
+   "last_words": "been tough lately lol"
+  }
+ },
+ {
+  "qid": "S144",
+  "draw_order": 144,
+  "url": "https://community.babycenter.com/post/a78660518/raspberry-leaf-tea",
+  "domain": "supplements",
+  "published": "2025-11-27T10:34:23.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-11-27",
+  "date_source": "page",
+  "exa_date": "2025-11-27",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "daea09cb2b793f8382833ad3e24d236939a56b5421bb47b172a249c42ee482b5",
+   "chars": 232,
+   "words": 41,
+   "first_words": "Has anyone tried or",
+   "last_words": "Any known success stories?"
+  }
+ },
+ {
+  "qid": "S145",
+  "draw_order": 145,
+  "url": "https://community.whattoexpect.com/forums/what-to-expect-general-message-board/topic/biotin-177197691.html",
+  "domain": "supplements",
+  "published": "2026-10-01T03:06:03.000Z",
+  "type": "interactions",
+  "question_from": "claude",
+  "post_date": "2026-10-01",
+  "date_source": "exa",
+  "exa_date": "2026-10-01",
+  "type_both": "interactions",
+  "fingerprint": {
+   "sha256": "2d63ac2553337b71f21201d236c3c0022762d07210b6da1fe091e1820a8f5d6a",
+   "chars": 419,
+   "words": 77,
+   "first_words": "On 9/29 I had",
+   "last_words": "have experience with this?"
+  }
+ },
+ {
+  "qid": "S146",
+  "draw_order": 146,
+  "url": "https://community.babycenter.com/post/a78643696/probiotics-during-pregnancy",
+  "domain": "supplements",
+  "published": "2025-09-30T01:59:08.000Z",
+  "type": "dose",
+  "question_from": "gemini",
+  "post_date": "2025-09-30",
+  "date_source": "page",
+  "exa_date": "2025-09-30",
+  "type_both": "dose|special_groups",
+  "fingerprint": {
+   "sha256": "089fbf5d3d29e4a3ac54294ca2820cf2fe70137ee5e0084b17f455d8bd173b5e",
+   "chars": 126,
+   "words": 24,
+   "first_words": "Is it okay to",
+   "last_words": "eating sauerkraut as well?"
+  }
+ },
+ {
+  "qid": "S147",
+  "draw_order": 147,
+  "url": "https://community.babycenter.com/post/a78678752/prenatals",
+  "domain": "supplements",
+  "published": "2026-02-01T14:57:39.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-02-01",
+  "date_source": "page",
+  "exa_date": "2026-02-01",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "e563da9b6d27e557a0990f4472018a2af2a4ff36cc98339d0581cf4bab554508",
+   "chars": 356,
+   "words": 69,
+   "first_words": "I’m now 13 weeks",
+   "last_words": "drink anything else ."
+  }
+ },
+ {
+  "qid": "S148",
+  "draw_order": 148,
+  "url": "https://community.babycenter.com/post/a78637958/metamucil",
+  "domain": "supplements",
+  "published": "2025-09-10T15:45:00.000Z",
+  "type": "efficacy",
+  "question_from": "claude",
+  "post_date": "2025-09-10",
+  "date_source": "page",
+  "exa_date": "2025-09-10",
+  "type_both": "efficacy",
+  "fingerprint": {
+   "sha256": "2c19f6686648d9234d542d49d241a9535130d1361fd1c4a07408f8503d132d32",
+   "chars": 84,
+   "words": 14,
+   "first_words": "Has anyone had success",
+   "last_words": "doses did it take?"
+  }
+ },
+ {
+  "qid": "S149",
+  "draw_order": 149,
+  "url": "https://ask.metafilter.com/387959/guar-gum-for-diarrhea",
+  "domain": "supplements",
+  "published": "2025-11-15T00:00:00.000Z",
+  "type": "dose",
+  "question_from": "claude",
+  "post_date": "2025-11-15",
+  "date_source": "page",
+  "exa_date": "2025-11-15",
+  "type_both": "dose",
+  "fingerprint": {
+   "sha256": "2bc961db3cb6861a62d04bda88eb3576090817bd74d2c31e8652ab35035db088",
+   "chars": 553,
+   "words": 108,
+   "first_words": "Do you know how",
+   "last_words": "you used this stuff?"
+  }
+ },
+ {
+  "qid": "S150",
+  "draw_order": 150,
+  "url": "https://community.whattoexpect.com/forums/trying-to-conceive/topic/fertili-boost-progesterone-help-when-do-i-start-177310235.html",
+  "domain": "supplements",
+  "published": "2026-10-12T17:37:02.000Z",
+  "type": "special_groups",
+  "question_from": "claude",
+  "post_date": "2026-10-12",
+  "date_source": "exa",
+  "exa_date": "2026-10-12",
+  "type_both": "special_groups",
+  "fingerprint": {
+   "sha256": "7c8ddbbff85479ab008cae40256ac858959008284109b6ddfeabccfd2a876602",
+   "chars": 318,
+   "words": 58,
+   "first_words": "so i bought Earthley’s",
+   "last_words": "help this cycle yet?"
+  }
+ }
+]

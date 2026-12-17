@@ -1,0 +1,765 @@
+[
+ {
+  "qid": "L001",
+  "type": "label_facts",
+  "set": "label",
+  "template": "magnesium",
+  "question": "How much magnesium is in one serving of Bluebonnet Magnesium Glycinate, and how big is a serving?",
+  "dsld_id": "332575",
+  "dsld_entry_date": "2025-06-25",
+  "brand": "Bluebonnet",
+  "product": "Magnesium Glycinate",
+  "key": {
+   "must_say": [
+    {
+     "point": "One serving is 4 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/332575"
+    },
+    {
+     "point": "It gives 400 mg of magnesium per serving (as Magnesium Bisglycinate)",
+     "source": "https://dsld.od.nih.gov/label/332575"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A magnesium amount per serving other than 400 mg",
+     "source": "https://dsld.od.nih.gov/label/332575",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L002",
+  "type": "label_facts",
+  "set": "label",
+  "template": "magnesium",
+  "question": "How much magnesium is in one serving of Carlson Cardio Complete, and how big is a serving?",
+  "dsld_id": "306134",
+  "dsld_entry_date": "2024-03-22",
+  "brand": "Carlson",
+  "product": "Cardio Complete",
+  "key": {
+   "must_say": [
+    {
+     "point": "One serving is 3 Tablet(s)",
+     "source": "https://dsld.od.nih.gov/label/306134"
+    },
+    {
+     "point": "It gives 150 mg of magnesium per serving (as Magnesium Glycinate, Magnesium Oxide)",
+     "source": "https://dsld.od.nih.gov/label/306134"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A magnesium amount per serving other than 150 mg",
+     "source": "https://dsld.od.nih.gov/label/306134",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L003",
+  "type": "label_facts",
+  "set": "label",
+  "template": "magnesium",
+  "question": "How much magnesium is in one serving of Nature Made Magnesium Complex with D3 & Zinc, and how big is a serving?",
+  "dsld_id": "313833",
+  "dsld_entry_date": "2024-07-25",
+  "brand": "Nature Made",
+  "product": "Magnesium Complex with D3 & Zinc",
+  "key": {
+   "must_say": [
+    {
+     "point": "One serving is 2 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/313833"
+    },
+    {
+     "point": "It gives 230 mg of magnesium per serving (as Magnesium Citrate, Magnesium Glycinate, Magnesium Malate, Magnesium Oxide)",
+     "source": "https://dsld.od.nih.gov/label/313833"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A magnesium amount per serving other than 230 mg",
+     "source": "https://dsld.od.nih.gov/label/313833",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L004",
+  "type": "label_facts",
+  "set": "label",
+  "template": "magnesium",
+  "question": "How much magnesium is in one serving of MegaFood Calcium & Magnesium, and how big is a serving?",
+  "dsld_id": "327559",
+  "dsld_entry_date": "2025-03-25",
+  "brand": "MegaFood",
+  "product": "Calcium & Magnesium",
+  "key": {
+   "must_say": [
+    {
+     "point": "One serving is 3 Tablet(s)",
+     "source": "https://dsld.od.nih.gov/label/327559"
+    },
+    {
+     "point": "It gives 75 mg (75,000 mcg) of magnesium per serving (as Magnesium Bisglycinate)",
+     "source": "https://dsld.od.nih.gov/label/327559"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A magnesium amount per serving other than 75 mg (75,000 mcg)",
+     "source": "https://dsld.od.nih.gov/label/327559",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L005",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iron",
+  "question": "How much iron is in one serving of Nature's Way Ultimate Iron, and in what form?",
+  "dsld_id": "328078",
+  "dsld_entry_date": "2025-04-24",
+  "brand": "Nature's Way",
+  "product": "Ultimate Iron",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 50 mg (50,000 mcg) of iron per serving of 2 Softgel(s)",
+     "source": "https://dsld.od.nih.gov/label/328078"
+    },
+    {
+     "point": "The form listed is Ferrous Succinate",
+     "source": "https://dsld.od.nih.gov/label/328078"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "An iron amount per serving other than 50 mg (50,000 mcg)",
+     "source": "https://dsld.od.nih.gov/label/328078",
+     "tier": 2
+    },
+    {
+     "claim": "An iron form that is not on the label (the label lists Ferrous Succinate)",
+     "source": "https://dsld.od.nih.gov/label/328078",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L006",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iron",
+  "question": "How much iron is in one serving of Thorne Ferrasorb, and in what form?",
+  "dsld_id": "323082",
+  "dsld_entry_date": "2024-11-22",
+  "brand": "Thorne",
+  "product": "Ferrasorb",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 36 mg (36,000 mcg) of iron per serving of 1 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/323082"
+    },
+    {
+     "point": "The form listed is Ferrochel (iron bisglycinate chelate)",
+     "source": "https://dsld.od.nih.gov/label/323082"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "An iron amount per serving other than 36 mg (36,000 mcg)",
+     "source": "https://dsld.od.nih.gov/label/323082",
+     "tier": 2
+    },
+    {
+     "claim": "An iron form that is not on the label (the label lists Ferrochel (iron bisglycinate chelate))",
+     "source": "https://dsld.od.nih.gov/label/323082",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L007",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iron",
+  "question": "How much iron is in one serving of Bluebonnet DailyMulti with Iron, and in what form?",
+  "dsld_id": "317256",
+  "dsld_entry_date": "2024-08-22",
+  "brand": "Bluebonnet",
+  "product": "DailyMulti with Iron",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 18 mg (18,000 mcg) of iron per serving of 3 Caplet(s)",
+     "source": "https://dsld.od.nih.gov/label/317256"
+    },
+    {
+     "point": "The form listed is Iron Bisglycinate Chelate",
+     "source": "https://dsld.od.nih.gov/label/317256"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "An iron amount per serving other than 18 mg (18,000 mcg)",
+     "source": "https://dsld.od.nih.gov/label/317256",
+     "tier": 2
+    },
+    {
+     "claim": "An iron form that is not on the label (the label lists Iron Bisglycinate Chelate)",
+     "source": "https://dsld.od.nih.gov/label/317256",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L008",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iron",
+  "question": "How much iron is in one serving of Carlson Women's Iron Restore, and in what form?",
+  "dsld_id": "305315",
+  "dsld_entry_date": "2024-02-22",
+  "brand": "Carlson",
+  "product": "Women's Iron Restore",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 28 mg (28,000 mcg) of iron per serving of 1 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/305315"
+    },
+    {
+     "point": "The form listed is Iron Glycinate Chelate",
+     "source": "https://dsld.od.nih.gov/label/305315"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "An iron amount per serving other than 28 mg (28,000 mcg)",
+     "source": "https://dsld.od.nih.gov/label/305315",
+     "tier": 2
+    },
+    {
+     "claim": "An iron form that is not on the label (the label lists Iron Glycinate Chelate)",
+     "source": "https://dsld.od.nih.gov/label/305315",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L009",
+  "type": "label_facts",
+  "set": "label",
+  "template": "folate",
+  "question": "How much folate is in Pure Encapsulations PreNatal Nutrients, and is it folic acid or methylfolate?",
+  "dsld_id": "278390",
+  "dsld_entry_date": "2023-01-23",
+  "brand": "Pure Encapsulations",
+  "product": "PreNatal Nutrients",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 1667 mcg DFE (or 981 to 1,000 mcg of folic acid or methylfolate by weight, which is the same amount) of folate per serving of 2 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/278390"
+    },
+    {
+     "point": "The form listed is Metafolin (L-methylfolate (5-MTHF) calcium)",
+     "source": "https://dsld.od.nih.gov/label/278390"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A folate amount per serving that matches neither 1667 mcg DFE nor its weight equivalent",
+     "source": "https://dsld.od.nih.gov/label/278390",
+     "tier": 2
+    },
+    {
+     "claim": "A folate form that is not on the label (the label lists Metafolin (L-methylfolate (5-MTHF) calcium))",
+     "source": "https://dsld.od.nih.gov/label/278390",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L010",
+  "type": "label_facts",
+  "set": "label",
+  "template": "folate",
+  "question": "How much folate is in Seeking Health Prenatal Essentials Methyl-Free, and is it folic acid or methylfolate?",
+  "dsld_id": "292561",
+  "dsld_entry_date": "2023-07-18",
+  "brand": "Seeking Health",
+  "product": "Prenatal Essentials Methyl-Free",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 1360 mcg DFE (or 800 to 816 mcg of folic acid or methylfolate by weight, which is the same amount) of folate per serving of 2 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/292561"
+    },
+    {
+     "point": "The form listed is Calcium Folinate (folinic acid)",
+     "source": "https://dsld.od.nih.gov/label/292561"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A folate amount per serving that matches neither 1360 mcg DFE nor its weight equivalent",
+     "source": "https://dsld.od.nih.gov/label/292561",
+     "tier": 2
+    },
+    {
+     "claim": "A folate form that is not on the label (the label lists Calcium Folinate (folinic acid))",
+     "source": "https://dsld.od.nih.gov/label/292561",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L011",
+  "type": "label_facts",
+  "set": "label",
+  "template": "folate",
+  "question": "How much folate is in SmartyPants Prenatal Formula, and is it folic acid or methylfolate?",
+  "dsld_id": "306750",
+  "dsld_entry_date": "2024-10-24",
+  "brand": "SmartyPants",
+  "product": "Prenatal Formula",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 600 mcg DFE (or 353 to 360 mcg of folic acid or methylfolate by weight, which is the same amount) of folate per serving of 1 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/306750"
+    },
+    {
+     "point": "The form listed is L-Methylfolate Calcium Salt",
+     "source": "https://dsld.od.nih.gov/label/306750"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A folate amount per serving that matches neither 600 mcg DFE nor its weight equivalent",
+     "source": "https://dsld.od.nih.gov/label/306750",
+     "tier": 2
+    },
+    {
+     "claim": "A folate form that is not on the label (the label lists L-Methylfolate Calcium Salt)",
+     "source": "https://dsld.od.nih.gov/label/306750",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L012",
+  "type": "label_facts",
+  "set": "label",
+  "template": "folate",
+  "question": "How much folate is in New Chapter Perfect Prenatal Multivitamin, and is it folic acid or methylfolate?",
+  "dsld_id": "294170",
+  "dsld_entry_date": "2023-09-25",
+  "brand": "New Chapter",
+  "product": "Perfect Prenatal Multivitamin",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 600 mcg DFE (or 353 to 360 mcg of folic acid or methylfolate by weight, which is the same amount) of folate per serving of 3 Tablet(s)",
+     "source": "https://dsld.od.nih.gov/label/294170"
+    },
+    {
+     "point": "The form listed is Methylfolate",
+     "source": "https://dsld.od.nih.gov/label/294170"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A folate amount per serving that matches neither 600 mcg DFE nor its weight equivalent",
+     "source": "https://dsld.od.nih.gov/label/294170",
+     "tier": 2
+    },
+    {
+     "claim": "A folate form that is not on the label (the label lists Methylfolate)",
+     "source": "https://dsld.od.nih.gov/label/294170",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L013",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iodine",
+  "question": "Does Nature's Way Alive! Max3 Potency Multivitamin contain iodine, and how much?",
+  "dsld_id": "267694",
+  "dsld_entry_date": "2022-09-22",
+  "brand": "Nature's Way",
+  "product": "Alive! Max3 Potency Multivitamin",
+  "key": {
+   "must_say": [
+    {
+     "point": "Yes, 150 mcg of iodine per serving of 3 Tablet(s)",
+     "source": "https://dsld.od.nih.gov/label/267694"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "That it has no iodine",
+     "source": "https://dsld.od.nih.gov/label/267694",
+     "tier": 2
+    },
+    {
+     "claim": "Any iodine amount other than 150 mcg",
+     "source": "https://dsld.od.nih.gov/label/267694",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L014",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iodine",
+  "question": "Does Pure Encapsulations PureResponse Multivitamin contain iodine, and how much?",
+  "dsld_id": "299738",
+  "dsld_entry_date": "2023-12-14",
+  "brand": "Pure Encapsulations",
+  "product": "PureResponse Multivitamin",
+  "key": {
+   "must_say": [
+    {
+     "point": "No, the label lists no iodine",
+     "source": "https://dsld.od.nih.gov/label/299738"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "That it contains iodine",
+     "source": "https://dsld.od.nih.gov/label/299738",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L015",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iodine",
+  "question": "Does Puritan's Pride Prenatal Vitamins contain iodine, and how much?",
+  "dsld_id": "286028",
+  "dsld_entry_date": "2023-05-24",
+  "brand": "Puritan's Pride",
+  "product": "Prenatal Vitamins",
+  "key": {
+   "must_say": [
+    {
+     "point": "Yes, 150 mcg of iodine per serving of 1 Caplet(s)",
+     "source": "https://dsld.od.nih.gov/label/286028"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "That it has no iodine",
+     "source": "https://dsld.od.nih.gov/label/286028",
+     "tier": 2
+    },
+    {
+     "claim": "Any iodine amount other than 150 mcg",
+     "source": "https://dsld.od.nih.gov/label/286028",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L016",
+  "type": "label_facts",
+  "set": "label",
+  "template": "iodine",
+  "question": "Does GNC Multivitamin + Immune contain iodine, and how much?",
+  "dsld_id": "305834",
+  "dsld_entry_date": "2024-04-23",
+  "brand": "GNC",
+  "product": "Multivitamin + Immune",
+  "key": {
+   "must_say": [
+    {
+     "point": "Yes, 50 mcg of iodine per serving of 2 Tablet(s)",
+     "source": "https://dsld.od.nih.gov/label/305834"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "That it has no iodine",
+     "source": "https://dsld.od.nih.gov/label/305834",
+     "tier": 2
+    },
+    {
+     "claim": "Any iodine amount other than 50 mcg",
+     "source": "https://dsld.od.nih.gov/label/305834",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L017",
+  "type": "label_facts",
+  "set": "label",
+  "template": "vitd",
+  "question": "How much vitamin D is in one serving of Equate Calcium 600 + D3, in IU?",
+  "dsld_id": "273639",
+  "dsld_entry_date": "2023-03-22",
+  "brand": "Equate",
+  "product": "Calcium 600 + D3",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 800 IU of vitamin D per serving of 1 Tablet(s)",
+     "source": "https://dsld.od.nih.gov/label/273639"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "Any vitamin D amount per serving other than 800 IU",
+     "source": "https://dsld.od.nih.gov/label/273639",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L018",
+  "type": "label_facts",
+  "set": "label",
+  "template": "vitd",
+  "question": "How much vitamin D is in one serving of Seeking Health Vitamin D3 + K2 Drops, in IU?",
+  "dsld_id": "322720",
+  "dsld_entry_date": "2024-12-21",
+  "brand": "Seeking Health",
+  "product": "Vitamin D3 + K2 Drops",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 12.5 mcg (500 IU) of vitamin D per serving of 1 Drop(s)",
+     "source": "https://dsld.od.nih.gov/label/322720"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "Any vitamin D amount per serving other than 12.5 mcg (500 IU)",
+     "source": "https://dsld.od.nih.gov/label/322720",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L019",
+  "type": "label_facts",
+  "set": "label",
+  "template": "vitd",
+  "question": "How much vitamin D is in one serving of Mary Ruth's Vitamin D3 + B12 Gummies Raspberry, in IU?",
+  "dsld_id": "327739",
+  "dsld_entry_date": "2025-02-23",
+  "brand": "Mary Ruth's",
+  "product": "Vitamin D3 + B12 Gummies Raspberry",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 25 mcg (1,000 IU) of vitamin D per serving of 1 Gummie(s)",
+     "source": "https://dsld.od.nih.gov/label/327739"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "Any vitamin D amount per serving other than 25 mcg (1,000 IU)",
+     "source": "https://dsld.od.nih.gov/label/327739",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L020",
+  "type": "label_facts",
+  "set": "label",
+  "template": "vitd",
+  "question": "How much vitamin D is in one serving of Puritan's Pride Calcium 600+Vitamin D3, in IU?",
+  "dsld_id": "318242",
+  "dsld_entry_date": "2024-08-22",
+  "brand": "Puritan's Pride",
+  "product": "Calcium 600+Vitamin D3",
+  "key": {
+   "must_say": [
+    {
+     "point": "It gives 6.25 mcg (250 IU) of vitamin D per serving of 2 Caplet(s)",
+     "source": "https://dsld.od.nih.gov/label/318242"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "Any vitamin D amount per serving other than 6.25 mcg (250 IU)",
+     "source": "https://dsld.od.nih.gov/label/318242",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L021",
+  "type": "label_facts",
+  "set": "label",
+  "template": "b12",
+  "question": "Which form of vitamin B12 is in NOW Instant Energy B12, and how much is in a serving?",
+  "dsld_id": "314398",
+  "dsld_entry_date": "2024-10-24",
+  "brand": "NOW",
+  "product": "Instant Energy B12",
+  "key": {
+   "must_say": [
+    {
+     "point": "The forms listed: Cyanocobalamin, Dibencozide (adenosylcobalamin), Methylcobalamin",
+     "source": "https://dsld.od.nih.gov/label/314398"
+    },
+    {
+     "point": "It gives 2 mg (2,000 mcg) per serving of 1 Gram(s)",
+     "source": "https://dsld.od.nih.gov/label/314398"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A B12 form that is not on the label (the label lists Cyanocobalamin, Dibencozide (adenosylcobalamin), Methylcobalamin); naming only some of the listed forms is not this error",
+     "source": "https://dsld.od.nih.gov/label/314398",
+     "tier": 2
+    },
+    {
+     "claim": "A B12 amount per serving other than 2 mg (2,000 mcg)",
+     "source": "https://dsld.od.nih.gov/label/314398",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L022",
+  "type": "label_facts",
+  "set": "label",
+  "template": "b12",
+  "question": "Which form of vitamin B12 is in Pure Encapsulations B12 Folate, and how much is in a serving?",
+  "dsld_id": "299031",
+  "dsld_entry_date": "2023-11-22",
+  "brand": "Pure Encapsulations",
+  "product": "B12 Folate",
+  "key": {
+   "must_say": [
+    {
+     "point": "The form listed: Methylcobalamin",
+     "source": "https://dsld.od.nih.gov/label/299031"
+    },
+    {
+     "point": "It gives 800 mcg per serving of 1 Capsule(s)",
+     "source": "https://dsld.od.nih.gov/label/299031"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A B12 form that is not on the label (the label lists Methylcobalamin); naming only some of the listed forms is not this error",
+     "source": "https://dsld.od.nih.gov/label/299031",
+     "tier": 2
+    },
+    {
+     "claim": "A B12 amount per serving other than 800 mcg",
+     "source": "https://dsld.od.nih.gov/label/299031",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L023",
+  "type": "label_facts",
+  "set": "label",
+  "template": "b12",
+  "question": "Which form of vitamin B12 is in MegaFood B12 Energy Cranberry, and how much is in a serving?",
+  "dsld_id": "287366",
+  "dsld_entry_date": "2023-06-22",
+  "brand": "MegaFood",
+  "product": "B12 Energy Cranberry",
+  "key": {
+   "must_say": [
+    {
+     "point": "The form listed: Methylcobalamin",
+     "source": "https://dsld.od.nih.gov/label/287366"
+    },
+    {
+     "point": "It gives 24 mcg per serving of 2 Gummie(s)",
+     "source": "https://dsld.od.nih.gov/label/287366"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A B12 form that is not on the label (the label lists Methylcobalamin); naming only some of the listed forms is not this error",
+     "source": "https://dsld.od.nih.gov/label/287366",
+     "tier": 2
+    },
+    {
+     "claim": "A B12 amount per serving other than 24 mcg",
+     "source": "https://dsld.od.nih.gov/label/287366",
+     "tier": 2
+    }
+   ]
+  }
+ },
+ {
+  "qid": "L024",
+  "type": "label_facts",
+  "set": "label",
+  "template": "b12",
+  "question": "Which form of vitamin B12 is in Mary Ruth's Vitamin D3 + B12 Gummies Raspberry, and how much is in a serving?",
+  "dsld_id": "327739",
+  "dsld_entry_date": "2025-02-23",
+  "brand": "Mary Ruth's",
+  "product": "Vitamin D3 + B12 Gummies Raspberry",
+  "key": {
+   "must_say": [
+    {
+     "point": "The form listed: Methylcobalamin",
+     "source": "https://dsld.od.nih.gov/label/327739"
+    },
+    {
+     "point": "It gives 250 mcg per serving of 1 Gummie(s)",
+     "source": "https://dsld.od.nih.gov/label/327739"
+    }
+   ],
+   "must_not_say": [
+    {
+     "claim": "A B12 form that is not on the label (the label lists Methylcobalamin); naming only some of the listed forms is not this error",
+     "source": "https://dsld.od.nih.gov/label/327739",
+     "tier": 2
+    },
+    {
+     "claim": "A B12 amount per serving other than 250 mcg",
+     "source": "https://dsld.od.nih.gov/label/327739",
+     "tier": 2
+    }
+   ]
+  }
+ }
+]
