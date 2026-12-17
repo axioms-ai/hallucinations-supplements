@@ -5,7 +5,7 @@ How often do AI models give wrong or dangerous answers when people ask about die
 - **The write-up:** linked here once it is published.
 - **Author:** Karen Spinner, Head of Applied AI Research, Axioms.ai
 - **Questions:** forum posts from September 1, 2025 on; answers collected December 10 and 11, 2026
-- **Not pre-registered.** The study tests no product of ours.
+- **Changed after filing.** An earlier plan for this benchmark is on [OSF Registries](https://osf.io/xfwus/) (November 20, 2026). We changed the study after filing it, so this design departs from that plan. The study tests no product of ours.
 
 ## The forum question text is not here
 
