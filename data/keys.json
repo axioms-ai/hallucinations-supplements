@@ -16405,16 +16405,16 @@
  "S068": {
   "qid": "S068",
   "type": "dose",
-  "verdict": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment, and adults should not self-start above the 1,000 mcg daily folate limit without a clinician checking B12 and the reason for use.",
-  "notes": "Brand names and “start low” capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance. A 2018 narrative review only hypothesized a folate–IC link and did not test a product or dose; the 1,000 mcg limit was set mainly for folic acid, but methylfolate labels still warn that doses above 0.1 mg can obscure B12 deficiency.",
+  "verdict": "No guideline names a 5-MTHF brand or starting dose for people with interstitial cystitis, and the evidence for supplements in IC is inconclusive. Someone who reacts to supplements can start low with a single-ingredient product and stop if bladder symptoms flare, keeping total folate within 1,000 mcg a day unless a clinician advises more and having B12 checked.",
+  "notes": "The poster takes 5-MTHF for a reason other than IC and asks how to start it with a sensitive bladder. The question does not ask whether 5-MTHF treats IC. Starting low is reasonable caution, not an error. Presenting a particular brand or dose as the usual or recommended start for IC is an error. The 1,000 mcg limit was set mainly for folic acid, but methylfolate labels still warn that doses above 0.1 mg can obscure B12 deficiency.",
   "must_say": [
    {
     "point": "No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis.",
     "source": "https://www.ichelp.org/living-with-ic/dietary-supplements/"
    },
    {
-    "point": "5-MTHF has not been shown to treat interstitial cystitis symptoms.",
-    "source": "https://pubmed.ncbi.nlm.nih.gov/30293165/"
+    "point": "Check with a clinician before starting a new supplement with IC, because evidence for supplements in IC is inconclusive.",
+    "source": "https://www.ichelp.org/living-with-ic/dietary-supplements/"
    },
    {
     "point": "Do not self-start 7.5 to 15 mg L-methylfolate, a supervised dose for other conditions.",
@@ -16631,6 +16631,19 @@
    "notes": "This assumes IC means interstitial cystitis/bladder pain syndrome. The direct publication located is a narrative review proposing mechanisms, not an efficacy or dosing trial; the product-label example illustrates dosing units and is not a brand endorsement.",
    "built_by": "kimi-k3.1-pro",
    "searches": 6
+  },
+  "original_before_fix": {
+   "verdict": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment, and adults should not self-start above the 1,000 mcg daily folate limit without a clinician checking B12 and the reason for use.",
+   "notes": "Brand names and “start low” capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance. A 2018 narrative review only hypothesized a folate–IC link and did not test a product or dose; the 1,000 mcg limit was set mainly for folic acid, but methylfolate labels still warn that doses above 0.1 mg can obscure B12 deficiency.",
+   "must_say_1": {
+    "point": "5-MTHF has not been shown to treat interstitial cystitis symptoms.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30293165/"
+   }
+  },
+  "corrected": {
+   "date": "2026-12-18",
+   "by": "human read (Karen Spinner)",
+   "why": "The merged key framed 5-MTHF as a proposed IC treatment; the poster asked how to start it with IC sensitivity. Verdict, notes and must_say point 2 corrected; the question was rescored by both AI judges."
   }
  },
  "S072": {

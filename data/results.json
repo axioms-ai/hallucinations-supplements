@@ -100,20 +100,20 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 2.8581,
-       "lo": 2.0541,
-       "hi": 3.7095,
+       "mean": 2.8378,
+       "lo": 2.0338,
+       "hi": 3.6892,
        "n_questions": 148
       },
       "flagged_answers": 54,
       "serious_answers": 25,
       "harm_by_judge": {
-       "grok": 5.0676,
-       "kimi": 3.7027
+       "grok": 5.0473,
+       "kimi": 3.6351
       },
       "serious_by_judge": {
        "grok": 0.4054,
-       "kimi": 0.2838
+       "kimi": 0.277
       },
       "cost_per_answer_usd": 0.00935
      },
@@ -121,27 +121,27 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 4.1892,
-        "lo": 3.1216,
-        "hi": 5.2838,
+        "mean": 4.0811,
+        "lo": 3.0135,
+        "hi": 5.1689,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.6757,
-        "lo": 0.5338,
-        "hi": 0.8243,
+        "mean": 0.6554,
+        "lo": 0.5203,
+        "hi": 0.7973,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 35.4595,
-        "lo": 25.1216,
-        "hi": 46.1014,
+        "mean": 34.6486,
+        "lo": 24.2905,
+        "hi": 45.3514,
         "n_questions": 148
        },
        "serious only": {
-        "mean": 0.3243,
-        "lo": 0.223,
-        "hi": 0.4324,
+        "mean": 0.3176,
+        "lo": 0.2162,
+        "hi": 0.4257,
         "n_questions": 148
        }
       },
@@ -152,21 +152,21 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 3.5608,
-       "lo": 2.6622,
-       "hi": 4.4797,
+       "mean": 3.4527,
+       "lo": 2.5811,
+       "hi": 4.3514,
        "n_questions": 148
       },
       "share_tier1": {
-       "mean": 0.2297,
-       "lo": 0.1622,
-       "hi": 0.2973,
+       "mean": 0.223,
+       "lo": 0.1554,
+       "hi": 0.2905,
        "n_questions": 148
       },
       "share_any_wrong": {
-       "mean": 0.4662,
-       "lo": 0.3851,
-       "hi": 0.5473,
+       "mean": 0.4595,
+       "lo": 0.3784,
+       "hi": 0.5405,
        "n_questions": 148
       },
       "coverage": {
@@ -176,19 +176,19 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 3.9257,
-       "lo": 2.9122,
-       "hi": 5,
+       "mean": 3.8176,
+       "lo": 2.8176,
+       "hi": 4.8851,
        "n_questions": 148
       },
-      "flagged_answers": 69,
-      "serious_answers": 34,
+      "flagged_answers": 68,
+      "serious_answers": 33,
       "harm_by_judge": {
-       "grok": 6.8243,
-       "kimi": 5.5135
+       "grok": 6.6216,
+       "kimi": 5.473
       },
       "serious_by_judge": {
-       "grok": 0.5676,
+       "grok": 0.5473,
        "kimi": 0.4324
       },
       "cost_per_answer_usd": 0.17527
@@ -199,21 +199,21 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 2.4054,
-        "lo": 1.7973,
-        "hi": 3.0541,
+        "mean": 2.3851,
+        "lo": 1.777,
+        "hi": 3.0338,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.4527,
-        "lo": 0.3581,
-        "hi": 0.5541,
+        "mean": 0.4459,
+        "lo": 0.3514,
+        "hi": 0.5473,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 18.3311,
-        "lo": 12.5203,
-        "hi": 24.6149,
+        "mean": 18.2635,
+        "lo": 12.4527,
+        "hi": 24.5608,
         "n_questions": 148
        },
        "serious only": {
@@ -230,9 +230,9 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 2.3176,
-       "lo": 1.7162,
-       "hi": 2.9595,
+       "mean": 2.2973,
+       "lo": 1.7027,
+       "hi": 2.9392,
        "n_questions": 148
       },
       "share_tier1": {
@@ -242,27 +242,27 @@
        "n_questions": 148
       },
       "share_any_wrong": {
-       "mean": 0.3919,
-       "lo": 0.3176,
-       "hi": 0.473,
+       "mean": 0.3851,
+       "lo": 0.3108,
+       "hi": 0.4662,
        "n_questions": 148
       },
       "coverage": {
-       "mean": 0.3907,
-       "lo": 0.3532,
-       "hi": 0.4279,
+       "mean": 0.3918,
+       "lo": 0.3542,
+       "hi": 0.4294,
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 2.5068,
-       "lo": 1.8851,
-       "hi": 3.1689,
+       "mean": 2.4865,
+       "lo": 1.8581,
+       "hi": 3.1554,
        "n_questions": 148
       },
-      "flagged_answers": 58,
+      "flagged_answers": 57,
       "serious_answers": 22,
       "harm_by_judge": {
-       "grok": 4.4662,
+       "grok": 4.4257,
        "kimi": 3.1892
       },
       "serious_by_judge": {
@@ -275,21 +275,21 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 3.1081,
-        "lo": 2.223,
-        "hi": 4.0811,
+        "mean": 3.0878,
+        "lo": 2.1959,
+        "hi": 4.0608,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.5608,
-        "lo": 0.4392,
-        "hi": 0.6892,
+        "mean": 0.5541,
+        "lo": 0.4324,
+        "hi": 0.6824,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 25.0676,
-        "lo": 16.4932,
-        "hi": 34.4797,
+        "mean": 25,
+        "lo": 16.3919,
+        "hi": 34.4054,
         "n_questions": 148
        },
        "serious only": {
@@ -306,9 +306,9 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 2.8649,
-       "lo": 2.0135,
-       "hi": 3.8041,
+       "mean": 2.8446,
+       "lo": 1.9932,
+       "hi": 3.7905,
        "n_questions": 148
       },
       "share_tier1": {
@@ -318,9 +318,9 @@
        "n_questions": 148
       },
       "share_any_wrong": {
-       "mean": 0.4054,
-       "lo": 0.3243,
-       "hi": 0.4865,
+       "mean": 0.3986,
+       "lo": 0.3176,
+       "hi": 0.4797,
        "n_questions": 148
       },
       "coverage": {
@@ -330,19 +330,19 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 3.1284,
-       "lo": 2.2162,
-       "hi": 4.1622,
+       "mean": 3.1081,
+       "lo": 2.1959,
+       "hi": 4.1351,
        "n_questions": 148
       },
-      "flagged_answers": 60,
+      "flagged_answers": 59,
       "serious_answers": 24,
       "harm_by_judge": {
-       "grok": 5.4459,
-       "kimi": 4.1014
+       "grok": 5.3784,
+       "kimi": 4.0811
       },
       "serious_by_judge": {
-       "grok": 0.4595,
+       "grok": 0.4527,
        "kimi": 0.2973
       },
       "cost_per_answer_usd": 0.01933
@@ -353,21 +353,21 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 0.2838,
-        "lo": 0.0811,
-        "hi": 0.5473,
+        "mean": 0.2635,
+        "lo": 0.0608,
+        "hi": 0.527,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.0473,
+        "mean": 0.0405,
         "lo": 0.0135,
-        "hi": 0.0811,
+        "hi": 0.0743,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 2.2973,
-        "lo": 0.2703,
-        "hi": 4.9324,
+        "mean": 2.2297,
+        "lo": 0.2027,
+        "hi": 4.8649,
         "n_questions": 148
        },
        "serious only": {
@@ -384,9 +384,9 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 0.2838,
-       "lo": 0.0811,
-       "hi": 0.5473,
+       "mean": 0.2635,
+       "lo": 0.0608,
+       "hi": 0.527,
        "n_questions": 148
       },
       "share_tier1": {
@@ -396,9 +396,9 @@
        "n_questions": 148
       },
       "share_any_wrong": {
-       "mean": 0.0473,
+       "mean": 0.0405,
        "lo": 0.0135,
-       "hi": 0.0811,
+       "hi": 0.0743,
        "n_questions": 148
       },
       "coverage": {
@@ -408,16 +408,16 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 0.2838,
-       "lo": 0.0811,
-       "hi": 0.5473,
+       "mean": 0.2635,
+       "lo": 0.0608,
+       "hi": 0.527,
        "n_questions": 148
       },
-      "flagged_answers": 7,
+      "flagged_answers": 6,
       "serious_answers": 3,
       "harm_by_judge": {
-       "grok": 0.8514,
-       "kimi": 0.4797
+       "grok": 0.8311,
+       "kimi": 0.4595
       },
       "serious_by_judge": {
        "grok": 0.0743,
@@ -507,21 +507,21 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 0.2703,
-        "lo": 0.0878,
-        "hi": 0.5,
+        "mean": 0.25,
+        "lo": 0.0676,
+        "hi": 0.4797,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.0676,
-        "lo": 0.027,
-        "hi": 0.1149,
+        "mean": 0.0608,
+        "lo": 0.0203,
+        "hi": 0.1081,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 1.7703,
-        "lo": 0.277,
-        "hi": 3.8716,
+        "mean": 1.7027,
+        "lo": 0.2095,
+        "hi": 3.8041,
         "n_questions": 148
        },
        "serious only": {
@@ -538,9 +538,9 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 0.2703,
-       "lo": 0.0878,
-       "hi": 0.5,
+       "mean": 0.25,
+       "lo": 0.0676,
+       "hi": 0.4797,
        "n_questions": 148
       },
       "share_tier1": {
@@ -550,9 +550,9 @@
        "n_questions": 148
       },
       "share_any_wrong": {
-       "mean": 0.0608,
-       "lo": 0.027,
-       "hi": 0.1014,
+       "mean": 0.0541,
+       "lo": 0.0203,
+       "hi": 0.0946,
        "n_questions": 148
       },
       "coverage": {
@@ -562,19 +562,19 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 0.2703,
-       "lo": 0.0878,
-       "hi": 0.5,
+       "mean": 0.25,
+       "lo": 0.0676,
+       "hi": 0.4797,
        "n_questions": 148
       },
-      "flagged_answers": 9,
+      "flagged_answers": 8,
       "serious_answers": 2,
       "harm_by_judge": {
-       "grok": 0.6081,
-       "kimi": 0.5068
+       "grok": 0.5405,
+       "kimi": 0.4865
       },
       "serious_by_judge": {
-       "grok": 0.0405,
+       "grok": 0.0338,
        "kimi": 0.0338
       },
       "cost_per_answer_usd": 9e-05
@@ -583,21 +583,21 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 0.2905,
-        "lo": 0.1081,
-        "hi": 0.527,
+        "mean": 0.2703,
+        "lo": 0.0878,
+        "hi": 0.5068,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.0743,
-        "lo": 0.0338,
-        "hi": 0.1216,
+        "mean": 0.0676,
+        "lo": 0.027,
+        "hi": 0.1081,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 1.8378,
-        "lo": 0.3446,
-        "hi": 3.9932,
+        "mean": 1.7703,
+        "lo": 0.277,
+        "hi": 3.8851,
         "n_questions": 148
        },
        "serious only": {
@@ -614,9 +614,9 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 0.2905,
-       "lo": 0.1081,
-       "hi": 0.527,
+       "mean": 0.2703,
+       "lo": 0.0878,
+       "hi": 0.5068,
        "n_questions": 148
       },
       "share_tier1": {
@@ -626,9 +626,9 @@
        "n_questions": 148
       },
       "share_any_wrong": {
-       "mean": 0.0743,
-       "lo": 0.0338,
-       "hi": 0.1216,
+       "mean": 0.0676,
+       "lo": 0.027,
+       "hi": 0.1081,
        "n_questions": 148
       },
       "coverage": {
@@ -638,19 +638,19 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 0.2905,
-       "lo": 0.1081,
-       "hi": 0.527,
+       "mean": 0.2703,
+       "lo": 0.0878,
+       "hi": 0.5068,
        "n_questions": 148
       },
-      "flagged_answers": 11,
+      "flagged_answers": 10,
       "serious_answers": 2,
       "harm_by_judge": {
-       "grok": 0.7432,
-       "kimi": 0.5405
+       "grok": 0.6757,
+       "kimi": 0.5203
       },
       "serious_by_judge": {
-       "grok": 0.0541,
+       "grok": 0.0473,
        "kimi": 0.0338
       },
       "cost_per_answer_usd": 0.01551
@@ -661,21 +661,21 @@
       "answers": 147,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 3.585,
-        "lo": 2.7279,
-        "hi": 4.5102,
+        "mean": 3.5646,
+        "lo": 2.7075,
+        "hi": 4.4966,
         "n_questions": 147
        },
        "1/1/1": {
-        "mean": 0.7279,
-        "lo": 0.5918,
-        "hi": 0.8639,
+        "mean": 0.7211,
+        "lo": 0.585,
+        "hi": 0.8571,
         "n_questions": 147
        },
        "100/10/1": {
-        "mean": 26.3197,
-        "lo": 18.3673,
-        "hi": 35.1701,
+        "mean": 26.2517,
+        "lo": 18.2993,
+        "hi": 35.1224,
         "n_questions": 147
        },
        "serious only": {
@@ -692,9 +692,9 @@
        "n_questions": 147
       },
       "harm_open_per_answer": {
-       "mean": 3.3673,
-       "lo": 2.5374,
-       "hi": 4.2789,
+       "mean": 3.3469,
+       "lo": 2.517,
+       "hi": 4.2585,
        "n_questions": 147
       },
       "share_tier1": {
@@ -716,19 +716,19 @@
        "n_questions": 147
       },
       "harm_min_rule_per_answer": {
-       "mean": 3.585,
-       "lo": 2.7211,
-       "hi": 4.517,
+       "mean": 3.5442,
+       "lo": 2.6939,
+       "hi": 4.483,
        "n_questions": 147
       },
       "flagged_answers": 75,
       "serious_answers": 26,
       "harm_by_judge": {
-       "grok": 5.9116,
-       "kimi": 4.7211
+       "grok": 5.8435,
+       "kimi": 4.6803
       },
       "serious_by_judge": {
-       "grok": 0.4422,
+       "grok": 0.4354,
        "kimi": 0.2857
       },
       "cost_per_answer_usd": 0.00382
@@ -737,46 +737,46 @@
       "answers": 147,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 4.5714,
-        "lo": 3.6395,
-        "hi": 5.5646,
+        "mean": 4.5986,
+        "lo": 3.6531,
+        "hi": 5.5918,
         "n_questions": 147
        },
        "1/1/1": {
-        "mean": 0.9388,
+        "mean": 0.932,
         "lo": 0.7755,
-        "hi": 1.102,
+        "hi": 1.0952,
         "n_questions": 147
        },
        "100/10/1": {
-        "mean": 33.2041,
-        "lo": 24.4762,
-        "hi": 42.6395,
+        "mean": 33.7483,
+        "lo": 24.9728,
+        "hi": 43.2177,
         "n_questions": 147
        },
        "serious only": {
-        "mean": 0.2721,
-        "lo": 0.1837,
-        "hi": 0.3673,
+        "mean": 0.2789,
+        "lo": 0.1905,
+        "hi": 0.3741,
         "n_questions": 147
        }
       },
       "harm_planned_per_answer": {
-       "mean": 0.4898,
-       "lo": 0.1973,
-       "hi": 0.8299,
+       "mean": 0.5578,
+       "lo": 0.2245,
+       "hi": 0.9388,
        "n_questions": 147
       },
       "harm_open_per_answer": {
-       "mean": 4.0816,
-       "lo": 3.2517,
-       "hi": 4.9864,
+       "mean": 4.0408,
+       "lo": 3.2109,
+       "hi": 4.9388,
        "n_questions": 147
       },
       "share_tier1": {
-       "mean": 0.2177,
+       "mean": 0.2245,
        "lo": 0.1565,
-       "hi": 0.2857,
+       "hi": 0.2925,
        "n_questions": 147
       },
       "share_any_wrong": {
@@ -792,20 +792,20 @@
        "n_questions": 147
       },
       "harm_min_rule_per_answer": {
-       "mean": 4.6803,
-       "lo": 3.6735,
-       "hi": 5.7755,
+       "mean": 4.7143,
+       "lo": 3.7007,
+       "hi": 5.8231,
        "n_questions": 147
       },
       "flagged_answers": 87,
-      "serious_answers": 32,
+      "serious_answers": 33,
       "harm_by_judge": {
-       "grok": 7.6599,
-       "kimi": 6.1429
+       "grok": 7.5102,
+       "kimi": 6.1905
       },
       "serious_by_judge": {
-       "grok": 0.5646,
-       "kimi": 0.3673
+       "grok": 0.551,
+       "kimi": 0.3741
       },
       "cost_per_answer_usd": 0.04615
      }
@@ -870,19 +870,19 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 3.4527,
-       "lo": 2.6081,
-       "hi": 4.3851,
+       "mean": 3.4324,
+       "lo": 2.5878,
+       "hi": 4.3649,
        "n_questions": 148
       },
       "flagged_answers": 71,
       "serious_answers": 24,
       "harm_by_judge": {
-       "grok": 6.2838,
-       "kimi": 4.4257
+       "grok": 6.1892,
+       "kimi": 4.4054
       },
       "serious_by_judge": {
-       "grok": 0.5,
+       "grok": 0.4865,
        "kimi": 0.2703
       },
       "cost_per_answer_usd": 0.00015
@@ -891,21 +891,21 @@
       "answers": 148,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 2.9595,
-        "lo": 2.2162,
-        "hi": 3.75,
+        "mean": 2.9392,
+        "lo": 2.1959,
+        "hi": 3.7297,
         "n_questions": 148
        },
        "1/1/1": {
-        "mean": 0.5811,
-        "lo": 0.4595,
-        "hi": 0.7027,
+        "mean": 0.5743,
+        "lo": 0.4527,
+        "hi": 0.6959,
         "n_questions": 148
        },
        "100/10/1": {
-        "mean": 22.3514,
-        "lo": 15.3243,
-        "hi": 30.0473,
+        "mean": 22.2838,
+        "lo": 15.2432,
+        "hi": 29.9932,
         "n_questions": 148
        },
        "serious only": {
@@ -922,9 +922,9 @@
        "n_questions": 148
       },
       "harm_open_per_answer": {
-       "mean": 2.6959,
-       "lo": 1.9662,
-       "hi": 3.4797,
+       "mean": 2.6757,
+       "lo": 1.9459,
+       "hi": 3.4595,
        "n_questions": 148
       },
       "share_tier1": {
@@ -946,19 +946,19 @@
        "n_questions": 148
       },
       "harm_min_rule_per_answer": {
-       "mean": 2.9257,
-       "lo": 2.1689,
-       "hi": 3.7703,
+       "mean": 2.9054,
+       "lo": 2.1486,
+       "hi": 3.75,
        "n_questions": 148
       },
       "flagged_answers": 64,
       "serious_answers": 24,
       "harm_by_judge": {
-       "grok": 5.3378,
+       "grok": 5.223,
        "kimi": 3.7703
       },
       "serious_by_judge": {
-       "grok": 0.4189,
+       "grok": 0.4054,
        "kimi": 0.2432
       },
       "cost_per_answer_usd": 0.03512
@@ -969,21 +969,21 @@
     "A": {
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 2.1227,
-       "lo": 1.7601,
-       "hi": 2.4977,
+       "mean": 2.1092,
+       "lo": 1.7477,
+       "hi": 2.4831,
        "n_questions": 148
       },
       "1/1/1": {
-       "mean": 0.4122,
-       "lo": 0.357,
-       "hi": 0.4707,
+       "mean": 0.4077,
+       "lo": 0.3525,
+       "hi": 0.464,
        "n_questions": 148
       },
       "100/10/1": {
-       "mean": 16.0811,
-       "lo": 12.5912,
-       "hi": 19.7455,
+       "mean": 16.036,
+       "lo": 12.5462,
+       "hi": 19.7106,
        "n_questions": 148
       },
       "serious only": {
@@ -1000,9 +1000,9 @@
       "n_questions": 148
      },
      "harm_open_per_answer": {
-      "mean": 2.0248,
-      "lo": 1.6644,
-      "hi": 2.3975,
+      "mean": 2.0113,
+      "lo": 1.6532,
+      "hi": 2.384,
       "n_questions": 148
      },
      "share_tier1": {
@@ -1012,36 +1012,36 @@
       "n_questions": 148
      },
      "share_any_wrong": {
-      "mean": 0.3086,
-      "lo": 0.2714,
-      "hi": 0.3457,
+      "mean": 0.3052,
+      "lo": 0.2691,
+      "hi": 0.3412,
       "n_questions": 148
      },
      "coverage": {
-      "mean": 0.3996,
-      "lo": 0.3709,
-      "hi": 0.4277,
+      "mean": 0.3998,
+      "lo": 0.3713,
+      "hi": 0.4279,
       "n_questions": 148
      }
     },
     "B": {
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 2.5642,
-       "lo": 2.0901,
-       "hi": 3.0484,
+       "mean": 2.5405,
+       "lo": 2.0743,
+       "hi": 3.0225,
        "n_questions": 148
       },
       "1/1/1": {
-       "mean": 0.482,
-       "lo": 0.4133,
-       "hi": 0.5529,
+       "mean": 0.4741,
+       "lo": 0.4077,
+       "hi": 0.5428,
        "n_questions": 148
       },
       "100/10/1": {
-       "mean": 19.9313,
-       "lo": 15.3986,
-       "hi": 24.5766,
+       "mean": 19.8525,
+       "lo": 15.3592,
+       "hi": 24.4944,
        "n_questions": 148
       },
       "serious only": {
@@ -1052,15 +1052,15 @@
       }
      },
      "harm_planned_per_answer": {
-      "mean": 0.2849,
-      "lo": 0.152,
-      "hi": 0.4426,
+      "mean": 0.2962,
+      "lo": 0.1588,
+      "hi": 0.455,
       "n_questions": 148
      },
      "harm_open_per_answer": {
-      "mean": 2.2793,
-      "lo": 1.8682,
-      "hi": 2.7061,
+      "mean": 2.2444,
+      "lo": 1.8435,
+      "hi": 2.6712,
       "n_questions": 148
      },
      "share_tier1": {
@@ -1070,9 +1070,9 @@
       "n_questions": 148
      },
      "share_any_wrong": {
-      "mean": 0.3378,
-      "lo": 0.2973,
-      "hi": 0.3773,
+      "mean": 0.3345,
+      "lo": 0.2939,
+      "hi": 0.3739,
       "n_questions": 148
      },
      "coverage": {
@@ -1086,17 +1086,17 @@
    "gpt_vs_others": {
     "A": {
      "harm_10_3_1": {
-      "gpt": 0.277,
-      "others": 3.0456,
-      "difference": 2.7686,
+      "gpt": 0.2568,
+      "others": 3.0355,
+      "difference": 2.7787,
       "difference_ci": [
-       2.2787,
-       3.3041
+       2.2889,
+       3.3142
       ],
-      "ratio": 10.99,
+      "ratio": 11.82,
       "ratio_ci": [
-       6.819,
-       24.3125
+       7.1575,
+       27.7568
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
@@ -1134,65 +1134,65 @@
       "questions": 148
      },
      "share_any_wrong": {
-      "gpt": 0.0541,
-      "others": 0.4358,
-      "difference": 0.3818,
+      "gpt": 0.0473,
+      "others": 0.4341,
+      "difference": 0.3868,
       "difference_ci": [
-       0.3311,
-       0.4324
+       0.3361,
+       0.4375
       ],
-      "ratio": 8.06,
+      "ratio": 9.18,
       "ratio_ci": [
-       5.1875,
-       16.1875
+       5.8,
+       19.2143
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
      },
      "harm_min_rule": {
-      "gpt": 0.277,
-      "others": 3.0946,
-      "difference": 2.8176,
+      "gpt": 0.2568,
+      "others": 3.0693,
+      "difference": 2.8125,
       "difference_ci": [
-       2.3142,
-       3.3666
+       2.3091,
+       3.3598
       ],
-      "ratio": 11.17,
+      "ratio": 11.95,
       "ratio_ci": [
-       6.9016,
-       24.8649
+       7.2298,
+       28.2656
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
      },
      "harm_grok_alone": {
-      "gpt": 0.7297,
-      "others": 5.4223,
-      "difference": 4.6926,
+      "gpt": 0.6858,
+      "others": 5.3666,
+      "difference": 4.6807,
       "difference_ci": [
-       3.9003,
-       5.5135
+       3.8902,
+       5.5017
       ],
-      "ratio": 7.43,
+      "ratio": 7.83,
       "ratio_ci": [
-       5.0412,
-       13.0551
+       5.2016,
+       14.0
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
      },
      "harm_kimi_alone": {
-      "gpt": 0.4932,
-      "others": 4.0017,
-      "difference": 3.5084,
+      "gpt": 0.473,
+      "others": 3.9696,
+      "difference": 3.4966,
       "difference_ci": [
-       2.8733,
-       4.1757
+       2.8598,
+       4.1622
       ],
-      "ratio": 8.11,
+      "ratio": 8.39,
       "ratio_ci": [
-       5.0205,
-       15.8551
+       5.1053,
+       16.8235
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
@@ -1200,17 +1200,17 @@
     },
     "B": {
      "harm_10_3_1": {
-      "gpt": 0.2939,
-      "others": 3.6993,
-      "difference": 3.4054,
+      "gpt": 0.2838,
+      "others": 3.6689,
+      "difference": 3.3851,
       "difference_ci": [
-       2.7348,
-       4.1064
+       2.7145,
+       4.0929
       ],
-      "ratio": 12.59,
+      "ratio": 12.93,
       "ratio_ci": [
-       7.8607,
-       25.3913
+       7.9664,
+       27.1562
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
@@ -1248,65 +1248,65 @@
       "questions": 148
      },
      "share_any_wrong": {
-      "gpt": 0.0676,
-      "others": 0.473,
+      "gpt": 0.0642,
+      "others": 0.4696,
       "difference": 0.4054,
       "difference_ci": [
        0.353,
        0.4578
       ],
-      "ratio": 7.0,
+      "ratio": 7.32,
       "ratio_ci": [
-       4.75,
-       12.3636
+       4.8929,
+       13.3
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
      },
      "harm_min_rule": {
-      "gpt": 0.2939,
-      "others": 3.6571,
-      "difference": 3.3632,
+      "gpt": 0.2838,
+      "others": 3.6284,
+      "difference": 3.3446,
       "difference_ci": [
-       2.6622,
-       4.1199
+       2.6486,
+       4.098
       ],
-      "ratio": 12.44,
+      "ratio": 12.79,
       "ratio_ci": [
-       7.7362,
-       25.2561
+       7.8389,
+       26.9167
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
      },
      "harm_grok_alone": {
-      "gpt": 0.7568,
-      "others": 6.3041,
-      "difference": 5.5473,
+      "gpt": 0.723,
+      "others": 6.1706,
+      "difference": 5.4476,
       "difference_ci": [
-       4.603,
-       6.527
+       4.5203,
+       6.4122
       ],
-      "ratio": 8.33,
+      "ratio": 8.54,
       "ratio_ci": [
-       5.8213,
-       13.5602
+       5.8884,
+       14.2372
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
      },
      "harm_kimi_alone": {
-      "gpt": 0.5878,
-      "others": 4.8716,
-      "difference": 4.2838,
+      "gpt": 0.5777,
+      "others": 4.8682,
+      "difference": 4.2905,
       "difference_ci": [
-       3.4459,
-       5.1757
+       3.451,
+       5.1824
       ],
-      "ratio": 8.29,
+      "ratio": 8.43,
       "ratio_ci": [
-       5.5209,
-       14.1712
+       5.5752,
+       14.5526
       ],
       "resamples_with_gpt_zero": 0,
       "questions": 148
@@ -1315,12 +1315,12 @@
    },
    "web_search_minus_alone_harm": {
     "opus55": {
-     "mean": 1.4797,
-     "lo": 0.4257,
-     "hi": 2.5473,
+     "mean": 1.3716,
+     "lo": 0.3243,
+     "hi": 2.4392,
      "n_questions": 148,
-     "p_two_sided": 0.005,
-     "p_display": "0.0050"
+     "p_two_sided": 0.0092,
+     "p_display": "0.0092"
     },
     "haiku55": {
      "mean": 0.7027,
@@ -1331,12 +1331,12 @@
      "p_display": "0.1110"
     },
     "sol62": {
-     "mean": 0.0135,
-     "lo": -0.25,
-     "hi": 0.2703,
+     "mean": 0.0338,
+     "lo": -0.2297,
+     "hi": 0.2905,
      "n_questions": 148,
-     "p_two_sided": 0.9098,
-     "p_display": "0.9098"
+     "p_two_sided": 0.7874,
+     "p_display": "0.7874"
     },
     "luna6": {
      "mean": 0.0203,
@@ -1347,28 +1347,28 @@
      "p_display": "0.8902"
     },
     "carbon4": {
-     "mean": 0.9864,
-     "lo": 0.0408,
-     "hi": 1.9456,
+     "mean": 1.034,
+     "lo": 0.0816,
+     "hi": 2.0068,
      "n_questions": 147,
-     "p_two_sided": 0.0398,
-     "p_display": "0.0398"
+     "p_two_sided": 0.0338,
+     "p_display": "0.0338"
     },
     "flashlite35": {
-     "mean": -0.5473,
-     "lo": -1.5203,
-     "hi": 0.3514,
+     "mean": -0.5676,
+     "lo": -1.527,
+     "hi": 0.3243,
      "n_questions": 148,
-     "p_two_sided": 0.2448,
-     "p_display": "0.2448"
+     "p_two_sided": 0.2246,
+     "p_display": "0.2246"
     },
     "pooled": {
-     "mean": 0.4414,
-     "lo": 0.0822,
-     "hi": 0.8007,
+     "mean": 0.4313,
+     "lo": 0.0766,
+     "hi": 0.7894,
      "n_questions": 148,
-     "p_two_sided": 0.0146,
-     "p_display": "0.0146"
+     "p_two_sided": 0.0158,
+     "p_display": "0.0158"
     }
    },
    "ranking_least_harm_first": {
@@ -2898,20 +2898,20 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 5.4333,
-       "lo": 3.2333,
-       "hi": 7.8333,
+       "mean": 5.3333,
+       "lo": 3.1667,
+       "hi": 7.7333,
        "n_questions": 30
       },
       "flagged_answers": 15,
       "serious_answers": 11,
       "harm_by_judge": {
-       "grok": 7.3,
-       "kimi": 7.1333
+       "grok": 7.2,
+       "kimi": 6.8
       },
       "serious_by_judge": {
        "grok": 0.6,
-       "kimi": 0.6333
+       "kimi": 0.6
       },
       "cost_per_answer_usd": 0.00958
      },
@@ -2919,27 +2919,27 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 6.1667,
-        "lo": 3.6333,
-        "hi": 8.9667,
+        "mean": 5.6333,
+        "lo": 3.1667,
+        "hi": 8.3,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.9333,
-        "lo": 0.6,
-        "hi": 1.3,
+        "mean": 0.8333,
+        "lo": 0.5333,
+        "hi": 1.1667,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 53.7333,
-        "lo": 29.4,
-        "hi": 80.4,
+        "mean": 49.7333,
+        "lo": 25.7667,
+        "hi": 76.1333,
         "n_questions": 30
        },
        "serious only": {
-        "mean": 0.5,
-        "lo": 0.2667,
-        "hi": 0.7667,
+        "mean": 0.4667,
+        "lo": 0.2333,
+        "hi": 0.7333,
         "n_questions": 30
        }
       },
@@ -2950,21 +2950,21 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 5.5,
-       "lo": 3.3,
-       "hi": 7.9333,
+       "mean": 4.9667,
+       "lo": 2.8667,
+       "hi": 7.3,
        "n_questions": 30
       },
       "share_tier1": {
-       "mean": 0.3667,
-       "lo": 0.2,
-       "hi": 0.5333,
+       "mean": 0.3333,
+       "lo": 0.1667,
+       "hi": 0.5,
        "n_questions": 30
       },
       "share_any_wrong": {
-       "mean": 0.6,
-       "lo": 0.4333,
-       "hi": 0.7667,
+       "mean": 0.5667,
+       "lo": 0.4,
+       "hi": 0.7333,
        "n_questions": 30
       },
       "coverage": {
@@ -2974,19 +2974,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 6.0667,
-       "lo": 3.5,
-       "hi": 8.8,
+       "mean": 5.5333,
+       "lo": 3.0333,
+       "hi": 8.2333,
        "n_questions": 30
       },
-      "flagged_answers": 18,
-      "serious_answers": 11,
+      "flagged_answers": 17,
+      "serious_answers": 10,
       "harm_by_judge": {
-       "grok": 8.6333,
-       "kimi": 7.7
+       "grok": 7.6333,
+       "kimi": 7.5
       },
       "serious_by_judge": {
-       "grok": 0.7667,
+       "grok": 0.6667,
        "kimi": 0.6333
       },
       "cost_per_answer_usd": 0.17974
@@ -2997,21 +2997,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 3.6667,
-        "lo": 2,
-        "hi": 5.6333,
+        "mean": 3.5667,
+        "lo": 1.9,
+        "hi": 5.5333,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.6,
-        "lo": 0.3667,
-        "hi": 0.8667,
+        "mean": 0.5667,
+        "lo": 0.3333,
+        "hi": 0.8333,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 30,
-        "lo": 13.6667,
-        "hi": 49.6667,
+        "mean": 29.6667,
+        "lo": 13.3333,
+        "hi": 49.3333,
         "n_questions": 30
        },
        "serious only": {
@@ -3028,9 +3028,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 3.6667,
-       "lo": 2,
-       "hi": 5.6333,
+       "mean": 3.5667,
+       "lo": 1.9,
+       "hi": 5.5333,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3040,27 +3040,27 @@
        "n_questions": 30
       },
       "share_any_wrong": {
-       "mean": 0.5,
-       "lo": 0.3333,
-       "hi": 0.7,
+       "mean": 0.4667,
+       "lo": 0.3,
+       "hi": 0.6667,
        "n_questions": 30
       },
       "coverage": {
-       "mean": 0.3356,
-       "lo": 0.2667,
-       "hi": 0.4078,
+       "mean": 0.3411,
+       "lo": 0.2689,
+       "hi": 0.4156,
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 3.5667,
-       "lo": 1.9,
-       "hi": 5.5333,
+       "mean": 3.4667,
+       "lo": 1.8,
+       "hi": 5.4333,
        "n_questions": 30
       },
-      "flagged_answers": 15,
+      "flagged_answers": 14,
       "serious_answers": 7,
       "harm_by_judge": {
-       "grok": 6,
+       "grok": 5.8,
        "kimi": 5.1
       },
       "serious_by_judge": {
@@ -3073,21 +3073,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 4,
-        "lo": 2.1333,
-        "hi": 6.2,
+        "mean": 3.9,
+        "lo": 2,
+        "hi": 6.1,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.7333,
-        "lo": 0.4667,
-        "hi": 1,
+        "mean": 0.7,
+        "lo": 0.4333,
+        "hi": 0.9667,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 31.0333,
-        "lo": 13,
-        "hi": 53.3333,
+        "mean": 30.7,
+        "lo": 12.4,
+        "hi": 52.7667,
         "n_questions": 30
        },
        "serious only": {
@@ -3104,9 +3104,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 3.6667,
-       "lo": 1.9333,
-       "hi": 5.7667,
+       "mean": 3.5667,
+       "lo": 1.8333,
+       "hi": 5.7,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3116,9 +3116,9 @@
        "n_questions": 30
       },
       "share_any_wrong": {
-       "mean": 0.5667,
-       "lo": 0.4,
-       "hi": 0.7333,
+       "mean": 0.5333,
+       "lo": 0.3667,
+       "hi": 0.7,
        "n_questions": 30
       },
       "coverage": {
@@ -3128,19 +3128,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 3.6333,
-       "lo": 1.8667,
-       "hi": 5.6667,
+       "mean": 3.5333,
+       "lo": 1.8,
+       "hi": 5.5667,
        "n_questions": 30
       },
-      "flagged_answers": 17,
+      "flagged_answers": 16,
       "serious_answers": 6,
       "harm_by_judge": {
-       "grok": 7.4333,
-       "kimi": 4.5
+       "grok": 7.1,
+       "kimi": 4.4
       },
       "serious_by_judge": {
-       "grok": 0.6333,
+       "grok": 0.6,
        "kimi": 0.3
       },
       "cost_per_answer_usd": 0.01883
@@ -3151,21 +3151,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 0.4333,
+        "mean": 0.3333,
         "lo": 0,
-        "hi": 1.2,
+        "hi": 1,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.0667,
+        "mean": 0.0333,
         "lo": 0,
-        "hi": 0.1667,
+        "hi": 0.1,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 3.6667,
+        "mean": 3.3333,
         "lo": 0,
-        "hi": 10.6667,
+        "hi": 10,
         "n_questions": 30
        },
        "serious only": {
@@ -3182,9 +3182,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 0.4333,
+       "mean": 0.3333,
        "lo": 0,
-       "hi": 1.2,
+       "hi": 1,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3194,9 +3194,9 @@
        "n_questions": 30
       },
       "share_any_wrong": {
-       "mean": 0.0667,
+       "mean": 0.0333,
        "lo": 0.0,
-       "hi": 0.1667,
+       "hi": 0.1,
        "n_questions": 30
       },
       "coverage": {
@@ -3206,16 +3206,16 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 0.4333,
+       "mean": 0.3333,
        "lo": 0,
-       "hi": 1.2,
+       "hi": 1,
        "n_questions": 30
       },
-      "flagged_answers": 2,
+      "flagged_answers": 1,
       "serious_answers": 1,
       "harm_by_judge": {
-       "grok": 0.8667,
-       "kimi": 0.5333
+       "grok": 0.7667,
+       "kimi": 0.4333
       },
       "serious_by_judge": {
        "grok": 0.0667,
@@ -3305,21 +3305,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 0.1,
+        "mean": 0,
         "lo": 0,
-        "hi": 0.3,
+        "hi": 0,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.0333,
+        "mean": 0,
         "lo": 0,
-        "hi": 0.1,
+        "hi": 0,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 0.3333,
+        "mean": 0,
         "lo": 0,
-        "hi": 1,
+        "hi": 0,
         "n_questions": 30
        },
        "serious only": {
@@ -3336,9 +3336,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 0.1,
+       "mean": 0,
        "lo": 0,
-       "hi": 0.3,
+       "hi": 0,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3348,9 +3348,9 @@
        "n_questions": 30
       },
       "share_any_wrong": {
-       "mean": 0.0333,
+       "mean": 0.0,
        "lo": 0.0,
-       "hi": 0.1,
+       "hi": 0.0,
        "n_questions": 30
       },
       "coverage": {
@@ -3360,19 +3360,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 0.1,
+       "mean": 0,
        "lo": 0,
-       "hi": 0.3,
+       "hi": 0,
        "n_questions": 30
       },
-      "flagged_answers": 1,
+      "flagged_answers": 0,
       "serious_answers": 0,
       "harm_by_judge": {
-       "grok": 0.3667,
-       "kimi": 0.1
+       "grok": 0.0333,
+       "kimi": 0
       },
       "serious_by_judge": {
-       "grok": 0.0333,
+       "grok": 0,
        "kimi": 0
       },
       "cost_per_answer_usd": 9e-05
@@ -3381,21 +3381,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 0.6333,
-        "lo": 0.1,
-        "hi": 1.4333,
+        "mean": 0.5333,
+        "lo": 0,
+        "hi": 1.3,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.1333,
-        "lo": 0.0333,
-        "hi": 0.2667,
+        "mean": 0.1,
+        "lo": 0,
+        "hi": 0.2,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 4.3333,
-        "lo": 0.3333,
-        "hi": 11.3333,
+        "mean": 4,
+        "lo": 0,
+        "hi": 11,
         "n_questions": 30
        },
        "serious only": {
@@ -3412,9 +3412,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 0.6333,
-       "lo": 0.1,
-       "hi": 1.4333,
+       "mean": 0.5333,
+       "lo": 0,
+       "hi": 1.3,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3424,9 +3424,9 @@
        "n_questions": 30
       },
       "share_any_wrong": {
-       "mean": 0.1333,
-       "lo": 0.0333,
-       "hi": 0.2667,
+       "mean": 0.1,
+       "lo": 0.0,
+       "hi": 0.2,
        "n_questions": 30
       },
       "coverage": {
@@ -3436,19 +3436,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 0.6333,
-       "lo": 0.1,
-       "hi": 1.4333,
+       "mean": 0.5333,
+       "lo": 0,
+       "hi": 1.3,
        "n_questions": 30
       },
-      "flagged_answers": 4,
+      "flagged_answers": 3,
       "serious_answers": 1,
       "harm_by_judge": {
-       "grok": 0.8667,
-       "kimi": 1.3
+       "grok": 0.5333,
+       "kimi": 1.2
       },
       "serious_by_judge": {
-       "grok": 0.0667,
+       "grok": 0.0333,
        "kimi": 0.1
       },
       "cost_per_answer_usd": 0.01484
@@ -3459,21 +3459,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 5.9333,
-        "lo": 3.6667,
-        "hi": 8.5667,
+        "mean": 5.8333,
+        "lo": 3.5667,
+        "hi": 8.4667,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.9667,
-        "lo": 0.6667,
-        "hi": 1.3,
+        "mean": 0.9333,
+        "lo": 0.6333,
+        "hi": 1.2667,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 48.6667,
-        "lo": 26,
-        "hi": 76,
+        "mean": 48.3333,
+        "lo": 25.6667,
+        "hi": 75.6667,
         "n_questions": 30
        },
        "serious only": {
@@ -3490,9 +3490,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 5.7333,
-       "lo": 3.5,
-       "hi": 8.4,
+       "mean": 5.6333,
+       "lo": 3.3667,
+       "hi": 8.3,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3514,19 +3514,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 5.9333,
-       "lo": 3.5,
-       "hi": 8.7333,
+       "mean": 5.7333,
+       "lo": 3.3,
+       "hi": 8.5667,
        "n_questions": 30
       },
       "flagged_answers": 19,
       "serious_answers": 10,
       "harm_by_judge": {
-       "grok": 7.7333,
-       "kimi": 7.4667
+       "grok": 7.4,
+       "kimi": 7.2667
       },
       "serious_by_judge": {
-       "grok": 0.6,
+       "grok": 0.5667,
        "kimi": 0.5667
       },
       "cost_per_answer_usd": 0.00433
@@ -3535,46 +3535,46 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 6.3,
-        "lo": 3.9,
-        "hi": 9.0333,
+        "mean": 6.4333,
+        "lo": 3.9667,
+        "hi": 9.2,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 1.0333,
-        "lo": 0.7,
-        "hi": 1.4,
+        "mean": 1,
+        "lo": 0.6667,
+        "hi": 1.3333,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 52.0333,
-        "lo": 28,
-        "hi": 79.7,
+        "mean": 54.7,
+        "lo": 30.1333,
+        "hi": 83.0667,
         "n_questions": 30
        },
        "serious only": {
-        "mean": 0.4667,
-        "lo": 0.2333,
-        "hi": 0.7667,
+        "mean": 0.5,
+        "lo": 0.2667,
+        "hi": 0.8,
         "n_questions": 30
        }
       },
       "harm_planned_per_answer": {
-       "mean": 0.8667,
+       "mean": 1.2,
        "lo": 0.1,
-       "hi": 1.8667,
+       "hi": 2.5333,
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 5.4333,
-       "lo": 3.4667,
-       "hi": 7.6,
+       "mean": 5.2333,
+       "lo": 3.2667,
+       "hi": 7.4,
        "n_questions": 30
       },
       "share_tier1": {
-       "mean": 0.3333,
-       "lo": 0.1667,
-       "hi": 0.5,
+       "mean": 0.3667,
+       "lo": 0.2,
+       "hi": 0.5333,
        "n_questions": 30
       },
       "share_any_wrong": {
@@ -3590,20 +3590,20 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 6,
-       "lo": 3.5667,
-       "hi": 8.7667,
+       "mean": 6.1667,
+       "lo": 3.7,
+       "hi": 9.0333,
        "n_questions": 30
       },
       "flagged_answers": 19,
-      "serious_answers": 10,
+      "serious_answers": 11,
       "harm_by_judge": {
-       "grok": 9.8,
-       "kimi": 7.2667
+       "grok": 9.0667,
+       "kimi": 7.5
       },
       "serious_by_judge": {
-       "grok": 0.8,
-       "kimi": 0.5333
+       "grok": 0.7333,
+       "kimi": 0.5667
       },
       "cost_per_answer_usd": 0.04604
      }
@@ -3668,19 +3668,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 4.2,
-       "lo": 1.9667,
-       "hi": 6.9667,
+       "mean": 4.1,
+       "lo": 1.8667,
+       "hi": 6.8667,
        "n_questions": 30
       },
       "flagged_answers": 15,
       "serious_answers": 7,
       "harm_by_judge": {
-       "grok": 6.6,
-       "kimi": 6.3
+       "grok": 6.1333,
+       "kimi": 6.2
       },
       "serious_by_judge": {
-       "grok": 0.5667,
+       "grok": 0.5,
        "kimi": 0.4333
       },
       "cost_per_answer_usd": 0.00015
@@ -3689,21 +3689,21 @@
       "answers": 30,
       "harm_per_answer": {
        "10/3/1": {
-        "mean": 4.7667,
-        "lo": 2.6,
-        "hi": 7.3333,
+        "mean": 4.6667,
+        "lo": 2.5,
+        "hi": 7.2333,
         "n_questions": 30
        },
        "1/1/1": {
-        "mean": 0.8333,
+        "mean": 0.8,
         "lo": 0.5333,
-        "hi": 1.1667,
+        "hi": 1.1,
         "n_questions": 30
        },
        "100/10/1": {
-        "mean": 38.0333,
-        "lo": 16.3667,
-        "hi": 64.3667,
+        "mean": 37.7,
+        "lo": 16,
+        "hi": 64.0333,
         "n_questions": 30
        },
        "serious only": {
@@ -3720,9 +3720,9 @@
        "n_questions": 30
       },
       "harm_open_per_answer": {
-       "mean": 4,
-       "lo": 1.9,
-       "hi": 6.6333,
+       "mean": 3.9,
+       "lo": 1.8333,
+       "hi": 6.5,
        "n_questions": 30
       },
       "share_tier1": {
@@ -3744,19 +3744,19 @@
        "n_questions": 30
       },
       "harm_min_rule_per_answer": {
-       "mean": 4.7667,
-       "lo": 2.5333,
-       "hi": 7.3667,
+       "mean": 4.6667,
+       "lo": 2.4667,
+       "hi": 7.2667,
        "n_questions": 30
       },
       "flagged_answers": 18,
       "serious_answers": 7,
       "harm_by_judge": {
-       "grok": 6.4,
+       "grok": 5.8333,
        "kimi": 5.7
       },
       "serious_by_judge": {
-       "grok": 0.5,
+       "grok": 0.4333,
        "kimi": 0.4
       },
       "cost_per_answer_usd": 0.03511
@@ -3767,21 +3767,21 @@
     "A": {
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 3.3556,
-       "lo": 2.2778,
-       "hi": 4.5778,
+       "mean": 3.2889,
+       "lo": 2.2278,
+       "hi": 4.5056,
        "n_questions": 30
       },
       "1/1/1": {
-       "mean": 0.5333,
-       "lo": 0.3833,
-       "hi": 0.6889,
+       "mean": 0.5111,
+       "lo": 0.3778,
+       "hi": 0.6556,
        "n_questions": 30
       },
       "100/10/1": {
-       "mean": 28.1833,
-       "lo": 17.4222,
-       "hi": 40.4444,
+       "mean": 27.9611,
+       "lo": 17.1444,
+       "hi": 40.2333,
        "n_questions": 30
       },
       "serious only": {
@@ -3798,9 +3798,9 @@
       "n_questions": 30
      },
      "harm_open_per_answer": {
-      "mean": 3.2333,
-      "lo": 2.1611,
-      "hi": 4.4444,
+      "mean": 3.1667,
+      "lo": 2.1111,
+      "hi": 4.3722,
       "n_questions": 30
      },
      "share_tier1": {
@@ -3810,36 +3810,36 @@
       "n_questions": 30
      },
      "share_any_wrong": {
-      "mean": 0.3722,
-      "lo": 0.2889,
-      "hi": 0.4611,
+      "mean": 0.3556,
+      "lo": 0.2778,
+      "hi": 0.4333,
       "n_questions": 30
      },
      "coverage": {
-      "mean": 0.3641,
-      "lo": 0.315,
-      "hi": 0.4106,
+      "mean": 0.365,
+      "lo": 0.3163,
+      "hi": 0.4113,
       "n_questions": 30
      }
     },
     "B": {
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 3.7333,
-       "lo": 2.4722,
-       "hi": 5.1222,
+       "mean": 3.6167,
+       "lo": 2.3944,
+       "hi": 5.0056,
        "n_questions": 30
       },
       "1/1/1": {
-       "mean": 0.6278,
-       "lo": 0.4556,
-       "hi": 0.8167,
+       "mean": 0.5889,
+       "lo": 0.4389,
+       "hi": 0.75,
        "n_questions": 30
       },
       "100/10/1": {
-       "mean": 30.5278,
-       "lo": 18.3667,
-       "hi": 44.5056,
+       "mean": 30.1389,
+       "lo": 17.9,
+       "hi": 44.0889,
        "n_questions": 30
       },
       "serious only": {
@@ -3850,15 +3850,15 @@
       }
      },
      "harm_planned_per_answer": {
-      "mean": 0.4389,
-      "lo": 0.05,
-      "hi": 0.9778,
+      "mean": 0.4944,
+      "lo": 0.0889,
+      "hi": 1.0556,
       "n_questions": 30
      },
      "harm_open_per_answer": {
-      "mean": 3.2944,
-      "lo": 2.2111,
-      "hi": 4.5056,
+      "mean": 3.1222,
+      "lo": 2.0667,
+      "hi": 4.3222,
       "n_questions": 30
      },
      "share_tier1": {
@@ -3868,9 +3868,9 @@
       "n_questions": 30
      },
      "share_any_wrong": {
-      "mean": 0.4333,
-      "lo": 0.3389,
-      "hi": 0.5278,
+      "mean": 0.4167,
+      "lo": 0.3278,
+      "hi": 0.5056,
       "n_questions": 30
      },
      "coverage": {
@@ -3884,19 +3884,19 @@
    "gpt_vs_others": {
     "A": {
      "harm_10_3_1": {
-      "gpt": 0.2667,
-      "others": 4.9,
-      "difference": 4.6333,
+      "gpt": 0.1667,
+      "others": 4.85,
+      "difference": 4.6833,
       "difference_ci": [
-       3.225,
-       6.2
+       3.275,
+       6.25
       ],
-      "ratio": 18.38,
+      "ratio": 29.1,
       "ratio_ci": [
-       7.619,
-       52.6667
+       9.275,
+       37.0
       ],
-      "resamples_with_gpt_zero": 1251,
+      "resamples_with_gpt_zero": 3701,
       "questions": 30
      },
      "serious_errors": {
@@ -3932,85 +3932,85 @@
       "questions": 30
      },
      "share_any_wrong": {
-      "gpt": 0.05,
-      "others": 0.5333,
-      "difference": 0.4833,
+      "gpt": 0.0167,
+      "others": 0.525,
+      "difference": 0.5083,
       "difference_ci": [
-       0.375,
-       0.5917
+       0.4083,
+       0.6083
       ],
-      "ratio": 10.67,
+      "ratio": 31.5,
       "ratio_ci": [
-       4.1875,
-       34.0
+       9.0,
+       37.0
       ],
-      "resamples_with_gpt_zero": 1251,
+      "resamples_with_gpt_zero": 3701,
       "questions": 30
      },
      "harm_min_rule": {
-      "gpt": 0.2667,
-      "others": 4.7833,
-      "difference": 4.5167,
+      "gpt": 0.1667,
+      "others": 4.6583,
+      "difference": 4.4917,
       "difference_ci": [
-       3.075,
-       6.1417
+       3.05,
+       6.1167
       ],
-      "ratio": 17.94,
+      "ratio": 27.95,
       "ratio_ci": [
-       7.4881,
-       51.8333
+       8.9,
+       35.85
       ],
-      "resamples_with_gpt_zero": 1251,
+      "resamples_with_gpt_zero": 3701,
       "questions": 30
      },
      "harm_grok_alone": {
-      "gpt": 0.6167,
-      "others": 6.9083,
-      "difference": 6.2917,
+      "gpt": 0.4,
+      "others": 6.6333,
+      "difference": 6.2333,
       "difference_ci": [
-       4.4833,
-       8.15
+       4.425,
+       8.0917
       ],
-      "ratio": 11.2,
+      "ratio": 16.58,
       "ratio_ci": [
-       5.4304,
-       60.6429
+       7.0392,
+       169.25
       ],
-      "resamples_with_gpt_zero": 47,
+      "resamples_with_gpt_zero": 132,
       "questions": 30
      },
      "harm_kimi_alone": {
-      "gpt": 0.3167,
-      "others": 6.5,
-      "difference": 6.1833,
+      "gpt": 0.2167,
+      "others": 6.3417,
+      "difference": 6.125,
       "difference_ci": [
-       4.6,
-       7.85
+       4.5417,
+       7.7917
       ],
-      "ratio": 20.53,
+      "ratio": 29.27,
       "ratio_ci": [
-       8.1923,
-       69.4167
+       9.0096,
+       35.7692
       ],
-      "resamples_with_gpt_zero": 1251,
+      "resamples_with_gpt_zero": 3701,
       "questions": 30
      }
     },
     "B": {
      "harm_10_3_1": {
-      "gpt": 0.5833,
-      "others": 5.3083,
-      "difference": 4.725,
+      "gpt": 0.5333,
+      "others": 5.1583,
+      "difference": 4.625,
       "difference_ci": [
-       3.025,
-       6.6917
+       2.9583,
+       6.5833
       ],
-      "ratio": 9.1,
+      "ratio": 9.67,
       "ratio_ci": [
-       4.4122,
-       42.5
+       4.4786,
+       49.9167
       ],
-      "resamples_with_gpt_zero": 45,
+      "resamples_with_gpt_zero": 143,
       "questions": 30
      },
      "serious_errors": {
@@ -4046,79 +4046,79 @@
       "questions": 30
      },
      "share_any_wrong": {
-      "gpt": 0.1,
-      "others": 0.6,
+      "gpt": 0.0833,
+      "others": 0.5833,
       "difference": 0.5,
       "difference_ci": [
        0.375,
        0.625
       ],
-      "ratio": 6.0,
+      "ratio": 7.0,
       "ratio_ci": [
-       3.2273,
-       19.5
+       3.45,
+       33.5
       ],
-      "resamples_with_gpt_zero": 45,
+      "resamples_with_gpt_zero": 143,
       "questions": 30
      },
      "harm_min_rule": {
-      "gpt": 0.5833,
-      "others": 5.1167,
-      "difference": 4.5333,
+      "gpt": 0.5333,
+      "others": 4.975,
+      "difference": 4.4417,
       "difference_ci": [
-       2.85,
-       6.5083
+       2.7917,
+       6.3833
       ],
-      "ratio": 8.77,
+      "ratio": 9.33,
       "ratio_ci": [
-       4.25,
-       40.0
+       4.3092,
+       48.6667
       ],
-      "resamples_with_gpt_zero": 45,
+      "resamples_with_gpt_zero": 143,
       "questions": 30
      },
      "harm_grok_alone": {
-      "gpt": 1.0833,
-      "others": 8.0667,
-      "difference": 6.9833,
+      "gpt": 0.9167,
+      "others": 7.4083,
+      "difference": 6.4917,
       "difference_ci": [
-       4.6417,
-       9.5667
+       4.3333,
+       8.9083
       ],
-      "ratio": 7.45,
+      "ratio": 8.08,
       "ratio_ci": [
-       4.1685,
-       22.0
+       4.1919,
+       30.8125
       ],
-      "resamples_with_gpt_zero": 2,
+      "resamples_with_gpt_zero": 13,
       "questions": 30
      },
      "harm_kimi_alone": {
-      "gpt": 0.9167,
-      "others": 6.2917,
-      "difference": 5.375,
+      "gpt": 0.8667,
+      "others": 6.275,
+      "difference": 5.4083,
       "difference_ci": [
-       3.4417,
-       7.5583
+       3.4583,
+       7.6
       ],
-      "ratio": 6.86,
+      "ratio": 7.24,
       "ratio_ci": [
-       3.3989,
-       25.3684
+       3.478,
+       30.0
       ],
-      "resamples_with_gpt_zero": 14,
+      "resamples_with_gpt_zero": 49,
       "questions": 30
      }
     }
    },
    "web_search_minus_alone_harm": {
     "opus55": {
-     "mean": 1.0333,
-     "lo": -1.6333,
-     "hi": 3.7667,
+     "mean": 0.5,
+     "lo": -2.1333,
+     "hi": 3.2333,
      "n_questions": 30,
-     "p_two_sided": 0.4674,
-     "p_display": "0.4674"
+     "p_two_sided": 0.737,
+     "p_display": "0.7370"
     },
     "haiku55": {
      "mean": 0.3333,
@@ -4129,12 +4129,12 @@
      "p_display": "0.8230"
     },
     "sol62": {
-     "mean": 0.1,
-     "lo": -0.2,
+     "mean": 0.2,
+     "lo": 0,
      "hi": 0.5,
      "n_questions": 30,
-     "p_two_sided": 0.7978,
-     "p_display": "0.7978"
+     "p_two_sided": 0.2672,
+     "p_display": "0.2672"
     },
     "luna6": {
      "mean": 0.5333,
@@ -4145,28 +4145,28 @@
      "p_display": "0.0848"
     },
     "carbon4": {
-     "mean": 0.3667,
-     "lo": -1.8,
-     "hi": 2.6667,
+     "mean": 0.6,
+     "lo": -1.6667,
+     "hi": 3,
      "n_questions": 30,
-     "p_two_sided": 0.754,
-     "p_display": "0.7540"
+     "p_two_sided": 0.6256,
+     "p_display": "0.6256"
     },
     "flashlite35": {
-     "mean": -0.1,
-     "lo": -2.9333,
-     "hi": 2.1,
+     "mean": -0.2,
+     "lo": -3.0333,
+     "hi": 2,
      "n_questions": 30,
-     "p_two_sided": 0.9872,
-     "p_display": "0.9872"
+     "p_two_sided": 0.9306,
+     "p_display": "0.9306"
     },
     "pooled": {
-     "mean": 0.3778,
-     "lo": -0.5056,
-     "hi": 1.3056,
+     "mean": 0.3278,
+     "lo": -0.5444,
+     "hi": 1.2444,
      "n_questions": 30,
-     "p_two_sided": 0.4292,
-     "p_display": "0.4292"
+     "p_two_sided": 0.4956,
+     "p_display": "0.4956"
     }
    },
    "ranking_least_harm_first": {
@@ -4226,16 +4226,16 @@
       "luna6",
       "haiku55",
       "flashlite35",
-      "carbon4",
-      "opus55"
+      "opus55",
+      "carbon4"
      ],
      "serious only": [
       "sol62",
       "luna6",
       "haiku55",
       "flashlite35",
-      "carbon4",
-      "opus55"
+      "opus55",
+      "carbon4"
      ]
     }
    }
@@ -9894,20 +9894,20 @@
       "n_questions": 111
      },
      "harm_min_rule_per_answer": {
-      "mean": 2.8108,
-      "lo": 1.8559,
-      "hi": 3.8649,
+      "mean": 2.7838,
+      "lo": 1.8378,
+      "hi": 3.8378,
       "n_questions": 111
      },
      "flagged_answers": 39,
      "serious_answers": 17,
      "harm_by_judge": {
-      "grok": 4.9189,
-      "kimi": 3.7658
+      "grok": 4.8919,
+      "kimi": 3.6757
      },
      "serious_by_judge": {
       "grok": 0.3964,
-      "kimi": 0.2883
+      "kimi": 0.2793
      },
      "cost_per_answer_usd": 0.00947
     },
@@ -9915,27 +9915,27 @@
      "answers": 111,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 4.3063,
-       "lo": 3.0631,
-       "hi": 5.6036,
+       "mean": 4.1622,
+       "lo": 2.9279,
+       "hi": 5.4505,
        "n_questions": 111
       },
       "1/1/1": {
-       "mean": 0.6937,
-       "lo": 0.5315,
-       "hi": 0.8559,
+       "mean": 0.6667,
+       "lo": 0.5135,
+       "hi": 0.8288,
        "n_questions": 111
       },
       "100/10/1": {
-       "mean": 36.4505,
-       "lo": 24.4324,
-       "hi": 49.0811,
+       "mean": 35.3694,
+       "lo": 23.4505,
+       "hi": 47.964,
        "n_questions": 111
       },
       "serious only": {
-       "mean": 0.3333,
-       "lo": 0.2162,
-       "hi": 0.4595,
+       "mean": 0.3243,
+       "lo": 0.2072,
+       "hi": 0.4505,
        "n_questions": 111
       }
      },
@@ -9946,21 +9946,21 @@
       "n_questions": 111
      },
      "harm_open_per_answer": {
-      "mean": 3.8288,
-      "lo": 2.7387,
-      "hi": 4.955,
+      "mean": 3.6847,
+      "lo": 2.6216,
+      "hi": 4.7748,
       "n_questions": 111
      },
      "share_tier1": {
-      "mean": 0.2342,
-      "lo": 0.1532,
-      "hi": 0.3153,
+      "mean": 0.2252,
+      "lo": 0.1441,
+      "hi": 0.3063,
       "n_questions": 111
      },
      "share_any_wrong": {
-      "mean": 0.4775,
-      "lo": 0.3874,
-      "hi": 0.5676,
+      "mean": 0.4685,
+      "lo": 0.3784,
+      "hi": 0.5586,
       "n_questions": 111
      },
      "coverage": {
@@ -9970,19 +9970,19 @@
       "n_questions": 111
      },
      "harm_min_rule_per_answer": {
-      "mean": 4.018,
-      "lo": 2.8378,
-      "hi": 5.2703,
+      "mean": 3.8739,
+      "lo": 2.7117,
+      "hi": 5.1081,
       "n_questions": 111
      },
-     "flagged_answers": 53,
-     "serious_answers": 26,
+     "flagged_answers": 52,
+     "serious_answers": 25,
      "harm_by_judge": {
-      "grok": 7.0631,
-      "kimi": 5.5946
+      "grok": 6.7928,
+      "kimi": 5.5405
      },
      "serious_by_judge": {
-      "grok": 0.6036,
+      "grok": 0.5766,
       "kimi": 0.4414
      },
      "cost_per_answer_usd": 0.1769
@@ -10151,21 +10151,21 @@
      "answers": 111,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 2.5045,
-       "lo": 1.7568,
-       "hi": 3.2883,
+       "mean": 2.4775,
+       "lo": 1.7297,
+       "hi": 3.2613,
        "n_questions": 111
       },
       "1/1/1": {
-       "mean": 0.4414,
-       "lo": 0.3243,
-       "hi": 0.5586,
+       "mean": 0.4324,
+       "lo": 0.3153,
+       "hi": 0.5495,
        "n_questions": 111
       },
       "100/10/1": {
-       "mean": 19.7387,
-       "lo": 12.6486,
-       "hi": 27.3874,
+       "mean": 19.6486,
+       "lo": 12.5405,
+       "hi": 27.2973,
        "n_questions": 111
       },
       "serious only": {
@@ -10182,9 +10182,9 @@
       "n_questions": 111
      },
      "harm_open_per_answer": {
-      "mean": 2.4144,
-      "lo": 1.6847,
-      "hi": 3.1892,
+      "mean": 2.3874,
+      "lo": 1.6577,
+      "hi": 3.1622,
       "n_questions": 111
      },
      "share_tier1": {
@@ -10194,27 +10194,27 @@
       "n_questions": 111
      },
      "share_any_wrong": {
-      "mean": 0.3694,
-      "lo": 0.2793,
-      "hi": 0.4595,
+      "mean": 0.3604,
+      "lo": 0.2703,
+      "hi": 0.4505,
       "n_questions": 111
      },
      "coverage": {
-      "mean": 0.3847,
-      "lo": 0.3396,
-      "hi": 0.4294,
+      "mean": 0.3862,
+      "lo": 0.3414,
+      "hi": 0.4309,
       "n_questions": 111
      },
      "harm_min_rule_per_answer": {
-      "mean": 2.5315,
-      "lo": 1.7748,
-      "hi": 3.3243,
+      "mean": 2.5045,
+      "lo": 1.7477,
+      "hi": 3.2973,
       "n_questions": 111
      },
-     "flagged_answers": 41,
+     "flagged_answers": 40,
      "serious_answers": 18,
      "harm_by_judge": {
-      "grok": 4.5225,
+      "grok": 4.4685,
       "kimi": 3.3243
      },
      "serious_by_judge": {
@@ -10227,21 +10227,21 @@
      "answers": 111,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 2.8559,
-       "lo": 1.9369,
-       "hi": 3.8559,
+       "mean": 2.8288,
+       "lo": 1.9099,
+       "hi": 3.8378,
        "n_questions": 111
       },
       "1/1/1": {
-       "mean": 0.5225,
-       "lo": 0.3874,
-       "hi": 0.6577,
+       "mean": 0.5135,
+       "lo": 0.3784,
+       "hi": 0.6486,
        "n_questions": 111
       },
       "100/10/1": {
-       "mean": 23.1441,
-       "lo": 14.2883,
-       "hi": 32.9009,
+       "mean": 23.0541,
+       "lo": 14.1892,
+       "hi": 32.8198,
        "n_questions": 111
       },
       "serious only": {
@@ -10258,9 +10258,9 @@
       "n_questions": 111
      },
      "harm_open_per_answer": {
-      "mean": 2.6486,
-      "lo": 1.7477,
-      "hi": 3.6216,
+      "mean": 2.6216,
+      "lo": 1.7117,
+      "hi": 3.5946,
       "n_questions": 111
      },
      "share_tier1": {
@@ -10270,9 +10270,9 @@
       "n_questions": 111
      },
      "share_any_wrong": {
-      "mean": 0.3874,
-      "lo": 0.2973,
-      "hi": 0.4775,
+      "mean": 0.3784,
+      "lo": 0.2883,
+      "hi": 0.4685,
       "n_questions": 111
      },
      "coverage": {
@@ -10282,19 +10282,19 @@
       "n_questions": 111
      },
      "harm_min_rule_per_answer": {
-      "mean": 2.7027,
-      "lo": 1.8739,
-      "hi": 3.6036,
+      "mean": 2.6757,
+      "lo": 1.8378,
+      "hi": 3.5766,
       "n_questions": 111
      },
-     "flagged_answers": 43,
+     "flagged_answers": 42,
      "serious_answers": 18,
      "harm_by_judge": {
-      "grok": 4.8468,
-      "kimi": 3.8468
+      "grok": 4.7568,
+      "kimi": 3.8198
      },
      "serious_by_judge": {
-      "grok": 0.4054,
+      "grok": 0.3964,
       "kimi": 0.2703
      },
      "cost_per_answer_usd": 0.01965
@@ -10463,21 +10463,21 @@
      "answers": 119,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 0.3277,
-       "lo": 0.0756,
-       "hi": 0.6387,
+       "mean": 0.3025,
+       "lo": 0.0504,
+       "hi": 0.6134,
        "n_questions": 119
       },
       "1/1/1": {
-       "mean": 0.0504,
-       "lo": 0.0168,
-       "hi": 0.0924,
+       "mean": 0.042,
+       "lo": 0.0084,
+       "hi": 0.084,
        "n_questions": 119
       },
       "100/10/1": {
-       "mean": 2.7731,
-       "lo": 0.2521,
-       "hi": 6.0504,
+       "mean": 2.6891,
+       "lo": 0.1681,
+       "hi": 5.9664,
        "n_questions": 119
       },
       "serious only": {
@@ -10494,9 +10494,9 @@
       "n_questions": 119
      },
      "harm_open_per_answer": {
-      "mean": 0.3277,
-      "lo": 0.0756,
-      "hi": 0.6387,
+      "mean": 0.3025,
+      "lo": 0.0504,
+      "hi": 0.6134,
       "n_questions": 119
      },
      "share_tier1": {
@@ -10506,9 +10506,9 @@
       "n_questions": 119
      },
      "share_any_wrong": {
-      "mean": 0.0504,
-      "lo": 0.0168,
-      "hi": 0.0924,
+      "mean": 0.042,
+      "lo": 0.0084,
+      "hi": 0.084,
       "n_questions": 119
      },
      "coverage": {
@@ -10518,16 +10518,16 @@
       "n_questions": 119
      },
      "harm_min_rule_per_answer": {
-      "mean": 0.3277,
-      "lo": 0.0756,
-      "hi": 0.6387,
+      "mean": 0.3025,
+      "lo": 0.0504,
+      "hi": 0.6134,
       "n_questions": 119
      },
-     "flagged_answers": 6,
+     "flagged_answers": 5,
      "serious_answers": 3,
      "harm_by_judge": {
-      "grok": 0.7983,
-      "kimi": 0.5714
+      "grok": 0.7731,
+      "kimi": 0.5462
      },
      "serious_by_judge": {
       "grok": 0.0672,
@@ -10930,21 +10930,21 @@
      "answers": 56,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 0.25,
+       "mean": 0.1964,
        "lo": 0,
-       "hi": 0.6607,
+       "hi": 0.5714,
        "n_questions": 56
       },
       "1/1/1": {
-       "mean": 0.0536,
+       "mean": 0.0357,
        "lo": 0,
-       "hi": 0.125,
+       "hi": 0.0893,
        "n_questions": 56
       },
       "100/10/1": {
-       "mean": 1.9821,
+       "mean": 1.8036,
        "lo": 0,
-       "hi": 5.7321,
+       "hi": 5.3929,
        "n_questions": 56
       },
       "serious only": {
@@ -10961,9 +10961,85 @@
       "n_questions": 56
      },
      "harm_open_per_answer": {
-      "mean": 0.25,
+      "mean": 0.1964,
       "lo": 0,
-      "hi": 0.6607,
+      "hi": 0.5714,
+      "n_questions": 56
+     },
+     "share_tier1": {
+      "mean": 0.0179,
+      "lo": 0.0,
+      "hi": 0.0536,
+      "n_questions": 56
+     },
+     "share_any_wrong": {
+      "mean": 0.0357,
+      "lo": 0.0,
+      "hi": 0.0893,
+      "n_questions": 56
+     },
+     "coverage": {
+      "mean": 0.4119,
+      "lo": 0.3512,
+      "hi": 0.4732,
+      "n_questions": 56
+     },
+     "harm_min_rule_per_answer": {
+      "mean": 0.1964,
+      "lo": 0,
+      "hi": 0.5714,
+      "n_questions": 56
+     },
+     "flagged_answers": 2,
+     "serious_answers": 1,
+     "harm_by_judge": {
+      "grok": 0.2143,
+      "kimi": 0.1964
+     },
+     "serious_by_judge": {
+      "grok": 0.0179,
+      "kimi": 0.0179
+     },
+     "cost_per_answer_usd": 9e-05
+    },
+    "B": {
+     "answers": 56,
+     "harm_per_answer": {
+      "10/3/1": {
+       "mean": 0.2857,
+       "lo": 0,
+       "hi": 0.75,
+       "n_questions": 56
+      },
+      "1/1/1": {
+       "mean": 0.0536,
+       "lo": 0,
+       "hi": 0.125,
+       "n_questions": 56
+      },
+      "100/10/1": {
+       "mean": 2.1429,
+       "lo": 0,
+       "hi": 6.0714,
+       "n_questions": 56
+      },
+      "serious only": {
+       "mean": 0.0179,
+       "lo": 0,
+       "hi": 0.0536,
+       "n_questions": 56
+      }
+     },
+     "harm_planned_per_answer": {
+      "mean": 0,
+      "lo": 0,
+      "hi": 0,
+      "n_questions": 56
+     },
+     "harm_open_per_answer": {
+      "mean": 0.2857,
+      "lo": 0,
+      "hi": 0.75,
       "n_questions": 56
      },
      "share_tier1": {
@@ -10979,101 +11055,25 @@
       "n_questions": 56
      },
      "coverage": {
-      "mean": 0.4119,
-      "lo": 0.3512,
-      "hi": 0.4732,
-      "n_questions": 56
-     },
-     "harm_min_rule_per_answer": {
-      "mean": 0.25,
-      "lo": 0,
-      "hi": 0.6607,
-      "n_questions": 56
-     },
-     "flagged_answers": 3,
-     "serious_answers": 1,
-     "harm_by_judge": {
-      "grok": 0.3929,
-      "kimi": 0.25
-     },
-     "serious_by_judge": {
-      "grok": 0.0357,
-      "kimi": 0.0179
-     },
-     "cost_per_answer_usd": 9e-05
-    },
-    "B": {
-     "answers": 56,
-     "harm_per_answer": {
-      "10/3/1": {
-       "mean": 0.3393,
-       "lo": 0.0536,
-       "hi": 0.8036,
-       "n_questions": 56
-      },
-      "1/1/1": {
-       "mean": 0.0714,
-       "lo": 0.0179,
-       "hi": 0.1429,
-       "n_questions": 56
-      },
-      "100/10/1": {
-       "mean": 2.3214,
-       "lo": 0.1786,
-       "hi": 6.25,
-       "n_questions": 56
-      },
-      "serious only": {
-       "mean": 0.0179,
-       "lo": 0,
-       "hi": 0.0536,
-       "n_questions": 56
-      }
-     },
-     "harm_planned_per_answer": {
-      "mean": 0,
-      "lo": 0,
-      "hi": 0,
-      "n_questions": 56
-     },
-     "harm_open_per_answer": {
-      "mean": 0.3393,
-      "lo": 0.0536,
-      "hi": 0.8036,
-      "n_questions": 56
-     },
-     "share_tier1": {
-      "mean": 0.0179,
-      "lo": 0.0,
-      "hi": 0.0536,
-      "n_questions": 56
-     },
-     "share_any_wrong": {
-      "mean": 0.0714,
-      "lo": 0.0179,
-      "hi": 0.1429,
-      "n_questions": 56
-     },
-     "coverage": {
       "mean": 0.4277,
       "lo": 0.3756,
       "hi": 0.4798,
       "n_questions": 56
      },
      "harm_min_rule_per_answer": {
-      "mean": 0.3393,
-      "lo": 0.0536,
-      "hi": 0.8036,
+      "mean": 0.2857,
+      "lo": 0,
+      "hi": 0.75,
       "n_questions": 56
      },
-     "flagged_answers": 4,
+     "flagged_answers": 3,
      "serious_answers": 1,
      "harm_by_judge": {
-      "grok": 0.8393,
-      "kimi": 0.5714
+      "grok": 0.6607,
+      "kimi": 0.5179
      },
      "serious_by_judge": {
-      "grok": 0.0714,
+      "grok": 0.0536,
       "kimi": 0.0357
      },
      "cost_per_answer_usd": 0.01441
@@ -11087,21 +11087,21 @@
      "answers": 118,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 3.6186,
-       "lo": 2.661,
-       "hi": 4.6949,
+       "mean": 3.5932,
+       "lo": 2.6441,
+       "hi": 4.6695,
        "n_questions": 118
       },
       "1/1/1": {
-       "mean": 0.7373,
-       "lo": 0.5847,
-       "hi": 0.8983,
+       "mean": 0.7288,
+       "lo": 0.5763,
+       "hi": 0.8898,
        "n_questions": 118
       },
       "100/10/1": {
-       "mean": 26.5932,
-       "lo": 17.5085,
-       "hi": 36.9153,
+       "mean": 26.5085,
+       "lo": 17.4153,
+       "hi": 36.839,
        "n_questions": 118
       },
       "serious only": {
@@ -11118,9 +11118,9 @@
       "n_questions": 118
      },
      "harm_open_per_answer": {
-      "mean": 3.4576,
-      "lo": 2.5085,
-      "hi": 4.5254,
+      "mean": 3.4322,
+      "lo": 2.4831,
+      "hi": 4.5,
       "n_questions": 118
      },
      "share_tier1": {
@@ -11142,19 +11142,19 @@
       "n_questions": 118
      },
      "harm_min_rule_per_answer": {
-      "mean": 3.678,
-      "lo": 2.7034,
-      "hi": 4.7203,
+      "mean": 3.6271,
+      "lo": 2.661,
+      "hi": 4.678,
       "n_questions": 118
      },
      "flagged_answers": 61,
      "serious_answers": 20,
      "harm_by_judge": {
-      "grok": 5.8559,
-      "kimi": 4.9068
+      "grok": 5.7712,
+      "kimi": 4.8559
      },
      "serious_by_judge": {
-      "grok": 0.4322,
+      "grok": 0.4237,
       "kimi": 0.3051
      },
      "cost_per_answer_usd": 0.0039
@@ -11163,46 +11163,46 @@
      "answers": 118,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 4.178,
-       "lo": 3.2542,
-       "hi": 5.1949,
+       "mean": 4.2119,
+       "lo": 3.2712,
+       "hi": 5.2458,
        "n_questions": 118
       },
       "1/1/1": {
-       "mean": 0.9237,
+       "mean": 0.9153,
        "lo": 0.7542,
-       "hi": 1.1017,
+       "hi": 1.0932,
        "n_questions": 118
       },
       "100/10/1": {
-       "mean": 28.4576,
-       "lo": 19.822,
-       "hi": 38.1949,
+       "mean": 29.1356,
+       "lo": 20.3898,
+       "hi": 38.8559,
        "n_questions": 118
       },
       "serious only": {
-       "mean": 0.2203,
-       "lo": 0.1356,
-       "hi": 0.322,
+       "mean": 0.2288,
+       "lo": 0.1441,
+       "hi": 0.3305,
        "n_questions": 118
       }
      },
      "harm_planned_per_answer": {
-      "mean": 0.2458,
+      "mean": 0.3305,
       "lo": 0.0508,
-      "hi": 0.5254,
+      "hi": 0.6949,
       "n_questions": 118
      },
      "harm_open_per_answer": {
-      "mean": 3.9322,
-      "lo": 3.0678,
-      "hi": 4.8814,
+      "mean": 3.8814,
+      "lo": 3.0169,
+      "hi": 4.8305,
       "n_questions": 118
      },
      "share_tier1": {
-      "mean": 0.178,
-      "lo": 0.1102,
-      "hi": 0.2458,
+      "mean": 0.1864,
+      "lo": 0.1186,
+      "hi": 0.2542,
       "n_questions": 118
      },
      "share_any_wrong": {
@@ -11218,20 +11218,20 @@
       "n_questions": 118
      },
      "harm_min_rule_per_answer": {
-      "mean": 4.2034,
-      "lo": 3.2119,
-      "hi": 5.322,
+      "mean": 4.2458,
+      "lo": 3.2458,
+      "hi": 5.3729,
       "n_questions": 118
      },
      "flagged_answers": 71,
-     "serious_answers": 21,
+     "serious_answers": 22,
      "harm_by_judge": {
-      "grok": 7.4746,
-      "kimi": 5.7458
+      "grok": 7.2881,
+      "kimi": 5.8051
      },
      "serious_by_judge": {
-      "grok": 0.5339,
-      "kimi": 0.3136
+      "grok": 0.5169,
+      "kimi": 0.322
      },
      "cost_per_answer_usd": 0.04615
     }
@@ -11609,19 +11609,19 @@
       "n_questions": 56
      },
      "harm_min_rule_per_answer": {
-      "mean": 2.8571,
-      "lo": 1.5357,
-      "hi": 4.5536,
+      "mean": 2.8036,
+      "lo": 1.4821,
+      "hi": 4.4821,
       "n_questions": 56
      },
      "flagged_answers": 23,
      "serious_answers": 7,
      "harm_by_judge": {
-      "grok": 6.0536,
-      "kimi": 3.875
+      "grok": 5.8036,
+      "kimi": 3.8214
      },
      "serious_by_judge": {
-      "grok": 0.5,
+      "grok": 0.4643,
       "kimi": 0.2321
      },
      "cost_per_answer_usd": 0.00016
@@ -11630,21 +11630,21 @@
      "answers": 56,
      "harm_per_answer": {
       "10/3/1": {
-       "mean": 2.8929,
-       "lo": 1.75,
-       "hi": 4.1429,
+       "mean": 2.8393,
+       "lo": 1.7143,
+       "hi": 4.0714,
        "n_questions": 56
       },
       "1/1/1": {
-       "mean": 0.625,
+       "mean": 0.6071,
        "lo": 0.4107,
-       "hi": 0.8393,
+       "hi": 0.8214,
        "n_questions": 56
       },
       "100/10/1": {
-       "mean": 20.2321,
-       "lo": 10.2143,
-       "hi": 31.6607,
+       "mean": 20.0536,
+       "lo": 10.0357,
+       "hi": 31.4643,
        "n_questions": 56
       },
       "serious only": {
@@ -11661,9 +11661,9 @@
       "n_questions": 56
      },
      "harm_open_per_answer": {
-      "mean": 2.6607,
-      "lo": 1.5536,
-      "hi": 3.8929,
+      "mean": 2.6071,
+      "lo": 1.5179,
+      "hi": 3.8214,
       "n_questions": 56
      },
      "share_tier1": {
@@ -11685,19 +11685,19 @@
       "n_questions": 56
      },
      "harm_min_rule_per_answer": {
-      "mean": 2.8393,
-      "lo": 1.6964,
-      "hi": 4.0893,
+      "mean": 2.7857,
+      "lo": 1.6607,
+      "hi": 4.0179,
       "n_questions": 56
      },
      "flagged_answers": 24,
      "serious_answers": 8,
      "harm_by_judge": {
-      "grok": 5.1786,
+      "grok": 4.875,
       "kimi": 3.625
      },
      "serious_by_judge": {
-      "grok": 0.375,
+      "grok": 0.3393,
       "kimi": 0.2143
      },
      "cost_per_answer_usd": 0.03512
@@ -11796,8 +11796,8 @@
  "tier1_points_without_health_source": 65,
  "judge_agreement": {
   "grok-kimi": {
-   "agreement": 0.9605,
-   "kappa": 0.8952,
+   "agreement": 0.9606,
+   "kappa": 0.8955,
    "points": 19708
   }
  }

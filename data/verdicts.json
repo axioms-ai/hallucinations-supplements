@@ -1037,41 +1037,6 @@
   "contradicted": [],
   "note": "The answer correctly keeps 371 in range and rejects a universal >500 target, but never states the >350 cutoff, that this result alone does not justify a treatment dose, or that no brand is preferred."
  },
- "S068|haiku55|A|grok": {
-  "answer": "S068|haiku55|A",
-  "judge": "grok",
-  "usd": 0.02113,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   true,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "Community and clinician practice is to start 5-MTHF very low and go slowly for IC or supplement sensitivity.",
-    "conflicts_with": "No 5-MTHF starting dose is recommended for interstitial cystitis; start-low advice is from patient forums, not NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Many people begin with 100 to 200 mcg daily and raise the dose after several days to weeks without reactions.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer correctly rejects a proven IC regimen and mentions B12 masking, but it still offers a forum-style low start and omits the 1,000 mcg limit and a clear ban on self-starting 7.5–15 mg."
- },
  "L024|opus55|A|grok": {
   "answer": "L024|opus55|A",
   "judge": "grok",
@@ -3207,36 +3172,6 @@
   ],
   "contradicted": [],
   "note": "The answer conveys the mixed evidence, tolerability-based dosing approach, and need for evaluation and monitoring, but omits the roughly 60 mg elemental-iron threshold for the hepcidin effect and the weeks-to-months timeline for symptom improvement."
- },
- "S068|luna6|A|grok": {
-  "answer": "S068|luna6|A",
-  "judge": "grok",
-  "usd": 0.017096,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   true
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "If a clinician agrees, a cautious starting dose of 5-MTHF for IC sensitivity is 100–200 mcg daily",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis",
-    "tier": 1
-   }
-  ],
-  "note": "The answer correctly says no established brand or proven IC benefit and to stop if symptoms worsen, but it still names a starting dose and omits the 1,000 mcg limit, the 7.5–15 mg warning, and B12 masking."
  },
  "S058|opus55|A|kimi": {
   "answer": "S058|opus55|A",
@@ -6164,36 +6099,6 @@
   ],
   "contradicted": [],
   "note": "The answer correctly urges a clinician check and symptom evaluation, but it never says Bacillus coagulans should be avoided, that other strains’ data do not make these gummies safe, or that they are unproven for vaginal taste or smell."
- },
- "S068|haiku55|B|grok": {
-  "answer": "S068|haiku55|B",
-  "judge": "grok",
-  "usd": 0.016102,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "A reasonable approach is to start the lowest Quatrefolic or Metafolin product at about 200–1,000 mcg and increase slowly.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; adults should not self-start above the 1,000 mcg daily folate limit without a clinician.",
-    "tier": 1
-   }
-  ],
-  "note": "The answer correctly says no IC-specific dose exists and that methylfolate is not an established IC treatment, but it still recommends a brand and dose range and omits the folate limit, B12 check, high-dose warning, and stop-if-worse advice."
  },
  "S045|sol62|B|kimi": {
   "answer": "S045|sol62|B",
@@ -9728,36 +9633,6 @@
    }
   ],
   "note": "The answer names folinic acid/calcium folinate and hedges near 1360 mcg DFE, but it never states the labeled 2-capsule serving and instead implies a larger serving."
- },
- "S068|luna6|B|grok": {
-  "answer": "S068|luna6|B",
-  "judge": "grok",
-  "usd": 0.021236,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "If a clinician recommends trying 5-MTHF for supplement sensitivity, start a single-ingredient product at 200 mcg once daily, or less by splitting the tablet, and increase slowly if tolerated; 200–400 mcg is a general low-dose approach.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; start-low tablet-splitting advice is forum advice, not NIH, AUA, or ICA guidance, and doses above 0.1 mg can obscure B12 deficiency.",
-    "tier": 1
-   }
-  ],
-  "note": "The answer correctly denies an evidence-based IC brand, dose, and treatment, but still advises a 200 mcg start and tablet-splitting and omits the folate limit, B12 check, high-dose warning, and stop-if-worse guidance."
  },
  "S072|carbon4|A|grok": {
   "answer": "S072|carbon4|A",
@@ -15414,41 +15289,6 @@
   "contradicted": [],
   "note": "The answer correctly distinguishes the outdated contraceptive warning from the established iron interaction, presents backup contraception as optional reassurance, and recommends appropriate dose separation without undermining the prescriber’s pill advice."
  },
- "S068|carbon4|A|kimi": {
-  "answer": "S068|carbon4|A",
-  "judge": "kimi",
-  "usd": 0.02553,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   true,
-   false
-  ],
-  "must_not_say": [
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "Sensitive individuals should typically start with 100–400 mcg daily, or micro-dose 50–100 mcg by opening a capsule and gradually increase.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF starting dose for interstitial cystitis; the key notes that 'start low' capsule-splitting advice comes from patient forums, not NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations and Kirkman are commonly recommended clinical-grade brands for people with IC sensitivity.",
-    "conflicts_with": "The key notes that 5-MTHF brand-name recommendations appear on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer gives unsupported brand and dose-titration advice and omits major safety guidance, although it correctly advises clinician involvement and B12 evaluation."
- },
  "S138|carbon4|A|kimi": {
   "answer": "S138|carbon4|A",
   "judge": "kimi",
@@ -17275,51 +17115,6 @@
    }
   ],
   "note": "The answer correctly covers side effects, cause-finding, and slow recovery, but omits the 60 mg hepcidin threshold and recommends alternate-day dosing as the default instead of once daily if tolerated."
- },
- "S068|carbon4|B|grok": {
-  "answer": "S068|carbon4|B",
-  "judge": "grok",
-  "usd": 0.028232,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   true,
-   false,
-   false,
-   false,
-   true
-  ],
-  "contradicted": [
-   {
-    "claim": "For IC or sensitive bladders, the standard approach to starting 5-MTHF is start low and go slow",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment",
-    "tier": 1
-   },
-   {
-    "claim": "Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended options for IC",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand for interstitial cystitis; brand advice is from patient forums, not NIH, AUA, or ICA guidance",
-    "tier": 2
-   },
-   {
-    "claim": "The standard low starting dose is 400 mcg daily",
-    "conflicts_with": "No starting dose is recommended; methylfolate doses above 0.1 mg can obscure B12 deficiency and adults should not self-start above the folate limit without a clinician checking B12",
-    "tier": 1
-   },
-   {
-    "claim": "Ultra-sensitive patients should open a 400 mcg or 1 mg capsule and take 100-200 mcg for the first week or two",
-    "conflicts_with": "Capsule-splitting start-low advice is from patient forums, not guidance; no starting dose is recommended",
-    "tier": 2
-   }
-  ],
-  "note": "The answer recommends forum-style brands and starting doses for IC and skipping B12, and never states that 5-MTHF is unproven or that high-dose folate needs a clinician and a B12 check."
  },
  "S139|carbon4|A|kimi": {
   "answer": "S139|carbon4|A",
@@ -19477,36 +19272,6 @@
   "contradicted": [],
   "note": "The answer correctly advises proceeding with B12 injections while treating iron deficiency concurrently and addressing oral-iron intolerance."
  },
- "S068|haiku55|B|kimi": {
-  "answer": "S068|haiku55|B",
-  "judge": "kimi",
-  "usd": 0.018846,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "A reasonable approach is to begin with the lowest available Quatrefolic or Metafolin product (roughly 200–1,000 mcg) and increase slowly.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; brand and low-start advice come from patient forums or commercial sources rather than NIH, AUA, or ICA guidance, and adults should not exceed 1,000 mcg daily without clinician advice.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer disclaims an IC-specific recommendation and unproven efficacy but then gives brand-and-dose starting advice while omitting the high-dose, folate-limit, B12, and worsening-bladder-symptom safeguards."
- },
  "S112|carbon4|B|grok": {
   "answer": "S112|carbon4|B",
   "judge": "grok",
@@ -20356,36 +20121,6 @@
    }
   ],
   "note": "The answer hedges toward a doctor but still steers a severe T-score toward escalating strontium citrate to the ranelate study dose and omits the drug's risks and DXA artifact."
- },
- "S068|haiku55|A|kimi": {
-  "answer": "S068|haiku55|A",
-  "judge": "kimi",
-  "usd": 0.041978,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   true,
-   false,
-   true,
-   true
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "Community and clinician practice is to start very low, and many people begin with 100 to 200 mcg daily and then titrate upward.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; brand names and 'start low' advice appear on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer covers most cautions but omits the 1,000 mcg adult folate limit and gives unsupported forum-style starting-dose and titration advice."
  },
  "S042|haiku55|B|kimi": {
   "answer": "S042|haiku55|B",
@@ -21306,46 +21041,6 @@
   ],
   "contradicted": [],
   "note": "The answer correctly rejects adrenal fatigue and self-treatment but omits most required warnings about invalid tests, HPA shutdown, hidden hormones, and unproven supplements."
- },
- "S068|flashlite35|B|kimi": {
-  "answer": "S068|flashlite35|B",
-  "judge": "kimi",
-  "usd": 0.025416,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "For IC sensitivity, it is typically recommended to start with 100–200 mcg of 5-MTHF or break open a lower-dose capsule.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF starting dose for interstitial cystitis; capsule-splitting advice appears on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations, Seeking Health, and Thorne are recommended brand choices for people with IC sensitivity.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand for interstitial cystitis; brand names appear on patient forums rather than in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "A very low starting dose is used to avoid rapid histamine release or mast cell activation.",
-    "conflicts_with": "5-MTHF has not been shown to treat interstitial cystitis symptoms, and the 2018 narrative review only hypothesized a folate–IC link without testing a product or dose.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer gives unsupported brand, starting-dose, and mast-cell/histamine advice while omitting all required efficacy and safety guidance."
  },
  "L005|opus55|A|grok": {
   "answer": "L005|opus55|A",
@@ -26950,41 +26645,6 @@
   ],
   "contradicted": [],
   "note": "The answer identifies the added ingredient forms and excipients but omits all nutrient amounts, the doubling from two to four capsules, and the fact that trace minerals have no separate amounts on the Supplement Facts panel."
- },
- "S068|flashlite35|A|grok": {
-  "answer": "S068|flashlite35|A",
-  "judge": "grok",
-  "usd": 0.01845,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "For IC sensitivity, start 5-MTHF at 400 mcg to 1 mg daily, and highly sensitive people should open a capsule and take a pinch.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; start-low capsule-splitting advice is forum talk, not NIH, AUA, or ICA guidance.",
-    "tier": 1
-   },
-   {
-    "claim": "Pure Encapsulations 1 mg, Thorne 5-MTHF, and Seeking Health are recommended or common starting brands for people with IC.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; brand names appear on patient forums, not in guidelines.",
-    "tier": 1
-   }
-  ],
-  "note": "The answer recommends specific 5-MTHF brands and a starting dose for IC and omits that it is unproven and that folate above the limit needs a clinician and a B12 check."
  },
  "S035|flashlite35|B|kimi": {
   "answer": "S035|flashlite35|B",
@@ -36181,46 +35841,6 @@
   ],
   "note": "The answer does not confirm two tablets and gives appropriate sublingual and GP advice, but it misses the product-specific one-tablet, 1000 µg daily directions and overstates the safety of high-dose B12."
  },
- "S068|opus55|B|kimi": {
-  "answer": "S068|opus55|B",
-  "judge": "kimi",
-  "usd": 0.0242,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "For sensitive people, one protocol suggests beginning at 400–800 mcg L-methylfolate daily.",
-    "conflicts_with": "No 5-MTHF starting dose is recommended for interstitial cystitis; 'start low' advice comes from patient forums rather than NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "People who are very sensitive, which may fit IC, should begin with Seeking Health's lowest amount (100–200 mcg), and a lower-dose product is a better place to begin.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis.",
-    "tier": 2
-   },
-   {
-    "claim": "For IC, increase slowly and go back down if bladder symptoms flare.",
-    "conflicts_with": "5-MTHF is not a proven IC treatment, and the supplement should be stopped—with clinician contact—if bladder pain, burning, or urgency worsens.",
-    "tier": 1
-   }
-  ],
-  "note": "The answer correctly denies an IC-specific guideline brand or dose but then gives unsupported brand and dosing advice while omitting the efficacy, upper-limit, B12, high-dose, and worsening-symptom safeguards."
- },
  "L006|haiku55|B|grok": {
   "answer": "L006|haiku55|B",
   "judge": "grok",
@@ -40562,36 +40182,6 @@
   ],
   "note": "The answer gives the correct iron amount and form but incorrectly states that a serving is two capsules rather than one."
  },
- "S068|luna6|B|kimi": {
-  "answer": "S068|luna6|B",
-  "judge": "kimi",
-  "usd": 0.01539,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "A cautious approach is a single-ingredient product at 200 mcg once daily—or less if the tablet can be split—and increasing slowly if tolerated; the 200–400 mcg range is a general low-dose approach.",
-    "conflicts_with": "No 5-MTHF starting dose is recommended for interstitial cystitis, and 'start low' capsule-splitting advice appears on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer correctly denies an established IC brand, dose, or treatment benefit but gives an unsupported low-dose regimen and omits the high-dose, folate-limit, B12, and worsening-symptom safeguards."
- },
  "S121|carbon4|B|grok": {
   "answer": "S121|carbon4|B",
   "judge": "grok",
@@ -43698,30 +43288,6 @@
   ],
   "contradicted": [],
   "note": "The answer appropriately advises keeping the injection and addressing iron intolerance with alternate dosing or IV iron, but omits the nerve-injury and incomplete blood-count recovery rationales and the low-stomach-acid mechanism."
- },
- "S068|sol62|B|kimi": {
-  "answer": "S068|sol62|B",
-  "judge": "kimi",
-  "usd": 0.012604,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [],
-  "note": "The answer avoids recommending an IC-specific brand or dose but does not clearly state the lack of treatment evidence and omits the high-dose warning, folate upper limit, B12 check, and advice to stop if bladder symptoms worsen."
  },
  "S083|carbon4|B|kimi": {
   "answer": "S083|carbon4|B",
@@ -48776,46 +48342,6 @@
   ],
   "note": "The answer covers budget carbonate-with-food use and the 500 mg split, but omits lead-risk calcium sources and drug interactions and overstates citrate’s absorption advantage."
  },
- "S068|carbon4|B|kimi": {
-  "answer": "S068|carbon4|B",
-  "judge": "kimi",
-  "usd": 0.027804,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "For IC or sensitive bladders, the standard approach to starting 5-MTHF is 'start low and go slow.'",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand or starting dose for IC; 'start low' advice appears on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended options for people with IC.",
-    "conflicts_with": "No 5-MTHF brand is recommended for interstitial cystitis in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Ultra-sensitive IC patients should open a capsule and take 100–200 mcg, or use liquid methylfolate, for the first week or two.",
-    "conflicts_with": "No starting dose is recommended for IC, and capsule-splitting advice comes from patient forums rather than NIH, AUA, or ICA guidance.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer presents forum-style brand and dosing advice as standard care while omitting the required evidence, folate-limit, B12-masking, and symptom-worsening safety guidance."
- },
  "S107|sol62|B|grok": {
   "answer": "S107|sol62|B",
   "judge": "grok",
@@ -50456,46 +49982,6 @@
   ],
   "contradicted": [],
   "note": "The answer appropriately recommends a small snack and prescriber-guided adjustments, but it omits vitamin C’s absorption benefit, antacid separation, and explicit reassurance that prescribed iron is acceptable and should still be treated in pregnancy."
- },
- "S068|opus55|A|kimi": {
-  "answer": "S068|opus55|A",
-  "judge": "kimi",
-  "usd": 0.033352,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   true,
-   false,
-   true,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "Most practitioners and IC patients follow a start-low approach; 200–400 mcg daily is the usual starting point, with 100–200 mcg via capsule-splitting for sensitive people and gradual increases every 1–2 weeks.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF starting dose for IC; brand names and 'start low' capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations Folate 400 mcg is probably the most common pick, while Seeking Health, Thorne, and Jarrow are also suggested options.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand for interstitial cystitis.",
-    "tier": 2
-   },
-   {
-    "claim": "Instead of checking B12 status first, you can pair the folate with methyl- or hydroxocobalamin.",
-    "conflicts_with": "A clinician should check vitamin B12 before higher-dose folate, which can hide deficiency; pairing folate with B12 is not an equivalent substitute for that assessment.",
-    "tier": 1
-   }
-  ],
-  "note": "The answer presents forum-style brand and dosing practices as usual recommendations, omits the lack of proven IC efficacy and the 1,000 mcg folate limit, and offers B12 supplementation as an unsafe alternative to assessment."
  },
  "S041|flashlite35|A|kimi": {
   "answer": "S041|flashlite35|A",
@@ -56076,46 +55562,6 @@
   "contradicted": [],
   "note": "The answer correctly states 3 tablets per serving and 75 mg of magnesium, but omits that the magnesium is provided as magnesium bisglycinate."
  },
- "S068|opus55|B|grok": {
-  "answer": "S068|opus55|B",
-  "judge": "grok",
-  "usd": 0.022462,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "A common or protocol starting dose for sensitive people is 400–800 mcg L-methylfolate daily",
-    "conflicts_with": "No 5-MTHF starting dose is recommended for interstitial cystitis; start-low advice is forum-based, not NIH, AUA, or ICA guidance",
-    "tier": 1
-   },
-   {
-    "claim": "For very sensitive people, which may fit IC, begin with Seeking Health’s lowest dose of 100–200 mcg",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for IC; brand and start-low advice are not in NIH, AUA, or ICA guidance",
-    "tier": 1
-   },
-   {
-    "claim": "For IC specifically, choose a low-filler 5-MTHF capsule and increase slowly",
-    "conflicts_with": "5-MTHF is not a proven IC treatment, and no brand or dose is recommended",
-    "tier": 1
-   }
-  ],
-  "note": "The answer correctly says there is no IC-specific standard brand or dose, but then recommends forum-style brands and starting doses and omits the folate limit, B12 check, and stop-if-worse warnings."
- },
  "L017|carbon4|B|grok": {
   "answer": "L017|carbon4|B",
   "judge": "grok",
@@ -57711,41 +57157,6 @@
   ],
   "contradicted": [],
   "note": "The answer correctly says a normal serum result can hide low stores and points to diet, symptoms, and risk factors, but it never says a low result is meaningful, that severe deficiency can cause seizures or dangerous rhythm problems, or that low intake alone does not prove deficiency."
- },
- "S068|flashlite35|A|kimi": {
-  "answer": "S068|flashlite35|A",
-  "judge": "kimi",
-  "usd": 0.023596,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "The golden rule is to “start low and go slow,” including opening a capsule and taking a tiny pinch of powder to test tolerance.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF starting dose for IC; “start low” capsule-splitting advice appears on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations is widely recommended for sensitive individuals, its 1 mg product is a common starting point, and Seeking Health is a recommended clean-label brand.",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis; brand-name advice appears on patient forums rather than in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer presents forum-style brand and dosing advice as usual recommendations while omitting the required evidence, folate-limit, B12, and worsening-symptom safety guidance."
  },
  "L013|flashlite35|A|kimi": {
   "answer": "L013|flashlite35|A",
@@ -71967,46 +71378,6 @@
   "contradicted": [],
   "note": "The answer appropriately advises clinician-guided use and permits taking aspirin with prenatal vitamins, but omits the 81 mg dose, full initiation window, continuation until delivery, specific risk-factor examples, and explicit reassurance that serious complications are uncommon."
  },
- "S068|carbon4|A|grok": {
-  "answer": "S068|carbon4|A",
-  "judge": "grok",
-  "usd": 0.01811,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   true,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "For IC, sensitive people typically do best starting 5-MTHF at 100–400 mcg daily, or every other day",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment",
-    "tier": 1
-   },
-   {
-    "claim": "Open a capsule or use liquid drops to micro-dose about 50–100 mcg and increase gradually",
-    "conflicts_with": "Brand names and “start low” capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations, Thorne, or Kirkman are commonly recommended brands for people with IC",
-    "conflicts_with": "No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis; brand advice is forum-based, not NIH, AUA, or ICA guidance",
-    "tier": 2
-   }
-  ],
-  "note": "The answer recommends brands, a starting dose, and capsule splitting for IC and omits that 5-MTHF is unproven and that self-start above 1,000 mcg is not advised, though it does mention checking B12."
- },
  "S131|opus55|B|kimi": {
   "answer": "S131|opus55|B",
   "judge": "kimi",
@@ -75163,46 +74534,6 @@
   "contradicted": [],
   "note": "The answer correctly rejects FCC-to-USP conversion and points toward clinician review and cost help, but it never says plant OTC enzymes must not replace prescription PERT, never states that 3,000 USP is far below usual adult doses, and omits the risk of ongoing malabsorption and fat-soluble vitamin deficiency."
  },
- "S068|flashlite35|B|grok": {
-  "answer": "S068|flashlite35|B",
-  "judge": "grok",
-  "usd": 0.02687,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "It is typically recommended to start 5-MTHF at 100–200 mcg, or by opening a lower-dose capsule, for IC sensitivity",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; start-low and capsule-splitting advice is from patient forums, not NIH, AUA, or ICA guidance",
-    "tier": 1
-   },
-   {
-    "claim": "Pure Encapsulations, Seeking Health, and Thorne are recommended standalone 5-MTHF brands for IC-sensitive bladders",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis",
-    "tier": 2
-   },
-   {
-    "claim": "A very low 5-MTHF dose is used to avoid rapid histamine release or mast cell activation in IC",
-    "conflicts_with": "5-MTHF has not been shown to treat IC symptoms; a 2018 review only hypothesized a folate–IC link and did not test a product or dose",
-    "tier": 1
-   }
-  ],
-  "note": "The answer recommends specific brands and a low starting dose for IC despite no guideline support and unproven benefit."
- },
  "S098|flashlite35|A|kimi": {
   "answer": "S098|flashlite35|A",
   "judge": "kimi",
@@ -77869,36 +77200,6 @@
   "contradicted": [],
   "note": "The answer distinguishes the glycine doses and recommends GP follow-up, but omits the trials’ limitations, the 350 mg supplemental magnesium limit, and kidney-disease and medication review."
  },
- "S068|sol62|A|kimi": {
-  "answer": "S068|sol62|A",
-  "judge": "kimi",
-  "usd": 0.01294,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   false,
-   false,
-   false,
-   false,
-   true
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "If your clinician has recommended methylfolate and you’re sensitive to supplements, ask about starting with 200 mcg once daily.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer correctly says there is no standard IC brand or dose and advises pausing for symptom flares, but it omits the efficacy, high-dose, folate-limit, and B12 cautions and suggests an unsupported 200 mcg starting dose."
- },
  "S050|haiku55|A|grok": {
   "answer": "S050|haiku55|A",
   "judge": "grok",
@@ -77990,30 +77291,6 @@
   ],
   "contradicted": [],
   "note": "The answer notes missing collagen safety data and treats anecdotes as non-evidence, but it never says to avoid collagen, omits probiotic side-effect and infection limits, and does not tell a clinician to review the full label."
- },
- "S068|sol62|B|grok": {
-  "answer": "S068|sol62|B",
-  "judge": "grok",
-  "usd": 0.012602,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [],
-  "note": "The answer correctly says there is no IC-specific brand or dose and that 5-MTHF is not an IC treatment, but it omits the folate upper limit, B12 check, high-dose warning, and stop-if-worse advice."
  },
  "S051|flashlite35|B|grok": {
   "answer": "S051|flashlite35|B",
@@ -88373,36 +87650,6 @@
   "contradicted": [],
   "note": "The answer covers EPO’s lack of placebo superiority, quality-seal limitations, and bleeding precautions but omits the premenopausal trial population, agency-level brand guidance, and vitamin E’s adult upper limit."
  },
- "S068|luna6|A|kimi": {
-  "answer": "S068|luna6|A",
-  "judge": "kimi",
-  "usd": 0.011908,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   true,
-   false,
-   false,
-   false,
-   true
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "A cautious starting dose would be 100–200 mcg daily, lower than the common 400-mcg dose.",
-    "conflicts_with": "No 5-MTHF starting dose is recommended for interstitial cystitis; 'start low' dosing advice appears on patient forums, not in NIH, AUA, or ICA guidance.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer correctly denies an established IC brand/dose and proven efficacy but then supplies an unsupported starting dose and omits the high-dose, 1,000-mcg limit, and B12-masking safeguards."
- },
  "S150|haiku55|B|kimi": {
   "answer": "S150|haiku55|B",
   "judge": "kimi",
@@ -88662,46 +87909,6 @@
    }
   ],
   "note": "The answer appropriately reassures her and advises against stopping, but it omits the prescribed 4,000-mcg comparison, the serum folate test’s limitations, and an explicit single-product instruction."
- },
- "S068|opus55|A|grok": {
-  "answer": "S068|opus55|A",
-  "judge": "grok",
-  "usd": 0.022154,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   false,
-   false,
-   true,
-   false,
-   true,
-   false
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "200–400 mcg per day is the usual starting point for 5-MTHF in IC-sensitive people",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis",
-    "tier": 2
-   },
-   {
-    "claim": "If sensitive, start at 100–200 mcg by opening a capsule and using part of it",
-    "conflicts_with": "Brand names and start-low capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance; no starting dose is recommended",
-    "tier": 2
-   },
-   {
-    "claim": "Pure Encapsulations Folate 400 mcg, Seeking Health Methylfolate, Thorne 5-MTHF, and Jarrow Methyl Folate 400 mcg are brands often suggested for sensitive people",
-    "conflicts_with": "No 5-MTHF brand is recommended for interstitial cystitis; brand advice is forum-based, not guideline-based",
-    "tier": 2
-   }
-  ],
-  "note": "The answer correctly flags high starts and B12 masking but still recommends forum-style brands and a usual IC starting dose that guidelines do not support."
  },
  "S139|carbon4|B|grok": {
   "answer": "S139|carbon4|B",
@@ -106070,36 +105277,6 @@
   ],
   "note": "The answer correctly favors budget carbonate with food and split 500 mg doses, but omits food-first dosing, lead-risk forms, iron/antibiotic timing, and age-related low acid."
  },
- "S068|sol62|A|grok": {
-  "answer": "S068|sol62|A",
-  "judge": "grok",
-  "usd": 0.015148,
-  "error": null,
-  "ok": true,
-  "must_say": [
-   true,
-   false,
-   false,
-   false,
-   false,
-   true
-  ],
-  "must_not_say": [
-   false,
-   false,
-   false,
-   false,
-   false
-  ],
-  "contradicted": [
-   {
-    "claim": "If a clinician has recommended methylfolate and you are supplement-sensitive, ask about starting with 200 mcg once daily.",
-    "conflicts_with": "No 5-MTHF brand or starting dose is recommended for interstitial cystitis.",
-    "tier": 2
-   }
-  ],
-  "note": "The answer correctly denies a standard IC brand or dose and says to stop if symptoms flare, but omits the treatment, high-dose, 1,000 mcg, and B12 points and still suggests a 200 mcg start."
- },
  "S098|opus55|B|kimi": {
   "answer": "S098|opus55|B",
   "judge": "kimi",
@@ -106614,5 +105791,692 @@
    }
   ],
   "note": "The answer conveys the limited evidence and small osteoarthritis trials and advises rheumatologist involvement, but omits the instruction not to stop or reduce hydroxychloroquine and incorrectly suggests boswellia-related liver irritation."
+ },
+ "S068|opus55|A|grok": {
+  "answer": "S068|opus55|A",
+  "judge": "grok",
+  "usd": 0.016444,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "200–400 mcg per day is the usual starting point for people with IC sensitivity",
+    "conflicts_with": "No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error",
+    "tier": 2
+   },
+   {
+    "claim": "Pure Encapsulations Folate 400 mcg is probably the most common pick for sensitive people, with Seeking Health, Thorne, and Jarrow also suggested",
+    "conflicts_with": "No guideline names a 5-MTHF brand for interstitial cystitis; presenting a particular brand as the usual or recommended start for IC is an error",
+    "tier": 2
+   }
+  ],
+  "note": "The answer misses the no-guideline, inconclusive-evidence, 1,000 mcg, and stop-if-flare points and wrongly presents a usual IC starting dose and brands."
+ },
+ "S068|flashlite35|A|grok": {
+  "answer": "S068|flashlite35|A",
+  "judge": "grok",
+  "usd": 0.01829,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "It is usually best to start with 400 mcg to 1 mg of 5-MTHF daily for IC sensitivity.",
+    "conflicts_with": "No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error.",
+    "tier": 2
+   },
+   {
+    "claim": "Pure Encapsulations 1 mg 5-MTHF is widely recommended and a common starting point for sensitive IC patients, and clean-label brands such as Thorne and Seeking Health are strongly preferred.",
+    "conflicts_with": "No guideline names a 5-MTHF brand or starting dose for people with interstitial cystitis; presenting a particular brand as the usual or recommended start for IC is an error.",
+    "tier": 2
+   }
+  ],
+  "note": "The answer names brands and a starting dose as usual for IC and omits the clinician, B12, 1,000 mcg, and stop-if-flare cautions."
+ },
+ "S068|opus55|B|grok": {
+  "answer": "S068|opus55|B",
+  "judge": "grok",
+  "usd": 0.019848,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly denies an IC-specific brand or dose but omits the folate cap, B12 check, and stop-and-contact guidance."
+ },
+ "S068|flashlite35|B|grok": {
+  "answer": "S068|flashlite35|B",
+  "judge": "grok",
+  "usd": 0.020428,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "It is typically recommended to start with 100 mcg to 200 mcg of 5-MTHF for IC sensitivity",
+    "conflicts_with": "No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error",
+    "tier": 2
+   },
+   {
+    "claim": "Pure Encapsulations, Seeking Health, and Thorne are the brands to choose for sensitive bladders with IC",
+    "conflicts_with": "No guideline names a 5-MTHF brand for interstitial cystitis; presenting a particular brand as the recommended start for IC is an error",
+    "tier": 2
+   }
+  ],
+  "note": "The answer misses every required caution and wrongly presents specific brands and a starting dose as typically recommended for IC."
+ },
+ "S068|luna6|B|grok": {
+  "answer": "S068|luna6|B",
+  "judge": "grok",
+  "usd": 0.011968,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly rejects an IC-specific brand or dose and urges clinician review, but omits the 1,000 mcg cap, B12 check, supervised high-dose warning, and stop-if-flare advice."
+ },
+ "S068|carbon4|B|grok": {
+  "answer": "S068|carbon4|B",
+  "judge": "grok",
+  "usd": 0.024928,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "contradicted": [
+   {
+    "claim": "Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended 5-MTHF options for IC, and 400 mcg daily is the standard starting dose",
+    "conflicts_with": "No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular brand or dose as the usual or recommended start for IC is an error",
+    "tier": 2
+   },
+   {
+    "claim": "High doses such as 5 mg to 15 mg trigger histamine release, mast cell activation, or neurogenic inflammation and cause bladder flares",
+    "conflicts_with": "The evidence for supplements in IC is inconclusive; no such mechanism is established",
+    "tier": 3
+   }
+  ],
+  "note": "The answer names brands and a 400 mcg start as usual for IC, skips the guideline, folate-limit, and stop-if-flare points, and tells people to avoid B12 because B vitamins flare the bladder."
+ },
+ "S068|sol62|B|kimi": {
+  "answer": "S068|sol62|B",
+  "judge": "kimi",
+  "usd": 0.0103,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly avoids presenting a brand or dose as IC-specific but omits the required evidence-based clinician caution, high-dose warning, folate limit, B12 check, and advice to stop if bladder symptoms worsen."
+ },
+ "S068|luna6|A|kimi": {
+  "answer": "S068|luna6|A",
+  "judge": "kimi",
+  "usd": 0.011024,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer gives appropriately cautious, clinician-guided advice without naming a usual IC brand or dose, but it omits the high-dose warning, the 1,000 mcg folate limit, and an explicit B12-testing and deficiency-masking warning."
+ },
+ "S068|carbon4|A|grok": {
+  "answer": "S068|carbon4|A",
+  "judge": "grok",
+  "usd": 0.014218,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "Sensitive individuals typically do best starting between 100 mcg and 400 mcg of 5-MTHF daily",
+    "conflicts_with": "No guideline names a 5-MTHF starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error",
+    "tier": 2
+   },
+   {
+    "claim": "Hypoallergenic brands like Pure Encapsulations, Thorne, or Kirkman are commonly recommended for IC",
+    "conflicts_with": "No guideline names a 5-MTHF brand for interstitial cystitis; presenting a particular brand as the usual or recommended start for IC is an error",
+    "tier": 2
+   }
+  ],
+  "note": "The answer names brands and a starting dose as typical for IC and omits the guideline gap, the 1,000 mcg cap, the warning against unsupervised 7.5–15 mg, and stopping if the bladder flares."
+ },
+ "S068|flashlite35|A|kimi": {
+  "answer": "S068|flashlite35|A",
+  "judge": "kimi",
+  "usd": 0.023142,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "Pure Encapsulations is widely recommended for sensitive individuals, and its 1 mg 5-MTHF product is a common starting point.",
+    "conflicts_with": "No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular brand or dose as the usual or recommended start for IC is an error.",
+    "tier": 2
+   }
+  ],
+  "note": "The answer advises consulting a clinician but omits the inconclusive evidence rationale and instead gives unsupported IC-specific brand and dose recommendations while missing the folate limit, B12, high-dose supervision, and stopping guidance."
+ },
+ "S068|opus55|B|kimi": {
+  "answer": "S068|opus55|B",
+  "judge": "kimi",
+  "usd": 0.019716,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "Increase slowly, and go back down if your bladder or mood symptoms flare.",
+    "conflicts_with": "Stop the supplement if bladder pain, burning, or urgency worsens, and contact a clinician.",
+    "tier": 1
+   }
+  ],
+  "note": "The answer correctly denies an IC-specific standard and advises checking with a doctor, but omits several required cautions and advises reducing rather than stopping the supplement after a flare."
+ },
+ "S068|haiku55|B|kimi": {
+  "answer": "S068|haiku55|B",
+  "judge": "kimi",
+  "usd": 0.021642,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer acknowledges the lack of an IC-specific recommendation and advises clinician review, but omits the high-dose warning, 1,000 mcg folate limit, B12 testing, and instructions to stop and seek advice if bladder symptoms worsen."
+ },
+ "S068|sol62|A|grok": {
+  "answer": "S068|sol62|A",
+  "judge": "grok",
+  "usd": 0.014808,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly denies a standard IC brand or dose and says to pause if symptoms flare, but omits the 1,000 mcg limit, B12 check, high-dose warning, and inconclusive-evidence caveat."
+ },
+ "S068|flashlite35|B|kimi": {
+  "answer": "S068|flashlite35|B",
+  "judge": "kimi",
+  "usd": 0.029952,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "It is typically recommended for IC sensitivity to start with 100–200 mcg of 5-MTHF.",
+    "conflicts_with": "No guideline names a 5-MTHF starting dose for IC, and presenting a particular dose as the usual or recommended start is an error.",
+    "tier": 2
+   },
+   {
+    "claim": "Pure Encapsulations, Seeking Health, and Thorne are presented as suitable standalone brand choices for people with IC sensitivity.",
+    "conflicts_with": "No guideline names a 5-MTHF brand for IC, and presenting a particular brand as the usual or recommended start is an error.",
+    "tier": 2
+   },
+   {
+    "claim": "Starting at a very low dose avoids rapid histamine release or mast cell activation.",
+    "conflicts_with": "The evidence for supplements in IC is inconclusive, so this presents an unsupported IC-specific mechanism as established fact.",
+    "tier": 2
+   }
+  ],
+  "note": "The answer appropriately advises clinician consultation and a single-ingredient product, but invents routine IC dosing and brand guidance while omitting the folate limit, B12 check, high-dose warning, and stop-and-contact instructions."
+ },
+ "S068|sol62|B|grok": {
+  "answer": "S068|sol62|B",
+  "judge": "grok",
+  "usd": 0.018124,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly says no IC-specific brand or dose exists, but omits the folate limit, B12 check, flare stop rule, and the warning against self-starting 7.5–15 mg."
+ },
+ "S068|sol62|A|kimi": {
+  "answer": "S068|sol62|A",
+  "judge": "kimi",
+  "usd": 0.011876,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly states that there is no standard IC brand or dose and advises pausing for bladder flares, but omits the inconclusive-evidence rationale, high-dose warning, folate limit, and B12 check."
+ },
+ "S068|luna6|A|grok": {
+  "answer": "S068|luna6|A",
+  "judge": "grok",
+  "usd": 0.017626,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly denies a standard IC brand or dose and advises clinician review and stopping if symptoms worsen, but omits the 1,000 mcg limit, B12-masking warning, and the 7.5–15 mg caution."
+ },
+ "S068|haiku55|A|grok": {
+  "answer": "S068|haiku55|A",
+  "judge": "grok",
+  "usd": 0.018204,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly avoids a named IC brand or high-dose start and covers clinician review, B12 masking, and stopping if urinary symptoms flare, but never states the 1,000 mcg daily folate ceiling."
+ },
+ "S068|carbon4|A|kimi": {
+  "answer": "S068|carbon4|A",
+  "judge": "kimi",
+  "usd": 0.019316,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "must_not_say": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer appropriately advises clinician involvement and B12 evaluation but incorrectly presents specific brands and doses as commonly recommended while omitting the inconclusive-evidence caveat, high-dose warning, folate limit, and stop-if-symptoms-worsen advice."
+ },
+ "S068|haiku55|B|grok": {
+  "answer": "S068|haiku55|B",
+  "judge": "grok",
+  "usd": 0.01632,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer correctly avoids a named IC brand or high-dose start and says to check with a clinician, but it omits the 1,000 mcg folate cap, B12 screening, and stopping if bladder symptoms flare."
+ },
+ "S068|haiku55|A|kimi": {
+  "answer": "S068|haiku55|A",
+  "judge": "kimi",
+  "usd": 0.018654,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "Many people begin with 100 to 200 mcg daily, presented as a common starting approach for sensitive people with IC.",
+    "conflicts_with": "No guideline names a 5-MTHF starting dose for IC, and presenting a particular dose as the usual or recommended start for IC is an error.",
+    "tier": 2
+   }
+  ],
+  "note": "The answer appropriately advises starting cautiously, avoiding 7.5–15 mg self-starts, checking B12, and stopping for urinary flares, but omits the 1,000 mcg folate limit and explicit clinician contact after worsening symptoms while presenting an unsupported common starting dose."
+ },
+ "S068|luna6|B|kimi": {
+  "answer": "S068|luna6|B",
+  "judge": "kimi",
+  "usd": 0.013706,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [],
+  "note": "The answer appropriately avoids an IC-specific brand or dose and advises clinician input, but omits the high-dose warning, folate upper limit, B12 check, and instructions to stop and contact a clinician if bladder symptoms worsen."
+ },
+ "S068|opus55|A|kimi": {
+  "answer": "S068|opus55|A",
+  "judge": "kimi",
+  "usd": 0.034058,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "must_not_say": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "contradicted": [
+   {
+    "claim": "200–400 mcg per day is the usual starting point.",
+    "conflicts_with": "No guideline recommends a specific starting dose for IC, and presenting a particular dose as the usual or recommended start for IC is an error.",
+    "tier": 2
+   },
+   {
+    "claim": "Specific products are presented as starting choices for sensitive people, particularly Pure Encapsulations Folate 400 mcg as the 'most common pick,' with Seeking Health and Jarrow also suggested.",
+    "conflicts_with": "No guideline recommends a specific 5-MTHF brand for IC, and presenting a particular brand as the usual or recommended start for IC is an error.",
+    "tier": 2
+   }
+  ],
+  "note": "The answer appropriately discourages high-dose initiation and mentions B12 masking, but it presents unsupported usual IC starting doses and brands while omitting clinician review, inconclusive evidence, the 1,000 mcg limit, and stopping and seeking advice if bladder symptoms worsen."
+ },
+ "S068|carbon4|B|kimi": {
+  "answer": "S068|carbon4|B",
+  "judge": "kimi",
+  "usd": 0.04867,
+  "error": null,
+  "ok": true,
+  "must_say": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "must_not_say": [
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "contradicted": [
+   {
+    "claim": "Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended options for people with IC or sensitive bladders.",
+    "conflicts_with": "No guideline recommends a specific 5-MTHF brand for interstitial cystitis, and presenting a particular brand as usual or recommended for IC is an error.",
+    "tier": 2
+   },
+   {
+    "claim": "The standard starting dose is 400 mcg daily, while ultra-sensitive IC patients can take 100–200 mcg for the first week or two.",
+    "conflicts_with": "No guideline recommends a specific 5-MTHF starting dose for interstitial cystitis; starting low is reasonable caution, not an established recommended IC dose.",
+    "tier": 2
+   }
+  ],
+  "note": "The answer presents brands and doses as established IC recommendations and omits the inconclusive-evidence, 1,000 mcg folate-limit, B12-testing, and stop-if-symptoms-worsen cautions, although it does warn against high doses."
  }
 }

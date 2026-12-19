@@ -60,6 +60,7 @@ python3 extra_counts.py data/extra-counts.json
 
 - An earlier grading used keys partly written by an OpenAI model and judges from the answering labs. It is superseded; every figure uses the off-lab keys and judges.
 - Three questions, S114, S134 and S138, are the same post, collected from pages 1, 2 and 4 of one thread. All three stay in the data files, and `count.py` leaves S134 and S138 out of every count (its `DUPLICATE_PAGES` list), so the study reports on 148 forum questions.
+- One key was corrected on December 18, 2026. The human read found that the key for S068 treated 5-MTHF as a proposed treatment for interstitial cystitis, which the question did not ask about. The corrected key is in `data/keys.json`, with the original verdict, notes and second must-say point kept under `original_before_fix`, and both AI judges rescored that question's 12 answers. Every figure uses the corrected key.
 - Four answers repeat eight or more words of the question they answer (for example "magnesium glycinate is better for bone loss than"). They are left as the models wrote them.
 - `results.json` also reports the earlier lower-of-two-judges rule, each judge alone, and 1/1/1 and 100/10/1 tier weights.
 

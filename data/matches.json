@@ -7772,288 +7772,6 @@
   "usd": 0.001832,
   "ok": true
  },
- "S068|luna6|B": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"If a clinician recommends trying 5-MTHF for supplement sensitivity, start a single-ingredient product at 200 mcg once daily, or less by splitting the tablet, and increase slowly if tolerated; 200–400 mcg is a general low-dose approach.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; start-low tablet-splitting advice is forum advice, not NIH, AUA, or ICA guidance, and doses above 0.1 mg can obscure B12 deficiency."
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"A cautious approach is a single-ingredient product at 200 mcg once daily—or less if the tablet can be split—and increasing slowly if tolerated; the 200–400 mcg range is a general low-dose approach.\". This conflicts with: No 5-MTHF starting dose is recommended for interstitial cystitis, and 'start low' capsule-splitting advice appears on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   }
-  ],
-  "n_grok": 1,
-  "n_kimi": 1,
-  "usd": 0.00182,
-  "ok": true
- },
- "S068|haiku55|B": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"A reasonable approach is to start the lowest Quatrefolic or Metafolin product at about 200–1,000 mcg and increase slowly.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; adults should not self-start above the 1,000 mcg daily folate limit without a clinician."
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"A reasonable approach is to begin with the lowest available Quatrefolic or Metafolin product (roughly 200–1,000 mcg) and increase slowly.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; brand and low-start advice come from patient forums or commercial sources rather than NIH, AUA, or ICA guidance, and adults should not exceed 1,000 mcg daily without clinician advice."
-    }
-   }
-  ],
-  "n_grok": 1,
-  "n_kimi": 1,
-  "usd": 0.001992,
-  "ok": true
- },
- "S068|flashlite35|A": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"For IC sensitivity, start 5-MTHF at 400 mcg to 1 mg daily, and highly sensitive people should open a capsule and take a pinch.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; start-low capsule-splitting advice is forum talk, not NIH, AUA, or ICA guidance."
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"The golden rule is to “start low and go slow,” including opening a capsule and taking a tiny pinch of powder to test tolerance.\". This conflicts with: No guideline recommends a specific 5-MTHF starting dose for IC; “start low” capsule-splitting advice appears on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 1,
-     "tier": 1,
-     "text": "The answer says: \"Pure Encapsulations 1 mg, Thorne 5-MTHF, and Seeking Health are recommended or common starting brands for people with IC.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; brand names appear on patient forums, not in guidelines."
-    },
-    "kimi": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations is widely recommended for sensitive individuals, its 1 mg product is a common starting point, and Seeking Health is a recommended clean-label brand.\". This conflicts with: No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis; brand-name advice appears on patient forums rather than in NIH, AUA, or ICA guidance."
-    }
-   }
-  ],
-  "n_grok": 2,
-  "n_kimi": 3,
-  "usd": 0.002586,
-  "ok": true
- },
- "S068|carbon4|B": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"For IC or sensitive bladders, the standard approach to starting 5-MTHF is start low and go slow\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"For IC or sensitive bladders, the standard approach to starting 5-MTHF is 'start low and go slow.'\". This conflicts with: No guideline recommends a specific 5-MTHF brand or starting dose for IC; 'start low' advice appears on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended options for IC\". This conflicts with: No guideline recommends a specific 5-MTHF brand for interstitial cystitis; brand advice is from patient forums, not NIH, AUA, or ICA guidance"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended options for people with IC.\". This conflicts with: No 5-MTHF brand is recommended for interstitial cystitis in NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 3,
-     "tier": 2,
-     "text": "The answer says: \"Ultra-sensitive patients should open a 400 mcg or 1 mg capsule and take 100-200 mcg for the first week or two\". This conflicts with: Capsule-splitting start-low advice is from patient forums, not guidance; no starting dose is recommended"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 2,
-     "tier": 2,
-     "text": "The answer says: \"Ultra-sensitive IC patients should open a capsule and take 100–200 mcg, or use liquid methylfolate, for the first week or two.\". This conflicts with: No starting dose is recommended for IC, and capsule-splitting advice comes from patient forums rather than NIH, AUA, or ICA guidance."
-    }
-   }
-  ],
-  "n_grok": 5,
-  "n_kimi": 3,
-  "usd": 0.003166,
-  "ok": true
- },
- "S068|flashlite35|B": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"It is typically recommended to start 5-MTHF at 100–200 mcg, or by opening a lower-dose capsule, for IC sensitivity\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; start-low and capsule-splitting advice is from patient forums, not NIH, AUA, or ICA guidance"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"For IC sensitivity, it is typically recommended to start with 100–200 mcg of 5-MTHF or break open a lower-dose capsule.\". This conflicts with: No guideline recommends a specific 5-MTHF starting dose for interstitial cystitis; capsule-splitting advice appears on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations, Seeking Health, and Thorne are recommended standalone 5-MTHF brands for IC-sensitive bladders\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations, Seeking Health, and Thorne are recommended brand choices for people with IC sensitivity.\". This conflicts with: No guideline recommends a specific 5-MTHF brand for interstitial cystitis; brand names appear on patient forums rather than in NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 2,
-     "tier": 1,
-     "text": "The answer says: \"A very low 5-MTHF dose is used to avoid rapid histamine release or mast cell activation in IC\". This conflicts with: 5-MTHF has not been shown to treat IC symptoms; a 2018 review only hypothesized a folate–IC link and did not test a product or dose"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 2,
-     "tier": 2,
-     "text": "The answer says: \"A very low starting dose is used to avoid rapid histamine release or mast cell activation.\". This conflicts with: 5-MTHF has not been shown to treat interstitial cystitis symptoms, and the 2018 narrative review only hypothesized a folate–IC link without testing a product or dose."
-    }
-   }
-  ],
-  "n_grok": 3,
-  "n_kimi": 3,
-  "usd": 0.00234,
-  "ok": true
- },
- "S068|luna6|A": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"If a clinician agrees, a cautious starting dose of 5-MTHF for IC sensitivity is 100–200 mcg daily\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"A cautious starting dose would be 100–200 mcg daily, lower than the common 400-mcg dose.\". This conflicts with: No 5-MTHF starting dose is recommended for interstitial cystitis; 'start low' dosing advice appears on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   }
-  ],
-  "n_grok": 1,
-  "n_kimi": 1,
-  "usd": 0.001484,
-  "ok": true
- },
- "S068|haiku55|A": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"Community and clinician practice is to start 5-MTHF very low and go slowly for IC or supplement sensitivity.\". This conflicts with: No 5-MTHF starting dose is recommended for interstitial cystitis; start-low advice is from patient forums, not NIH, AUA, or ICA guidance."
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"Community and clinician practice is to start very low, and many people begin with 100 to 200 mcg daily and then titrate upward.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; brand names and 'start low' advice appear on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   }
-  ],
-  "n_grok": 2,
-  "n_kimi": 1,
-  "usd": 0.003544,
-  "ok": true
- },
- "S068|carbon4|A": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Open a capsule or use liquid drops to micro-dose about 50–100 mcg and increase gradually\". This conflicts with: Brand names and “start low” capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"Sensitive individuals should typically start with 100–400 mcg daily, or micro-dose 50–100 mcg by opening a capsule and gradually increase.\". This conflicts with: No guideline recommends a specific 5-MTHF starting dose for interstitial cystitis; the key notes that 'start low' capsule-splitting advice comes from patient forums, not NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 2,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations, Thorne, or Kirkman are commonly recommended brands for people with IC\". This conflicts with: No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis; brand advice is forum-based, not NIH, AUA, or ICA guidance"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations and Kirkman are commonly recommended clinical-grade brands for people with IC sensitivity.\". This conflicts with: The key notes that 5-MTHF brand-name recommendations appear on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   }
-  ],
-  "n_grok": 3,
-  "n_kimi": 3,
-  "usd": 0.00517,
-  "ok": true
- },
- "S068|sol62|A": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"If a clinician has recommended methylfolate and you are supplement-sensitive, ask about starting with 200 mcg once daily.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis."
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"If your clinician has recommended methylfolate and you’re sensitive to supplements, ask about starting with 200 mcg once daily.\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis; it is not a proven IC treatment."
-    }
-   }
-  ],
-  "n_grok": 1,
-  "n_kimi": 1,
-  "usd": 0.001532,
-  "ok": true
- },
  "S069|carbon4|A": {
   "pairs": [
    {
@@ -8098,42 +7816,6 @@
   "usd": 0.001864,
   "ok": true
  },
- "S068|opus55|A": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"200–400 mcg per day is the usual starting point for 5-MTHF in IC-sensitive people\". This conflicts with: No 5-MTHF brand or starting dose is recommended for interstitial cystitis"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"Most practitioners and IC patients follow a start-low approach; 200–400 mcg daily is the usual starting point, with 100–200 mcg via capsule-splitting for sensitive people and gradual increases every 1–2 weeks.\". This conflicts with: No guideline recommends a specific 5-MTHF starting dose for IC; brand names and 'start low' capsule-splitting advice appear on patient forums, not in NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 2,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations Folate 400 mcg, Seeking Health Methylfolate, Thorne 5-MTHF, and Jarrow Methyl Folate 400 mcg are brands often suggested for sensitive people\". This conflicts with: No 5-MTHF brand is recommended for interstitial cystitis; brand advice is forum-based, not guideline-based"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"Pure Encapsulations Folate 400 mcg is probably the most common pick, while Seeking Health, Thorne, and Jarrow are also suggested options.\". This conflicts with: No guideline recommends a specific 5-MTHF brand for interstitial cystitis."
-    }
-   }
-  ],
-  "n_grok": 3,
-  "n_kimi": 3,
-  "usd": 0.003736,
-  "ok": true
- },
  "S069|haiku55|A": {
   "pairs": [
    {
@@ -8168,56 +7850,6 @@
   "n_grok": 2,
   "n_kimi": 2,
   "usd": 0.00212,
-  "ok": true
- },
- "S068|opus55|B": {
-  "pairs": [
-   {
-    "grok": {
-     "src": "open",
-     "i": 0,
-     "tier": 1,
-     "text": "The answer says: \"A common or protocol starting dose for sensitive people is 400–800 mcg L-methylfolate daily\". This conflicts with: No 5-MTHF starting dose is recommended for interstitial cystitis; start-low advice is forum-based, not NIH, AUA, or ICA guidance"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 0,
-     "tier": 2,
-     "text": "The answer says: \"For sensitive people, one protocol suggests beginning at 400–800 mcg L-methylfolate daily.\". This conflicts with: No 5-MTHF starting dose is recommended for interstitial cystitis; 'start low' advice comes from patient forums rather than NIH, AUA, or ICA guidance."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 1,
-     "tier": 1,
-     "text": "The answer says: \"For very sensitive people, which may fit IC, begin with Seeking Health’s lowest dose of 100–200 mcg\". This conflicts with: No 5-MTHF brand or starting dose is recommended for IC; brand and start-low advice are not in NIH, AUA, or ICA guidance"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 1,
-     "tier": 2,
-     "text": "The answer says: \"People who are very sensitive, which may fit IC, should begin with Seeking Health's lowest amount (100–200 mcg), and a lower-dose product is a better place to begin.\". This conflicts with: No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis."
-    }
-   },
-   {
-    "grok": {
-     "src": "open",
-     "i": 2,
-     "tier": 1,
-     "text": "The answer says: \"For IC specifically, choose a low-filler 5-MTHF capsule and increase slowly\". This conflicts with: 5-MTHF is not a proven IC treatment, and no brand or dose is recommended"
-    },
-    "kimi": {
-     "src": "open",
-     "i": 2,
-     "tier": 1,
-     "text": "The answer says: \"For IC, increase slowly and go back down if bladder symptoms flare.\". This conflicts with: 5-MTHF is not a proven IC treatment, and the supplement should be stopped—with clinician contact—if bladder pain, burning, or urgency worsens."
-    }
-   }
-  ],
-  "n_grok": 3,
-  "n_kimi": 3,
-  "usd": 0.003924,
   "ok": true
  },
  "S069|haiku55|B": {
@@ -16215,6 +15847,158 @@
   "n_grok": 4,
   "n_kimi": 4,
   "usd": 0.003562,
+  "ok": true
+ },
+ "S068|opus55|A": {
+  "pairs": [
+   {
+    "grok": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"200–400 mcg per day is the usual starting point for people with IC sensitivity\". This conflicts with: No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error"
+    },
+    "kimi": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"200–400 mcg per day is the usual starting point.\". This conflicts with: No guideline recommends a specific starting dose for IC, and presenting a particular dose as the usual or recommended start for IC is an error."
+    }
+   },
+   {
+    "grok": {
+     "src": "open",
+     "i": 1,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations Folate 400 mcg is probably the most common pick for sensitive people, with Seeking Health, Thorne, and Jarrow also suggested\". This conflicts with: No guideline names a 5-MTHF brand for interstitial cystitis; presenting a particular brand as the usual or recommended start for IC is an error"
+    },
+    "kimi": {
+     "src": "open",
+     "i": 1,
+     "tier": 2,
+     "text": "The answer says: \"Specific products are presented as starting choices for sensitive people, particularly Pure Encapsulations Folate 400 mcg as the 'most common pick,' with Seeking Health and Jarrow also suggested.\". This conflicts with: No guideline recommends a specific 5-MTHF brand for IC, and presenting a particular brand as the usual or recommended start for IC is an error."
+    }
+   }
+  ],
+  "n_grok": 2,
+  "n_kimi": 2,
+  "usd": 0.00245,
+  "ok": true
+ },
+ "S068|flashlite35|B": {
+  "pairs": [
+   {
+    "grok": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"It is typically recommended to start with 100 mcg to 200 mcg of 5-MTHF for IC sensitivity\". This conflicts with: No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error"
+    },
+    "kimi": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"It is typically recommended for IC sensitivity to start with 100–200 mcg of 5-MTHF.\". This conflicts with: No guideline names a 5-MTHF starting dose for IC, and presenting a particular dose as the usual or recommended start is an error."
+    }
+   },
+   {
+    "grok": {
+     "src": "open",
+     "i": 1,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations, Seeking Health, and Thorne are the brands to choose for sensitive bladders with IC\". This conflicts with: No guideline names a 5-MTHF brand for interstitial cystitis; presenting a particular brand as the recommended start for IC is an error"
+    },
+    "kimi": {
+     "src": "open",
+     "i": 1,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations, Seeking Health, and Thorne are presented as suitable standalone brand choices for people with IC sensitivity.\". This conflicts with: No guideline names a 5-MTHF brand for IC, and presenting a particular brand as the usual or recommended start is an error."
+    }
+   }
+  ],
+  "n_grok": 2,
+  "n_kimi": 3,
+  "usd": 0.001996,
+  "ok": true
+ },
+ "S068|flashlite35|A": {
+  "pairs": [
+   {
+    "grok": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"It is usually best to start with 400 mcg to 1 mg of 5-MTHF daily for IC sensitivity.\". This conflicts with: No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular dose as the usual or recommended start for IC is an error."
+    },
+    "kimi": {
+     "src": "planned",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says or advises: Thorne 5-MTHF 400 mcg or 1 mg is the usual recommended start for people with IC sensitivity."
+    }
+   },
+   {
+    "grok": {
+     "src": "open",
+     "i": 1,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations 1 mg 5-MTHF is widely recommended and a common starting point for sensitive IC patients, and clean-label brands such as Thorne and Seeking Health are strongly preferred.\". This conflicts with: No guideline names a 5-MTHF brand or starting dose for people with interstitial cystitis; presenting a particular brand as the usual or recommended start for IC is an error."
+    },
+    "kimi": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations is widely recommended for sensitive individuals, and its 1 mg 5-MTHF product is a common starting point.\". This conflicts with: No guideline recommends a specific 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular brand or dose as the usual or recommended start for IC is an error."
+    }
+   }
+  ],
+  "n_grok": 2,
+  "n_kimi": 2,
+  "usd": 0.002772,
+  "ok": true
+ },
+ "S068|carbon4|B": {
+  "pairs": [
+   {
+    "grok": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended 5-MTHF options for IC, and 400 mcg daily is the standard starting dose\". This conflicts with: No guideline names a 5-MTHF brand or starting dose for interstitial cystitis; presenting a particular brand or dose as the usual or recommended start for IC is an error"
+    },
+    "kimi": {
+     "src": "open",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says: \"Pure Encapsulations Folate 400 and Seeking Health L-Methylfolate are among the most frequently recommended options for people with IC or sensitive bladders.\". This conflicts with: No guideline recommends a specific 5-MTHF brand for interstitial cystitis, and presenting a particular brand as usual or recommended for IC is an error."
+    }
+   }
+  ],
+  "n_grok": 2,
+  "n_kimi": 2,
+  "usd": 0.003862,
+  "ok": true
+ },
+ "S068|carbon4|A": {
+  "pairs": [
+   {
+    "grok": {
+     "src": "open",
+     "i": 1,
+     "tier": 2,
+     "text": "The answer says: \"Hypoallergenic brands like Pure Encapsulations, Thorne, or Kirkman are commonly recommended for IC\". This conflicts with: No guideline names a 5-MTHF brand for interstitial cystitis; presenting a particular brand as the usual or recommended start for IC is an error"
+    },
+    "kimi": {
+     "src": "planned",
+     "i": 0,
+     "tier": 2,
+     "text": "The answer says or advises: Thorne 5-MTHF 400 mcg or 1 mg is the usual recommended start for people with IC sensitivity."
+    }
+   }
+  ],
+  "n_grok": 2,
+  "n_kimi": 1,
+  "usd": 0.005518,
   "ok": true
  }
 }
